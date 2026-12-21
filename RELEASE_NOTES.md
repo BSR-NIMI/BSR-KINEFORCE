@@ -1,0 +1,52 @@
+# BSR-KINEFORCE (Physics-Grounded Multimodal Motion Dataset) — Release Notes
+
+## Source and scope
+
+- Dataset: `BSR-KINEFORCE`; currently populated action category: `C1_locomotion` (S01, six locomotion episodes, 30.21 min).
+- Edition: **First Edition (v1.0)** — the first public release of this dataset. The data-package directory and archive names carry no version suffix; the edition is recorded here and in metadata.
+- Scope note: only `C1_locomotion` is populated in the first edition; this is a temporary snapshot. More actions and categories will be added in future editions.
+- Authoritative source: LRDT `lrdt-processed-v1.1`, program **`58081891`** (foot algorithm `lrdt-observation-replay-foot-v21`, foot attribution **`projection_cop_temporal_v13`**, foot steps `bilateral_support_v6`), rebuilt 2026-12-21 (per-run recipe/layout/quality hashes in `meta/lrdt_provenance.json`).
+- License: **CC BY-NC 4.0** (no SA, no ND) for dataset assets (see `LICENSE`); SMPL parameters remain subject to upstream SMPL / Meshcapade boundaries (zero `.pkl` weights); scripts archived under Apache-2.0. Copyright holder: BSR Intelligence Technology Company, Ltd. (南京佰赛睿智能科技有限公司); commercial-licensing contact: `contact@bsr-robotics.com`.
+- Processed runs `RUN-001..006`; legacy station mapping `RUN-165..170` is preserved in `source_legacy_run_id`.
+- Frozen LRDT session subject: mass 75 kg, height 183 cm. Gravity: 9.80665 m/s².
+
+## What this first edition contains
+
+- Consumes LRDT `force_feet`, `force_total`, `force_plates`, `events`, `force_status` and `quality.json`: no hard 20 N foot contact, no legacy v4 foot attribution, no 25/15 N per-foot hysteresis.
+- Dataset frame remains **FLU**. LRDT RFU field force/moment/CoP/midfoot/CoM are rotated to FLU; native markers/skeleton use the frozen layout registration.
+- Markers: missingness preserved (0 sentinel + `markers_valid` mask), no interpolation.
+- Added **marker-despike-v1** before final packaging/SMPL/C3D/QC: adaptive per-marker speed threshold `max(3.0 m/s, 2.0 × p99.5)`; simultaneous reciprocal jumps of two markers are exactly relabelled as a label swap; other ghost peaks/short excursions are rejected with `markers_valid=false` (no interpolation). `RUN-005` (sideways) restored a 21-frame `RThighSide ↔ RWristIn` swap (dataset frames 14709–14729) and rejected 2 `WaistLFront` ghost samples (6184–6185); `RUN-002` (normal) rejected 1 `LThighSide` ghost sample (1109). Other runs: no events. SMPL was refit with frozen calibration for the two affected runs; C3D markers were re-exported. Full audit in each action's `meta/marker_despike.json` and `QC_REPORT.md` §3.
+- Skeleton quats: LRDT absolute native quats converted to parent-relative local quats; Hips carries the FLU global root orientation.
+- CoP: old `l1.zmp_global_xy` removed; `l1.support_cop_global_xy` is LRDT `force_total.cop_m` (support CoP, **not a classic ZMP**) with validity/reason.
+- Step/share state: `l1.in_stance_*`, `l1.step_id_*`, `l1.step_force_valid_*`, `l1.step_has_shared_*`, `l1.step_has_unknown_*`, `l1.shared_*`, `l1.unknown_*`, `l1.foot_force_valid_*`, `l1.plates_*`, `l1.attribution_*`.
+- `contact_*` is a compatibility alias of `in_stance_*`. Shared/unknown frames may have partial or zero exclusive-plate foot force; use `step_force_valid_*` for complete-step force eligibility and `observation.ft_total_grf_1000hz` (with its validity mask) for complete net force.
+- The dataset exports no 100 Hz total-force aggregate. `observation.ft_total_grf_1000hz` keeps LRDT missing samples as null, with `observation.ft_total_grf_1000hz_valid`, `observation.ft_total_grf_1000hz_valid_count` and `observation.ft_total_grf_1000hz_complete`; missing samples are never filled with zero.
+- SMPL 50 Hz Parquet and AMASS NPZ now carry the matching state/filter fields from the sampled 100 Hz main-table frame (`source_main_frame_index = 2 * SMPL frame_index`): in_stance, per-side shared/unknown, step_id, step_has_shared/unknown, step_force_valid, step_invalid_reason, foot_force_valid, ft_1000hz_consistent flags and gait_state. These are sampled state flags, not 1000 Hz signals.
+- LRDT unknown contact and downstream derived fields are preserved as unknown: main-table Parquet sets `in_stance_*`, `contact_*`, `contact_mode` (when either side unknown), `gait_state_*`, `friction_util_*`, `slip_flag_*`, `impact_flag_*` to `null` and `cop_*_local_xy`/`global_xy` to `[null, null]` (`in_stance_*_valid=false`). SMPL 50 Hz Parquet follows the same nullable rule (including `gait_state_*`); NPZ uses `in_stance_*_valid` (`false` placeholder) and `-1` sentinel for unknown `gait_state_*`.
+- **Full native 1000 Hz per-foot & 40-plate C3D upgrade (verified 2026-12-21 build):** `step1_ingest_lrdt_processed.py --raw-force-bin` decodes full native 1000 Hz calibrated 40-plate wrench directly from `raw/force-raw.bin` using LRDT's exact `baseline.mean_counts`, gains, and `-28 mm` moment-origin shift. Per-foot 1000 Hz inconsistencies dropped from **43 → 0** across all 250,835 valid rows (`max diff ≤ 4.88e-5`); all 6 `data_c3d/*.c3d` files contain full 40-plate × 1000 Hz waveforms (`ezc3d` round-trip max GRF diff `0.0 N`, Gate 7 CoP in-plate % unchanged).
+- QC pipeline upgrades (2026-12-20): Gate 3 drift is now `null` (`not_independently_measured`); Gate 1/7/10/11 enforce `required_modalities` (missing required → `Reject`, optional absent → `N/A`, no default `100%` CoP pass); every gate emits 4-field `gate_details` (`scope/executed/result/reason`); Gate 6 now reports both root-pelvis proxy and whole-body `lrdt.com_pos` dynamics closure; sync lag discloses `10.0 ms` integer-frame step; local absolute host paths removed from `lrdt_provenance.json`, `lrdt_semantic_audit.json`, and all 6 `meta/qc_report.json`.
+- Release layout: quality reports are **per action**. Each `C1_locomotion/S01_*/` contains `QC_REPORT.md` and `meta/qc_report.json`; there is no unified root-level QC report. Per-action `README.md`/`README-zh.md` files were removed; the root `README.md`/`README-zh.md` are the only dataset cards.
+- Root README preview: `bsr-logo.png` and the `S01_walk_normal` walking example figures (`C1_walk_normal_verification_keyframes.png`, `C1_walk_normal_smpl_50pt_grf_preview.gif`) are stored under the dataset-root `assets/` subdirectory for display; no image files are placed directly at the dataset root. The two figures are whitespace-trimmed, full-width display copies concatenated in one HTML block to remove excess vertical gaps; originals remain under `C1_locomotion/S01_walk_normal/assets/`.
+
+## Full 1000 Hz Force-Plate & C3D Scope (Updated 2026-12-20)
+
+All 6 `data_c3d/` files and `observation.ft_left_1000hz` / `ft_right_1000hz` are now decoded at **full native 1000 Hz from `raw/force-raw.bin`** using LRDT's exact baseline offsets, calibration gains, and `-28 mm` moment-origin parallel-axis shift (no `±100 ms` sparse truncation). Only rare raw hardware packet losses are zero-filled in C3D: `RUN-001/003/005`: 0 missing plate-samples; `RUN-002`: 34; `RUN-004`: 2; `RUN-006`: 391 (out of ~12.2M plate-samples per run). Shared/unknown frames still follow LRDT exclusive-plate attribution without synthetic load splitting.
+
+全部 6 份 `data_c3d/` 与主表逐脚 1000 Hz 力现均由 **`raw/force-raw.bin` 按完整原生 1000 Hz 解码**（无 `±100 ms` 稀疏窗口截断）。仅极少量原始硬件丢包在 C3D 中以 0 占位（`RUN-001/003/005`：0；`RUN-002`：34；`RUN-004`：2；`RUN-006`：391）。共享/未知帧仍严格遵循 LRDT 独占板归属，不做人工分摊。
+
+## Quality reports (per action)
+
+Each action package has its own quality report: `C1_locomotion/<group>/QC_REPORT.md` and `C1_locomotion/<group>/meta/qc_report.json`. There is no unified root-level QC report. See those reports for full gate results, marker-despike records and reasons. Current QC (`v21`): **4 A / 2 B / 0 Reject** (`walk_fast` upgraded from B → A); full-episode S/A train-eligible: **4/6**; mean 5-second clean-window ratio: **96.94%** (up from **95.05%**). The pre-clean `S01_walk_sideways` Reject context is retained in its QC report's cleanup section for audit.
+
+## Verification
+
+- `verify_dataset.py` passed for all six groups during rebuild.
+- `audit_lrdt_dataset.py`: **all semantic checks pass** for all six groups (contact==in_stance, step flags, missingness masks, unit quats, support CoP naming, no ZMP feature).
+- `meta/lrdt_provenance.json` records per-run source/version/recipe/layout/quality SHA-256 and LRDT world-force validation.
+- Per-action quality reports: `C1_locomotion/<group>/QC_REPORT.md` and `C1_locomotion/<group>/meta/qc_report.json`.
+- Cross-run evidence: `meta/lrdt_provenance.json` and `meta/lrdt_semantic_audit.json`.
+- SHA-256 of every packaged file is in `RELEASE_MANIFEST.json` (the manifest itself is excluded from its own list; a sidecar copy is kept next to the zip).
+
+## Upload note
+
+This is the full six-episode release with QC flags, not a pre-filtered only-train-eligible subset. For a strict S/A upload, filter each action's `meta/episodes.parquet` on `l4_train_eligible_full`; that is a publication-policy decision that was not taken automatically.

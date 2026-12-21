@@ -1,0 +1,85 @@
+# Multimodal Data Quality Inspection & Grading Report (`SPEC-HMB-DQ-v1.0`)
+
+> 🌐 **Language / 语言**: **English** | [简体中文 (QC_REPORT-zh.md)](QC_REPORT-zh.md)
+
+- **Dataset Directory**: `BSR-KINEFORCE/C1_locomotion/S01_walk_sideways`
+- **QC Profile**: `lrts_cross40_50pt_v1`
+- **Generated At (UTC)**: `2026-12-21T03:46:29.895645+00:00` (elapsed `56.4 s`)
+- **Total Scale**: `1` episode(s) / `5.0` min
+- **Episode Grade Distribution**: `S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
+- **Full-Episode Train-Eligible (S/A)**: `1/1` | **Mean 5 s Window S/A Ratio**: `98.31%`
+
+## 1. Episode-Level Summary (Worst-Gate Rule)
+
+| Ep | Run | Action | Duration | **Final Grade** | 5s Window S/A | Sync Lag (10 ms step) | Force Noise (med / max) | Dropout % / Crit. Gap | Steady Closure (Root / CoM) | Non-Pivot Slip (m/s) | Shared Plate % | SMPL (mm) | Downgrade Drivers |
+| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| `0` | `RUN-005` | `walk_sideways` | `300.08s` | **`A`** | `98.31%` | `0.0ms` | `0.0992/0.1206 N` | `0.0055%` / `0.04s` | `2.762%` / `2.735%` | `0.00404` | `0.0%` | `9.326` | G4 Optical Visibility & Gaps [A]: drop=0.0055%, gap_crit=0.04s, gap_aux=0.23s, spikes=0 |
+
+## 2. 11-Gate Grade Matrix
+
+| Run | Action | G1 Redlines | G2 Sync | G3 Force | G4 Optical | G5 Quat | G6 Closure | G7 CoP | G8 Slip | G9 Penetr. | G10 SMPL | G11 Limits | **Final** |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `RUN-005` | `walk_sideways` | S | S | S | A | S | S | S | S | S | S | S | **`A`** |
+
+## 3. Grading Matrix & Thresholds
+
+Each episode receives the **worst grade** among all executed gates (wooden-bucket rule: `S > A > B > C > Reject`). Gates marked `N/A` (optional modality not published or metric not independently measured) are excluded from downgrade. Full-episode default train-eligible grades are **`S`** and **`A`**.
+
+- **Grade definitions**: `S` = reference/benchmark quality · `A` = default train-eligible · `B` = usable with slice filtering or caveats · `C` = heavily degraded (manual review required) · `Reject` = fails redline or severe threshold · `N/A` = not executed / excluded from downgrade.
+
+| Gate | Category | Metric / Rule | **S** | **A** | **B** | **C** | **Reject** |
+| :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
+| `G1` | Engineering Redlines | Non-finite values, schema mismatch, SMPL ts diff ≥ `1e-5 s`, bundled `.pkl`, missing required modality (`c3d`: required, `smpl`: required, `video`: required), C3D/video check, subtask gap/overlap | Pass | — | — | — | Any failure |
+| `G2` | Hardware Sync | Strict 10:1 rate ratio + `abs(sync_lag_ms)` (10 ms integer-frame cross-corr step) | `≤ 5 ms` | `≤ 10 ms` | `≤ 20 ms` | `≤ 30 ms` | `> 30 ms` or ratio fail |
+| `G3` | Force Plate Health | Baseline quiet-band noise median (non-finite / dead ch / sat > `15000 N` → Reject) | `≤ 0.5 N` | `≤ 1 N` | `≤ 1.5 N` | `> 1.5 N` | Sat `>15000 N`, dead ch, NaN |
+| `G3` | Force Plate Health | Baseline quiet-band noise max | `≤ 1.5 N` | `≤ 3.5 N` | `≤ 5 N` | `> 5 N` | — (parquet-only capped at `A`) |
+| `G3` | Force Plate Health | Residual drift max (`N/A` if not independently measured) | `≤ 1 N` | `≤ 2.5 N` | `≤ 5 N` | `> 5 N` | — |
+| `G4` | Optical Visibility | Overall marker dropout ratio (`markers_valid=false`) | `≤ 0.2 %` | `≤ 1 %` | `≤ 3 %` | `> 3 %` | — |
+| `G4` | Optical Visibility | Max consecutive gap — critical markers (17 lower-body/pelvis) | `≤ 0.1 s` | `≤ 0.2 s` | `≤ 0.3 s` | `≤ 1 s` | `> 1 s` |
+| `G4` | Optical Visibility | Max consecutive gap — auxiliary markers (33 upper-body/limb) | `≤ 0.1 s` | `≤ 0.5 s` | `≤ 1.5 s` | `> 1.5 s` | — |
+| `G4` | Optical Visibility | Raw marker spikes (`>10 m/s` walk / `>20 m/s` agile) | `0` | — | — | — | `> 0` |
+| `G5` | Quaternion Norm | Max `abs(norm(q) - 1)` (plus sign-flip check) | `≤ 1e-5` | `≤ 1e-4` | `≤ 0.001` | `> 0.001` | Any sign flip |
+| `G6` | Dynamics Closure | Root-pelvis proxy steady vertical closure (`Fz>350 N`, `abs(az)<0.5 m/s²`) | `≤ 3 %` | `≤ 5 %` | `≤ 10 %` | `≤ 15 %` | `> 15%` or `r_z<0` |
+| `G6` | Dynamics Closure | Root-pelvis proxy all-stance closure (`Fz>350 N`, `abs(az)<15 m/s²`) | `≤ 5 %` | `≤ 8 %` | `≤ 15 %` | `≤ 20 %` | `> 20%` or `r_z<0` |
+| `G6` | Dynamics Closure | Vertical correlation `r_z` (applied only when `std(az) > 0.6 m/s²`) | `≥ 0.92` | `≥ 0.9` | `≥ 0.8` | `< 0.8` | `r_z < 0` |
+| `G7` | CoP Registration | Single-plate CoP in-bounds ratio (`Fz > 20 N`; C3D required) | `= 100 %` | `≥ 99.5 %` | `≥ 98 %` | `≥ 95 %` | `< 95%` or missing req. |
+| `G8` | Non-Pivot Foot Slip | Mean patch speed (`z ≤ z_min+2.5 cm`, mid-stance, `abs(wz)≤0.6 rad/s`) | `≤ 0.015 m/s` | `≤ 0.025 m/s` | `≤ 0.05 m/s` | `≤ 0.08 m/s` | `> 0.08 m/s` |
+| `G9` | Ground Penetration | Mean foot penetration below `z = 0` | `≤ 0.5 mm` | `≤ 1 mm` | `≤ 2.5 mm` | `> 2.5 mm` | — |
+| `G9` | Ground Penetration | P99 penetration (`max(raw markers, SMPL)`) | `≤ 3 mm` | `≤ 5 mm` | `≤ 10 mm` | `≤ 20 mm` | `> 20 mm` |
+| `G10` | SMPL Accuracy | Marker MPMPE (frozen `betas` required; SMPL required) | `≤ 10 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 25 mm` | `> 25 mm`, unfrozen `betas`, or missing req. |
+| `G10` | SMPL Accuracy | Flexed vs. straight knee marker error delta | `≤ 3 mm` | `≤ 4 mm` | `≤ 6 mm` | `> 6 mm` | — |
+| `G10` | SMPL Accuracy | Model height error vs. subject height | `≤ 10 mm` | `≤ 15 mm` | `≤ 25 mm` | `> 25 mm` | — |
+| `G11` | Joint Limits | Knee flexion outside `[-10°, 160°]` (`SMPL joints_22`) | `≤ 0.1 %` | `≤ 0.5 %` | `≤ 2 %` | `> 2 %` | Missing req. SMPL |
+
+- **Notes**:
+  - Grading for `G6` uses the root-pelvis proxy; whole-body `lrdt.com_pos` (`com.parquet.field_m`) closure is reported alongside in Section 1 for reference.
+  - `G2` lag is quantized to the 100 Hz integer-frame cross-correlation step (`10.0 ms`); zero-lag `0.0 ms` is consistent with `±5 ms` hardware alignment at this resolution.
+  - `shared_plate_ratio_pct` and `friction_util_p99` (`lrdt.rcof`) are reported as **informational metrics only** and do **not** trigger grade downgrades.
+  - **5 s sliding-window S/A ratio** evaluates non-overlapping 5 s slices (tail slices `< 1 s` skipped) on slice-level optical dropout/gaps, non-pivot slip, dynamics closure, and ground penetration (plus G1 redline check).
+
+## 4. Per-Gate Measured Details
+
+| Run | Gate | Scope | Executed | Result | Detail / Reason |
+| :-: | :--- | :--- | :-: | :-: | :--- |
+| `RUN-005` | G1 Engineering Redlines | `episode_required_modalities` | `True` | **`S`** | passed |
+| `RUN-005` | G2 Hardware Sync | `episode` | `True` | **`S`** | lag=0.0ms (integer-frame step 10.0ms), ratio_ok=True |
+| `RUN-005` | G3 Force Plate Health | `episode_force_plates` | `True` | **`S`** | source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0 |
+| `RUN-005` | G4 Optical Visibility & Gaps | `episode_markers` | `True` | **`A`** | drop=0.0055%, gap_crit=0.04s, gap_aux=0.23s, spikes=0 |
+| `RUN-005` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
+| `RUN-005` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`S`** | root_proxy steady=2.76% all=2.93% (n=29602); com_field_m steady=2.735% all=2.821% |
+| `RUN-005` | G7 CoP Spatial Registration | `required_modality:c3d` | `True` | **`S`** | in_plate=100.000% |
+| `RUN-005` | G8 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00404m/s |
+| `RUN-005` | G9 Ground Penetration | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=0.000mm |
+| `RUN-005` | G10 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.33mm, flex_diff=0.05mm, betas_frozen=True |
+| `RUN-005` | G11 Joint Limits & Smoothness | `episode_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000% |
+
+## 5. Marker Despike / Label-Swap Cleanup Record (`marker-despike-v1`)
+
+- **Pipeline Order**: Executed after LRDT coordinate alignment and before writing Parquet/SMPL/C3D outputs; QC evaluates Gate 4 on the cleaned marker stream.
+- **Detection Rule**: Per-marker frame-to-frame speed threshold = `max(3.0 m/s, 2.0 × per-marker p99.5 consecutive valid speed)`. Simultaneous reciprocal jumps of two markers crossing within `≤ 0.02 m` are classified as a label swap.
+- **Repair Rule**: Label-swap intervals swap the observed positions and `markers_valid` flags between the two markers (no estimation or interpolation). Unpaired single-frame or short ghost spikes are masked (`markers_valid=false`, sentinel value, no interpolation).
+- **Group Result**: Detected **2** event(s); rejected **2** ghost marker sample(s) and restored **42** label-swap marker sample(s); post-clean threshold events = **0**, verified = `True`.
+- **Validity Count**: Pre-clean valid samples `1500319` → post-clean `1500317`; post-clean QC Gate 4 raw spike count = `0`.
+- **Label Swap**: `RWristIn ↔ RThighSide`, dataset frames `14709–14729` (aligned `15211–15231`), `21` frames, `42` marker samples swapped; peak entry cross-speed `~3.8058 m/s`, cross displacement `0.007884 m`.
+- **Ghost Rejected**: `WaistLFront`, dataset frames `6184–6185` (aligned `6686–6687`), `2` frame(s); pre-clean peak speed `3.314 m/s` vs. threshold `3.0 m/s`; action: markers_valid=False for these samples; positions are invalid/0-sentinel, not interpolated.
+- **Traceability**: Authoritative LRDT `processed/` files and original aligned `mocap_100hz.npz` remain unmodified; cleaned markers are cached in `mocap_100hz_clean.npz` with full per-sample records in `meta/marker_despike.json`.

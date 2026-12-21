@@ -1,0 +1,49 @@
+Layered License Notice — BSR-KINEFORCE (Physics-Grounded Multimodal Motion Dataset)
+================================================================================
+
+Copyright (c) 2026 BSR Intelligence Technology Company, Ltd. (南京佰赛睿智能科技有限公司)
+
+1. Dataset Assets (CC BY-NC 4.0)
+--------------------------------
+Applies to:
+  - data_raw_50pt/
+  - data_c3d/
+  - videos/
+  - meta/
+  - assets/
+  - QC_REPORT.md, QC_REPORT-zh.md, README.md, README-zh.md, RELEASE_NOTES.md, RELEASE_MANIFEST.json
+
+Licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+License (CC BY-NC 4.0; no ShareAlike, no NoDerivatives):
+  https://creativecommons.org/licenses/by-nc/4.0/
+  https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Summary of key terms:
+  - You are free to share (copy/redistribute) and adapt (remix/transform/build upon)
+    the material for academic, research, educational, and other NON-COMMERCIAL purposes.
+  - You must give appropriate credit (Attribution).
+  - You may NOT use the material for commercial purposes without a separate written
+    license from the copyright holder.
+  - Commercial licensing inquiries: contact@bsr-robotics.com
+  - Responsible use & privacy: Users must not attempt to re-identify any recorded
+    subject. Privacy or takedown inquiries: contact@bsr-robotics.com
+
+2. Fitted SMPL Parameters (data_smpl/) — AMASS Protocol Alignment
+------------------------------------------------------------------
+Fitted SMPL parameters (trans, poses, betas, joints_22) distributed under data_smpl/
+strictly follow the AMASS open-release protocol and are offered under CC BY-NC 4.0
+for non-commercial academic research ONLY, subject to upstream AMASS, SMPL, and
+Meshcapade license terms.
+
+IMPORTANT: Zero official SMPL / SMPL-H / SMPL-X .pkl body-model weight files or
+proprietary template mesh assets are bundled inside this dataset or repository. Users
+who need body-model weights for mesh skinning/visualization must obtain them directly
+from the official SMPL / AMASS / Meshcapade portals and comply with their terms.
+Commercial use requires separate written authorization from both BSR Intelligence
+Technology Company, Ltd. (contact@bsr-robotics.com) and the SMPL / AMASS rights holders.
+
+3. Processing & Loading Scripts (scripts/, distributed separately)
+------------------------------------------------------------------
+Processing, export, and verification scripts archived under scripts/ are licensed
+under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+unless otherwise noted in the script repository.

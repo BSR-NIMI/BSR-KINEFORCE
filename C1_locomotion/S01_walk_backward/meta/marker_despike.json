@@ -1,0 +1,294 @@
+{
+  "schema": "marker-despike-v1",
+  "method": "adaptive per-marker speed ghost detection; exact relabel for simultaneous swaps; reject unpaired ghost samples",
+  "marker_count": 50,
+  "frames": 30488,
+  "sampling_hz": 100.0,
+  "parameters": {
+    "speed_floor_mps": 3.0,
+    "p99_5_multiplier": 2.0,
+    "speed_threshold_rule": "max(speed_floor_mps, p99_5_multiplier * per-marker p99.5 consecutive-valid speed)",
+    "swap_cross_displacement_max_m": 0.02,
+    "swap_interval_rule": "two markers have a simultaneous threshold event and mutual cross-displacement <= max; swapped frames run from the next frame through the next threshold event of either marker",
+    "non_simultaneous_event_rule": "paired enter/return events reject the intervening samples; a lone event is resolved from the recent pre-event trajectory",
+    "missing_policy": "rejected samples become markers_valid=false; no interpolation or synthetic positions",
+    "frame_index_convention": "dataset_frame_* are 0-based frames in the cropped action dataset; aligned_frame_* = dataset frame + frame_offset; source_frame_ids are original mocap frame_ids"
+  },
+  "frame_offset": 501,
+  "events_detected": 0,
+  "label_swap_events": [],
+  "ghost_reject_events": [],
+  "counts": {
+    "pre_clean_threshold_events": 0,
+    "pre_clean_valid_marker_samples": 1524321,
+    "post_clean_valid_marker_samples": 1524321,
+    "invalidated_marker_samples": 0,
+    "recovered_marker_samples": 0,
+    "ghost_rejected_marker_samples": 0,
+    "changed_marker_samples": 0,
+    "relabelled_marker_samples": 0,
+    "post_clean_threshold_events": 0,
+    "pre_clean_max_speed_mps": 4.0257,
+    "post_clean_max_speed_mps": 4.0257
+  },
+  "post_clean_verified": true,
+  "thresholds_mps": {
+    "LKneeOut": {
+      "p99_5_speed_mps": 2.0056,
+      "threshold_mps": 4.0111,
+      "events": 0
+    },
+    "RToeIn": {
+      "p99_5_speed_mps": 3.3194,
+      "threshold_mps": 6.6388,
+      "events": 0
+    },
+    "LWristOut": {
+      "p99_5_speed_mps": 2.3903,
+      "threshold_mps": 4.7807,
+      "events": 0
+    },
+    "LToeIn": {
+      "p99_5_speed_mps": 3.3979,
+      "threshold_mps": 6.7959,
+      "events": 0
+    },
+    "LUArmHigh": {
+      "p99_5_speed_mps": 1.5084,
+      "threshold_mps": 3.0168,
+      "events": 0
+    },
+    "LWristIn": {
+      "p99_5_speed_mps": 2.2503,
+      "threshold_mps": 4.5007,
+      "events": 0
+    },
+    "LShin": {
+      "p99_5_speed_mps": 2.1758,
+      "threshold_mps": 4.3517,
+      "events": 0
+    },
+    "LAnkleOut": {
+      "p99_5_speed_mps": 3.0117,
+      "threshold_mps": 6.0234,
+      "events": 0
+    },
+    "LElbowOut": {
+      "p99_5_speed_mps": 1.7967,
+      "threshold_mps": 3.5933,
+      "events": 0
+    },
+    "LToeOut": {
+      "p99_5_speed_mps": 3.3137,
+      "threshold_mps": 6.6274,
+      "events": 0
+    },
+    "LToeTip": {
+      "p99_5_speed_mps": 3.5135,
+      "threshold_mps": 7.0269,
+      "events": 0
+    },
+    "LHandIn": {
+      "p99_5_speed_mps": 2.5354,
+      "threshold_mps": 5.0708,
+      "events": 0
+    },
+    "LShoulderBack": {
+      "p99_5_speed_mps": 1.2692,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "HeadLeft": {
+      "p99_5_speed_mps": 1.1683,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "LHeel": {
+      "p99_5_speed_mps": 3.4059,
+      "threshold_mps": 6.8118,
+      "events": 0
+    },
+    "LShoulderTop": {
+      "p99_5_speed_mps": 1.1829,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "HeadTop": {
+      "p99_5_speed_mps": 1.166,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "WaistLBack": {
+      "p99_5_speed_mps": 1.3153,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "LFArm": {
+      "p99_5_speed_mps": 1.9934,
+      "threshold_mps": 3.9869,
+      "events": 0
+    },
+    "LHandOut": {
+      "p99_5_speed_mps": 2.7073,
+      "threshold_mps": 5.4146,
+      "events": 0
+    },
+    "BackLeft": {
+      "p99_5_speed_mps": 1.205,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "BackTop": {
+      "p99_5_speed_mps": 1.1415,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "WaistCBack": {
+      "p99_5_speed_mps": 1.2783,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "BackRight": {
+      "p99_5_speed_mps": 1.1982,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RShoulderBack": {
+      "p99_5_speed_mps": 1.2306,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RUArmHigh": {
+      "p99_5_speed_mps": 1.4098,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "WaistRBack": {
+      "p99_5_speed_mps": 1.2818,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RHeel": {
+      "p99_5_speed_mps": 3.2795,
+      "threshold_mps": 6.5589,
+      "events": 0
+    },
+    "RElbowOut": {
+      "p99_5_speed_mps": 1.6236,
+      "threshold_mps": 3.2473,
+      "events": 0
+    },
+    "LThighFront": {
+      "p99_5_speed_mps": 1.7896,
+      "threshold_mps": 3.5792,
+      "events": 0
+    },
+    "RShoulderTop": {
+      "p99_5_speed_mps": 1.1649,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RHandOut": {
+      "p99_5_speed_mps": 2.5496,
+      "threshold_mps": 5.0993,
+      "events": 0
+    },
+    "RWristOut": {
+      "p99_5_speed_mps": 2.2789,
+      "threshold_mps": 4.5578,
+      "events": 0
+    },
+    "HeadFront": {
+      "p99_5_speed_mps": 1.1238,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RFArm": {
+      "p99_5_speed_mps": 1.8569,
+      "threshold_mps": 3.7137,
+      "events": 0
+    },
+    "HeadRight": {
+      "p99_5_speed_mps": 1.1433,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RWristIn": {
+      "p99_5_speed_mps": 2.1322,
+      "threshold_mps": 4.2644,
+      "events": 0
+    },
+    "WaistLFront": {
+      "p99_5_speed_mps": 1.3295,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RKneeOut": {
+      "p99_5_speed_mps": 1.9555,
+      "threshold_mps": 3.9111,
+      "events": 0
+    },
+    "RAnkleOut": {
+      "p99_5_speed_mps": 2.9186,
+      "threshold_mps": 5.8373,
+      "events": 0
+    },
+    "RShin": {
+      "p99_5_speed_mps": 2.1227,
+      "threshold_mps": 4.2455,
+      "events": 0
+    },
+    "ChestTop": {
+      "p99_5_speed_mps": 1.1166,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RToeOut": {
+      "p99_5_speed_mps": 3.1771,
+      "threshold_mps": 6.3542,
+      "events": 0
+    },
+    "RThighSide": {
+      "p99_5_speed_mps": 1.3633,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RThighFront": {
+      "p99_5_speed_mps": 1.5458,
+      "threshold_mps": 3.0917,
+      "events": 0
+    },
+    "RHandIn": {
+      "p99_5_speed_mps": 2.5381,
+      "threshold_mps": 5.0763,
+      "events": 0
+    },
+    "WaistRFront": {
+      "p99_5_speed_mps": 1.3072,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "RToeTip": {
+      "p99_5_speed_mps": 3.4086,
+      "threshold_mps": 6.8171,
+      "events": 0
+    },
+    "ChestLow": {
+      "p99_5_speed_mps": 1.2028,
+      "threshold_mps": 3.0,
+      "events": 0
+    },
+    "LThighSide": {
+      "p99_5_speed_mps": 1.4322,
+      "threshold_mps": 3.0,
+      "events": 0
+    }
+  },
+  "input_file": "mocap_100hz.npz",
+  "input_sha256": "54f7bfdce11fc68d7bbe1ad1cd4bae42fe3ba44484ec4a4f9e51d146f87fa012",
+  "output_file": "mocap_100hz_clean.npz",
+  "crop_aligned_start": 501,
+  "crop_aligned_end_exclusive": 30989,
+  "source": "aligned mocap markers (LRDT-derived in this release)",
+  "applied_before": "step2 raw_50pt packaging, SMPL fit, C3D marker export, and QC Gate4"
+}
