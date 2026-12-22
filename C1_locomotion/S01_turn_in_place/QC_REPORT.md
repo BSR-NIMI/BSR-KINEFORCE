@@ -4,7 +4,7 @@
 
 - **Dataset Directory**: `BSR-KINEFORCE/C1_locomotion/S01_turn_in_place`
 - **QC Profile**: `lrts_cross40_50pt_v1`
-- **Generated At (UTC)**: `2026-12-22T02:09:29.143384+00:00` (elapsed `54.77 s`)
+- **Generated At (UTC)**: `2026-12-22T02:44:45.592662+00:00` (elapsed `59.81 s`)
 - **Total Scale**: `1` episode(s) / `5.01` min
 - **Episode Grade Distribution**: `S=0` · `A=0` · `B=1` · `C=0` · `Reject=0`
 - **Full-Episode Train-Eligible (S/A)**: `0/1` | **Mean 5 s Window S/A Ratio**: `98.11%`
