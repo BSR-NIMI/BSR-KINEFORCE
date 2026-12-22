@@ -4,7 +4,7 @@
 
 - **Dataset Directory**: `BSR-KINEFORCE/C1_locomotion/S01_walk_fast`
 - **QC Profile**: `lrts_cross40_50pt_v1`
-- **Generated At (UTC)**: `2026-12-21T03:29:39.353692+00:00` (elapsed `57.08 s`)
+- **Generated At (UTC)**: `2026-12-22T02:04:18.483428+00:00` (elapsed `59.17 s`)
 - **Total Scale**: `1` episode(s) / `5.15` min
 - **Episode Grade Distribution**: `S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
 - **Full-Episode Train-Eligible (S/A)**: `1/1` | **Mean 5 s Window S/A Ratio**: `98.38%`

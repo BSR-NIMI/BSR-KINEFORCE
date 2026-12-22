@@ -65,7 +65,7 @@ BSR-KINEFORCE/
         │   ├── stats.json                     # 通道均值/标准差/最值（50点 + GRF + SMPL）
         │   ├── episodes.parquet               # 试次索引、动作、质量等级、受试者信息
         │   ├── tasks.parquet
-        │   ├── subtasks.parquet
+        │   ├── subtasks.parquet                     # 细粒度直行/转弯分段、方向、转角与语义描述
         │   └── qc_report.json                 # 该动作的质量报告（机读版）
         ├── data_raw_50pt/chunk-000/file-000.parquet
         ├── data_c3d/S01_C1_<action>_RUNxxx_0kg_20261216.c3d
@@ -116,6 +116,7 @@ BSR-KINEFORCE/
 - **可空字段与缺测语义**：l1.in_stance_{left, right}、l1.contact_mode（l1.contact_mode_valid=true 时为 0=腾空、1=左脚、2=右脚、3=双脚）、l1.gait_state_{left, right}、l1.friction_util_{left, right}、l1.slip_flag_{left, right}、l1.impact_flag_{left, right} 与单脚 CoP 均支持可空；接触或力板归属未知时存储为 null（同时 l1.in_stance_{left, right}_valid=false、l1.unknown_{left, right}=true）。光学缺测 marker（observation.markers_valid=false）、无效骨架（observation.bones_valid=false）与 1000 Hz 净合力缺测样本（observation.ft_total_grf_1000hz_valid=false）均由有效掩码显式标出（向量使用 0 哨兵，1000 Hz 净合力样本保留 null）。
 - **C3D 测力台规格**：每份 C3D 文件提供 100 Hz 50 点轨迹与同步的 **40 块 Type-2 力台 × 1000 Hz** 校准波形，板面位于 z = 0 m，力矩以国际单位制表示并参考板面原点。
 - **滑步指标定义**：取 z <= z_min(t) + 2.5 cm 范围内的足底接触点计算平均水平速度（l1.slip_flag_{left, right} 阈值 0.10 m/s；主质检统计非枢轴中支撑阶段 gait_state==3）。
+- **子动作与转弯区间标注**：每个动作的 meta/subtasks.parquet 按 [start_frame, end_frame) 区间细粒度切分出稳定直行（walk_slow、walk_normal、walk_fast、walk_backward、walk_sideways）、定向转弯（walk_{slow, normal, fast, backward}_turn_{left, right}、turn_in_place_{left, right}）、静止停顿（stand_still）与板外过渡段（walk_transition_off_plate），并同步提供 turn_direction、turn_angle_deg、mean_forward_speed_mps、英文语义描述 description 及逐段 QC 等级。
 - **SMPL（50 Hz）与 AMASS NPZ**：受试者 S01 的六个动作共享冻结一致的体型参数（betas）与 50 点皮肤偏置。SMPL 第 i 帧严格对齐 100 Hz 主表第 2i 帧（记录于 source_main_frame_index），并在 50 Hz Parquet（可空字段）与 AMASS NPZ（定长数组配 in_stance_{left, right}_valid，未知 gait_state 使用 -1）中同步提供支撑、步段、共享/未知与受力有效性标记。
 
 ## 4. Python 快速加载示例
