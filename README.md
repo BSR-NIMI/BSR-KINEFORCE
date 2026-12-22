@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  🌐 <b>Language / 语言</b>: <b>English</b> &nbsp;|&nbsp; <a href="https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE/blob/main/README-zh.md">简体中文 (README-zh.md)</a>
+  🌐 <b>Language / 语言</b>: <b>English</b> &nbsp;|&nbsp; <a href="README-zh.md">简体中文 (README-zh.md)</a>
 </p>
 
 ---
