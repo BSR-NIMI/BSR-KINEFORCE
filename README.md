@@ -1,26 +1,3 @@
----
-license: cc-by-nc-4.0
-task_categories:
-  - robotics
-tags:
-  - humanoid
-  - whole-body-control
-  - motion-capture
-  - force-plate
-  - ground-reaction-force
-  - smpl
-  - amass
-  - c3d
-  - video
-  - lerobot
-pretty_name: BSR-KINEFORCE — Physics-Grounded Multimodal Motion Dataset
-configs:
-  - config_name: default
-    data_files:
-      - split: metadata
-        path: meta/kineforce_metadata.parquet
----
-
 <p align="center">
   <a href="https://kineforce.bsr-robotics.com">
     <img src="assets/bsr-logo.png" alt="BSR 佰赛睿" width="620">
