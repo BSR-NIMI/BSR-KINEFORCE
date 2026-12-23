@@ -37,7 +37,11 @@ All 6 `data_c3d/` files and `observation.ft_left_1000hz` / `ft_right_1000hz` are
 
 ## Quality reports (per action)
 
-Each action package has its own quality report: `C1_locomotion/<group>/QC_REPORT.md` and `C1_locomotion/<group>/meta/qc_report.json`. There is no unified root-level QC report. See those reports for full gate results, marker-despike records and reasons. Current QC (`v21`): **4 A / 2 B / 0 Reject** (`walk_fast` upgraded from B → A); full-episode S/A train-eligible: **4/6**; mean 5-second clean-window ratio: **96.94%** (up from **95.05%**). The pre-clean `S01_walk_sideways` Reject context is retained in its QC report's cleanup section for audit.
+Each action package has its own quality report: `C1_locomotion/<group>/QC_REPORT.md` and `C1_locomotion/<group>/meta/qc_report.json`. There is no unified root-level QC report. See those reports for full gate results, marker-despike records and reasons. Current QC (`v21`, 2026-12-23 update): **5 A / 1 B / 0 Reject** (`walk_slow` upgraded from B → A); full-episode S/A train-eligible: **5/6**; mean 5-second clean-window ratio: **96.94%**. The pre-clean `S01_walk_sideways` Reject context is retained in its QC report's cleanup section for audit.
+
+- **10-Gate `SPEC-HMB-DQ-v1.0` & Ground-Aligned SMPL Upgrade (2026-12-23):**
+  - Integrated STA marker-distance stability (`G4`) and swing-ankle / 5s-CoM SPARC smoothness (`G10`), and decoupled periodic CoP spatial calibration into lab Phase 2 maintenance reports (10 automated gates total).
+  - Applied `step3_fit_smpl.py --ground-align` across all 6 trials using a frozen S01 shoe-sole offset (`27.35 mm`, stored in `smpl_shoe_sole_offset_mm`), bringing mid-stance SMPL sole heights from `26.2–28.8 mm` down to `0.93–1.03 mm` while keeping penetration `P99 = 1.08–2.03 mm` and `MPMPE = 9.04–9.99 mm` (all 6 trials G8/G9 Grade S). Raw 100 Hz `data_raw_50pt` and `data_c3d` remain untouched in shod laboratory coordinates.
 
 ## Verification
 

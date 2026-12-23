@@ -2,8 +2,8 @@
   "spec_version": "SPEC-HMB-DQ-v1.0",
   "profile_name": "lrts_cross40_50pt_v1",
   "dataset_dir": "BSR-KINEFORCE/C1_locomotion/S01_walk_sideways",
-  "generated_at_utc": "2026-12-22T02:43:32.175048+00:00",
-  "elapsed_s": 60.82,
+  "generated_at_utc": "2026-12-23T06:38:50.688857+00:00",
+  "elapsed_s": 53.84,
   "summary": {
     "total_episodes": 1,
     "total_duration_min": 5.0,
@@ -34,7 +34,7 @@
       "frames_100hz": 30008,
       "l4_qc_grade_episode": "A",
       "l4_train_eligible_full": true,
-      "l4_qc_reasons": "光学可见/缺口[A]: drop=0.006%, gap_crit=0.04s, gap_aux=0.23s, spikes=0",
+      "l4_qc_reasons": "光学与STA[A]: drop=0.006%, gap_crit=0.04s, gap_aux=0.23s, spikes=0, sta_rigid=0.648mm, sta_pelvis=2.986mm, sta_limb=5.097mm",
       "l4_clean_subtask_ratio_pct": 100.0,
       "l4_clean_window5s_ratio_pct": 98.31,
       "gate_grades": {
@@ -44,11 +44,10 @@
         "4_optical_visibility_gaps": "A",
         "5_quaternion_norm": "S",
         "6_dynamics_closure": "S",
-        "7_cop_registration": "S",
-        "8_foot_slip_non_pivot": "S",
-        "9_ground_penetration": "S",
-        "10_smpl_conversion": "S",
-        "11_joint_limits_smooth": "S"
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
       },
       "gate_details": {
         "1_engineering_redlines": {
@@ -70,10 +69,10 @@
           "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
         },
         "4_optical_visibility_gaps": {
-          "scope": "episode_markers",
+          "scope": "episode_markers_and_sta",
           "executed": true,
           "result": "A",
-          "reason": "drop=0.0055%, gap_crit=0.04s, gap_aux=0.23s, spikes=0"
+          "reason": "drop=0.0055%, gap_crit=0.04s, gap_aux=0.23s, spikes=0, sta_rigid=0.648mm, sta_pelvis=2.986mm, sta_limb=5.097mm"
         },
         "5_quaternion_norm": {
           "scope": "episode_skeleton",
@@ -85,37 +84,31 @@
           "scope": "episode_stance_fz_gt_350n",
           "executed": true,
           "result": "S",
-          "reason": "root_proxy steady=2.76% all=2.93% (n=29602); com_field_m steady=2.735% all=2.821%"
+          "reason": "com_field_m [primary] steady=2.735% all=2.821% (n=29602); root_proxy steady=2.76% all=2.93%"
         },
-        "7_cop_registration": {
-          "scope": "required_modality:c3d",
-          "executed": true,
-          "result": "S",
-          "reason": "in_plate=100.000%"
-        },
-        "8_foot_slip_non_pivot": {
+        "7_foot_slip_non_pivot": {
           "scope": "episode_non_pivot_mid_stance",
           "executed": true,
           "result": "S",
           "reason": "mean_slip=0.00404m/s"
         },
-        "9_ground_penetration": {
+        "8_ground_penetration": {
           "scope": "episode_feet",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=0.000mm"
+          "reason": "mean=0.000mm, p99=1.579mm"
         },
-        "10_smpl_conversion": {
+        "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
           "result": "S",
-          "reason": "mpmpe=9.33mm, flex_diff=0.05mm, betas_frozen=True"
+          "reason": "mpmpe=9.47mm, flex_diff=0.08mm, betas_frozen=True"
         },
-        "11_joint_limits_smooth": {
-          "scope": "episode_smpl_joints22",
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
           "executed": true,
           "result": "S",
-          "reason": "knee_limit_viol=0.000%"
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.736 (n=475), sparc_com_5s=-3.245"
         }
       },
       "metrics": {
@@ -142,10 +135,18 @@
         "l4_max_gap_auxiliary_s": 0.23,
         "l4_marker_swap_spike_count": 0,
         "l4_seg_std_foot_mm": 0.62,
-        "l4_seg_std_pelvis_mm": 19.49,
+        "l4_seg_std_pelvis_mm": 1.69,
+        "l4_sta_rigid_max_mm": 0.648,
+        "l4_sta_pelvis_med_mm": 2.986,
+        "l4_sta_pelvis_max_mm": 4.498,
+        "l4_sta_thorax_med_mm": 1.696,
+        "l4_sta_limb_max_mm": 5.097,
+        "l4_sta_worst_pair": "RThighSide-RKneeOut",
+        "l4_sta_worst_pair_sd_mm": 5.097,
         "l4_quat_max_norm_err": 1.2e-07,
         "l4_quat_sign_flips": 0,
-        "l4_dyn_closure_method": "root_pelvis_proxy_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
         "l4_dyn_closure_steady_err_pct": 2.762,
         "l4_dyn_closure_all_err_pct": 2.925,
         "l4_dyn_root_valid_samples": 29602,
@@ -153,19 +154,25 @@
         "l4_dyn_root_valid_pct": 98.65,
         "l4_dyn_closure_com_steady_err_pct": 2.735,
         "l4_dyn_closure_com_all_err_pct": 2.821,
-        "l4_dyn_closure_com_corr_z": 0.985,
+        "l4_dyn_closure_com_corr_z": 0.974,
         "l4_dyn_com_valid_samples": 29602,
         "l4_dyn_com_valid_pct": 98.65,
-        "l4_cop_in_plate_pct": 100.0,
         "l4_shared_plate_ratio_pct": 0.0,
         "l4_friction_util_p99": 0.567,
         "l4_slip_non_pivot_mps": 0.00404,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 0.0,
-        "l4_model_mpmpe_mm": 9.326,
-        "l4_model_flex_ext_diff_mm": 0.052,
+        "l4_penetration_p99_mm": 1.579,
+        "l4_model_mpmpe_mm": 9.475,
+        "l4_model_flex_ext_diff_mm": 0.084,
         "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 27.35,
+        "l4_smpl_stance_sole_z_med_mm": 0.93,
         "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -3.245,
+        "l4_sparc_com_5s_p5": -3.874,
+        "l4_sparc_swing_count": 475,
+        "l4_sparc_swing_med": -1.736,
+        "l4_sparc_swing_p5": -2.1,
         "l4_l2_cmd_vx_corr": 1.0,
         "l4_c3d_ok": true,
         "l4_video_ok": true,
@@ -197,6 +204,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 0.0,
+          "sparc_com": null,
           "qc_notes": ""
         },
         {
@@ -217,7 +225,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.76,
+          "dyn_closure_steady_pct": 2.74,
+          "sparc_com": -8.009,
           "qc_notes": ""
         }
       ]

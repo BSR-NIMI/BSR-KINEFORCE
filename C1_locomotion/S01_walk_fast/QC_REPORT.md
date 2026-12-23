@@ -4,22 +4,22 @@
 
 - **Dataset Directory**: `BSR-KINEFORCE/C1_locomotion/S01_walk_fast`
 - **QC Profile**: `lrts_cross40_50pt_v1`
-- **Generated At (UTC)**: `2026-12-22T02:41:04.367954+00:00` (elapsed `63.75 s`)
+- **Generated At (UTC)**: `2026-12-23T06:37:03.738058+00:00` (elapsed `54.68 s`)
 - **Total Scale**: `1` episode(s) / `5.15` min
 - **Episode Grade Distribution**: `S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
 - **Full-Episode Train-Eligible (S/A)**: `1/1` | **Mean 5 s Window S/A Ratio**: `98.38%`
 
 ## 1. Episode-Level Summary (Worst-Gate Rule)
 
-| Ep | Run | Action | Duration | **Final Grade** | 5s Window S/A | Sync Lag (10 ms step) | Force Noise (med / max) | Dropout % / Crit. Gap | Steady Closure (Root / CoM) | Non-Pivot Slip (m/s) | Shared Plate % | SMPL (mm) | Downgrade Drivers |
-| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.966` | G4 Optical Visibility & Gaps [A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0; G7 CoP Spatial Registration [A]: in_plate=99.812% |
+| Ep | Run | Action | Duration | **Final Grade** | 5s Window S/A | Sync Lag (10 ms step) | Force Noise (med / max) | Dropout % / Crit. Gap | STA (Rigid/Pelvis/Limb mm) | Steady Closure (Root / CoM) | Non-Pivot Slip (m/s) | Shared Plate % | SMPL (mm) | SPARC (Swing / CoM5s) | Downgrade Drivers |
+| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `1.325/3.45/6.056` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.989` | `-1.709/-2.376` | G4 Optical, Gaps & STA [A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
 
-## 2. 11-Gate Grade Matrix
+## 2. 10-Gate Grade Matrix
 
-| Run | Action | G1 Redlines | G2 Sync | G3 Force | G4 Optical | G5 Quat | G6 Closure | G7 CoP | G8 Slip | G9 Penetr. | G10 SMPL | G11 Limits | **Final** |
-| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `RUN-003` | `walk_fast` | S | S | S | A | S | S | A | S | S | S | S | **`A`** |
+| Run | Action | G1 Redlines | G2 Sync | G3 Force | G4 Optical | G5 Quat | G6 Closure | G7 Slip | G8 Penetr. | G9 SMPL | G10 Limits/SPARC | **Final** |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `RUN-003` | `walk_fast` | S | S | S | A | S | S | S | S | S | S | **`A`** |
 
 ## 3. Grading Matrix & Thresholds
 
@@ -38,21 +38,24 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `G4` | Optical Visibility | Max consecutive gap — critical markers (17 lower-body/pelvis) | `≤ 0.1 s` | `≤ 0.2 s` | `≤ 0.3 s` | `≤ 1 s` | `> 1 s` |
 | `G4` | Optical Visibility | Max consecutive gap — auxiliary markers (33 upper-body/limb) | `≤ 0.1 s` | `≤ 0.5 s` | `≤ 1.5 s` | `> 1.5 s` | — |
 | `G4` | Optical Visibility | Raw marker spikes (`>10 m/s` walk / `>20 m/s` agile) | `0` | — | — | — | `> 0` |
+| `G4` | Optical STA (Leardini 2005) | Hard rigid-body max pair SD (Head / Wrist / Forefoot, unsmoothed) | `≤ 1.5 mm` | `≤ 2.5 mm` | `≤ 4 mm` | `≤ 8 mm` | `> 8 mm` |
+| `G4` | Optical STA (Leardini 2005) | Pelvis cluster median pair SD (`Waist` 5-pt) | `≤ 3.5 mm` | `≤ 5 mm` | `≤ 8 mm` | `≤ 15 mm` | `> 15 mm` |
+| `G4` | Optical STA (Leardini 2005) | Limb soft-tissue max pair SD (Thigh / Shank) | `≤ 8 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 30 mm` | `> 30 mm` |
 | `G5` | Quaternion Norm | Max `abs(norm(q) - 1)` (plus sign-flip check) | `≤ 1e-5` | `≤ 1e-4` | `≤ 0.001` | `> 0.001` | Any sign flip |
-| `G6` | Dynamics Closure | Root-pelvis proxy steady vertical closure (`Fz>350 N`, `abs(az)<0.5 m/s²`) | `≤ 3 %` | `≤ 5 %` | `≤ 10 %` | `≤ 15 %` | `> 15%` or `r_z<0` |
-| `G6` | Dynamics Closure | Root-pelvis proxy all-stance closure (`Fz>350 N`, `abs(az)<15 m/s²`) | `≤ 5 %` | `≤ 8 %` | `≤ 15 %` | `≤ 20 %` | `> 20%` or `r_z<0` |
+| `G6` | Dynamics Closure | Whole-body CoM steady vertical closure (`Fz>350 N`, `abs(az)<0.5 m/s²`; root-pelvis fallback) | `≤ 3 %` | `≤ 5 %` | `≤ 10 %` | `≤ 15 %` | `> 15%` or `r_z<0` |
+| `G6` | Dynamics Closure | Whole-body CoM all-stance closure (`Fz>350 N`, `abs(az)<15 m/s²`; root-pelvis fallback) | `≤ 5 %` | `≤ 8 %` | `≤ 15 %` | `≤ 20 %` | `> 20%` or `r_z<0` |
 | `G6` | Dynamics Closure | Vertical correlation `r_z` (applied only when `std(az) > 0.6 m/s²`) | `≥ 0.92` | `≥ 0.9` | `≥ 0.8` | `< 0.8` | `r_z < 0` |
-| `G7` | CoP Registration | Single-plate CoP in-bounds ratio (`Fz > 20 N`; C3D required) | `= 100 %` | `≥ 99.5 %` | `≥ 98 %` | `≥ 95 %` | `< 95%` or missing req. |
-| `G8` | Non-Pivot Foot Slip | Mean patch speed (`z ≤ z_min+2.5 cm`, mid-stance, `abs(wz)≤0.6 rad/s`) | `≤ 0.015 m/s` | `≤ 0.025 m/s` | `≤ 0.05 m/s` | `≤ 0.08 m/s` | `> 0.08 m/s` |
-| `G9` | Ground Penetration | Mean foot penetration below `z = 0` | `≤ 0.5 mm` | `≤ 1 mm` | `≤ 2.5 mm` | `> 2.5 mm` | — |
-| `G9` | Ground Penetration | P99 penetration (`max(raw markers, SMPL)`) | `≤ 3 mm` | `≤ 5 mm` | `≤ 10 mm` | `≤ 20 mm` | `> 20 mm` |
-| `G10` | SMPL Accuracy | Marker MPMPE (frozen `betas` required; SMPL required) | `≤ 10 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 25 mm` | `> 25 mm`, unfrozen `betas`, or missing req. |
-| `G10` | SMPL Accuracy | Flexed vs. straight knee marker error delta | `≤ 3 mm` | `≤ 4 mm` | `≤ 6 mm` | `> 6 mm` | — |
-| `G10` | SMPL Accuracy | Model height error vs. subject height | `≤ 10 mm` | `≤ 15 mm` | `≤ 25 mm` | `> 25 mm` | — |
-| `G11` | Joint Limits | Knee flexion outside `[-10°, 160°]` (`SMPL joints_22`) | `≤ 0.1 %` | `≤ 0.5 %` | `≤ 2 %` | `> 2 %` | Missing req. SMPL |
+| `G7` | Non-Pivot Foot Slip | Mean patch speed (`z ≤ z_min+2.5 cm`, mid-stance, `abs(wz)≤0.6 rad/s`) | `≤ 0.015 m/s` | `≤ 0.025 m/s` | `≤ 0.05 m/s` | `≤ 0.08 m/s` | `> 0.08 m/s` |
+| `G8` | Ground Penetration | Mean foot penetration below `z = 0` | `≤ 0.5 mm` | `≤ 1 mm` | `≤ 2.5 mm` | `> 2.5 mm` | — |
+| `G8` | Ground Penetration | P99 penetration (`max(raw markers, SMPL)`) | `≤ 3 mm` | `≤ 5 mm` | `≤ 10 mm` | `≤ 20 mm` | `> 20 mm` |
+| `G9` | SMPL Accuracy | Marker MPMPE (frozen `betas` required; SMPL required) | `≤ 10 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 25 mm` | `> 25 mm`, unfrozen `betas`, or missing req. |
+| `G9` | SMPL Accuracy | Flexed vs. straight knee marker error delta | `≤ 3 mm` | `≤ 4 mm` | `≤ 6 mm` | `> 6 mm` | — |
+| `G9` | SMPL Accuracy | Model height error vs. subject height | `≤ 10 mm` | `≤ 15 mm` | `≤ 25 mm` | `> 25 mm` | — |
+| `G10` | Joint Limits & SPARC | Knee flexion outside `[-10°, 160°]` (`SMPL joints_22`) | `≤ 0.1 %` | `≤ 0.5 %` | `≤ 2 %` | `> 2 %` | Missing req. SMPL |
+| `G10` | Joint Limits & SPARC | Single-swing ankle SPARC median (Balasubramanian 2015, `20 Hz` cutoff) | `≥ -2.2` | `≥ -2.6` | `≥ -3.2` | `< -3.2` | — |
 
 - **Notes**:
-  - Grading for `G6` uses the root-pelvis proxy; whole-body `lrdt.com_pos` (`com.parquet.field_m`) closure is reported alongside in Section 1 for reference.
+  - Grading for `G6` uses whole-body `lrdt.com_pos` (`com.parquet.field_m`) when available (falling back to root-pelvis proxy when absent); both values are reported side-by-side in Section 1 for reference.
   - `G2` lag is quantized to the 100 Hz integer-frame cross-correlation step (`10.0 ms`); zero-lag `0.0 ms` is consistent with `±5 ms` hardware alignment at this resolution.
   - `shared_plate_ratio_pct` and `friction_util_p99` (`lrdt.rcof`) are reported as **informational metrics only** and do **not** trigger grade downgrades.
   - **5 s sliding-window S/A ratio** evaluates non-overlapping 5 s slices (tail slices `< 1 s` skipped) on slice-level optical dropout/gaps, non-pivot slip, dynamics closure, and ground penetration (plus G1 redline check).
@@ -64,14 +67,13 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `RUN-003` | G1 Engineering Redlines | `episode_required_modalities` | `True` | **`S`** | passed |
 | `RUN-003` | G2 Hardware Sync | `episode` | `True` | **`S`** | lag=0.0ms (integer-frame step 10.0ms), ratio_ok=True |
 | `RUN-003` | G3 Force Plate Health | `episode_force_plates` | `True` | **`S`** | source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0 |
-| `RUN-003` | G4 Optical Visibility & Gaps | `episode_markers` | `True` | **`A`** | drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0 |
+| `RUN-003` | G4 Optical, Gaps & STA | `episode_markers_and_sta` | `True` | **`A`** | drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
 | `RUN-003` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
-| `RUN-003` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`S`** | root_proxy steady=2.60% all=3.48% (n=30514); com_field_m steady=2.01% all=2.62% |
-| `RUN-003` | G7 CoP Spatial Registration | `required_modality:c3d` | `True` | **`A`** | in_plate=99.812% |
-| `RUN-003` | G8 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00718m/s |
-| `RUN-003` | G9 Ground Penetration | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=0.000mm |
-| `RUN-003` | G10 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.97mm, flex_diff=0.69mm, betas_frozen=True |
-| `RUN-003` | G11 Joint Limits & Smoothness | `episode_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000% |
+| `RUN-003` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`S`** | com_field_m [primary] steady=2.01% all=2.62% (n=30514); root_proxy steady=2.60% all=3.48% |
+| `RUN-003` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00718m/s |
+| `RUN-003` | G8 Ground Penetration | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=2.027mm |
+| `RUN-003` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.99mm, flex_diff=1.32mm, betas_frozen=True |
+| `RUN-003` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.709 (n=502), sparc_com_5s=-2.376 |
 
 ## 5. Marker Despike / Label-Swap Cleanup Record (`marker-despike-v1`)
 

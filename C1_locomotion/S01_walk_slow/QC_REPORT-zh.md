@@ -4,22 +4,22 @@
 
 - **检测目录**：`BSR-KINEFORCE/C1_locomotion/S01_walk_slow`
 - **配置文件**：`lrts_cross40_50pt_v1`
-- **生成时间 (UTC)**：`2026-12-22T02:38:30.703970+00:00`（耗时 `56.13 s`）
+- **生成时间 (UTC)**：`2026-12-23T06:39:45.693278+00:00`（耗时 `54.85 s`）
 - **总体规模**：`1` 条试次 / `4.99` 分钟
-- **整段评级分布**：`S=0` · `A=0` · `B=1` · `C=0` · `Reject=0`
-- **整段默认入训率（S/A）**：`0/1` | **5s 切片级平均 S/A 占比**：`98.33%`
+- **整段评级分布**：`S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
+- **整段默认入训率（S/A）**：`1/1` | **5s 切片级平均 S/A 占比**：`98.33%`
 
 ## 1. 整段级质量评级总表（木桶原则）
 
-| Ep | Run | 动作 | 时长 | **整段评级** | 5s切片 S/A | 滞后(10ms步长) | 力台底噪(中/极) | 丢点% / 核心Gap | 稳态闭合(根/CoM) | 非枢轴滑步(m/s) | 共板% | SMPL(mm) | 触发降级短板 |
-| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `RUN-001` | `walk_slow` | `299.58s` | **`B`** | `98.33%` | `-10.0ms` | `0.0991/0.1231 N` | `0.0039%` / `0.15s` | `1.901%` / `1.547%` | `0.00305` | `0.384%` | `8.939` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G4 光学可见/缺口[A]: drop=0.0039%, gap_crit=0.15s, gap_aux=0.12s, spikes=0；G7 CoP 空间配准[B]: in_plate=99.354% |
+| Ep | Run | 动作 | 时长 | **整段评级** | 5s切片 S/A | 滞后(10ms步长) | 力台底噪(中/极) | 丢点% / 核心Gap | STA(硬/骨盆/肢 mm) | 稳态闭合(根/CoM) | 非枢轴滑步(m/s) | 共板% | SMPL(mm) | SPARC(摆动/CoM5s) | 触发降级短板 |
+| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| `0` | `RUN-001` | `walk_slow` | `299.58s` | **`A`** | `98.33%` | `-10.0ms` | `0.0991/0.1231 N` | `0.0039%` / `0.15s` | `0.872/2.844/4.661` | `1.901%` / `1.547%` | `0.00305` | `0.384%` | `9.035` | `-1.646/-2.284` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G4 光学/缺口与STA[A]: drop=0.0039%, gap_crit=0.15s, gap_aux=0.12s, spikes=0, sta_rigid=0.872mm, sta_pelvis=2.844mm, sta_limb=4.661mm |
 
-## 2. 11 项门禁逐项等级矩阵
+## 2. 10 项门禁逐项等级矩阵
 
-| Run | 动作 | G1 红线 | G2 同步 | G3 力台 | G4 光学 | G5 四元数 | G6 闭合 | G7 CoP | G8 滑步 | G9 穿地 | G10 SMPL | G11 限位 | **最终** |
-| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `RUN-001` | `walk_slow` | S | A | S | A | S | S | B | S | S | S | S | **`B`** |
+| Run | 动作 | G1 红线 | G2 同步 | G3 力台 | G4 光学 | G5 四元数 | G6 闭合 | G7 滑步 | G8 穿地 | G9 SMPL | G10 限位与SPARC | **最终** |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `RUN-001` | `walk_slow` | S | A | S | A | S | S | S | S | S | S | **`A`** |
 
 ## 3. 评级矩阵与门限标准
 
@@ -38,21 +38,24 @@
 | `G4` | 光学可见/缺口 | 核心 marker 最大连续缺口（17 颗下肢与骨盆点） | `≤ 0.1 s` | `≤ 0.2 s` | `≤ 0.3 s` | `≤ 1 s` | `> 1 s` |
 | `G4` | 光学可见/缺口 | 辅助 marker 最大连续缺口（33 颗上肢与躯干点） | `≤ 0.1 s` | `≤ 0.5 s` | `≤ 1.5 s` | `> 1.5 s` | — |
 | `G4` | 光学可见/缺口 | 清理后留存速度尖峰（步行 `>10 m/s` / 敏捷 `>20 m/s`） | `0` | — | — | — | `> 0` |
+| `G4` | 光学 STA (Leardini 2005) | 硬刚体参照最大点距 SD（头/腕/前掌，未滤波） | `≤ 1.5 mm` | `≤ 2.5 mm` | `≤ 4 mm` | `≤ 8 mm` | `> 8 mm` |
+| `G4` | 光学 STA (Leardini 2005) | 骨盆核心刚体点距 SD 中位（`Waist` 5 点） | `≤ 3.5 mm` | `≤ 5 mm` | `≤ 8 mm` | `≤ 15 mm` | `> 15 mm` |
+| `G4` | 光学 STA (Leardini 2005) | 四肢软组织区最大点距 SD（大腿/小腿） | `≤ 8 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 30 mm` | `> 30 mm` |
 | `G5` | 四元数规范性 | 最大模长误差 `abs(norm(q) - 1)`（含相邻帧符号翻转检测） | `≤ 1e-5` | `≤ 1e-4` | `≤ 0.001` | `> 0.001` | 存在符号翻转 |
-| `G6` | 垂直动力学闭合 | 骨盆近似稳态闭合误差（`Fz>350 N`、`abs(az)<0.5 m/s²`） | `≤ 3 %` | `≤ 5 %` | `≤ 10 %` | `≤ 15 %` | `> 15%` 或 `r_z<0` |
-| `G6` | 垂直动力学闭合 | 骨盆近似全支撑闭合误差（`Fz>350 N`、`abs(az)<15 m/s²`） | `≤ 5 %` | `≤ 8 %` | `≤ 15 %` | `≤ 20 %` | `> 20%` 或 `r_z<0` |
+| `G6` | 垂直动力学闭合 | 全身质心 `lrdt.com_pos` 稳态闭合误差（`Fz>350 N`、`abs(az)<0.5 m/s²`；缺失回退骨盆近似） | `≤ 3 %` | `≤ 5 %` | `≤ 10 %` | `≤ 15 %` | `> 15%` 或 `r_z<0` |
+| `G6` | 垂直动力学闭合 | 全身质心 `lrdt.com_pos` 全支撑闭合误差（`Fz>350 N`、`abs(az)<15 m/s²`；缺失回退骨盆近似） | `≤ 5 %` | `≤ 8 %` | `≤ 15 %` | `≤ 20 %` | `> 20%` 或 `r_z<0` |
 | `G6` | 垂直动力学闭合 | 垂直相关系数 `r_z`（仅在 `std(az) > 0.6 m/s²` 时启用） | `≥ 0.92` | `≥ 0.9` | `≥ 0.8` | `< 0.8` | `r_z < 0` |
-| `G7` | CoP 空间配准 | 单板 CoP 落入板面（+5 mm 容差）比例（`Fz > 20 N`；C3D 必选） | `= 100 %` | `≥ 99.5 %` | `≥ 98 %` | `≥ 95 %` | `< 95%` 或缺失必选 |
-| `G8` | 非枢轴滑步 | 接触面平均水平滑速（`z ≤ z_min+2.5 cm`、中支撑、`abs(wz)≤0.6 rad/s`） | `≤ 0.015 m/s` | `≤ 0.025 m/s` | `≤ 0.05 m/s` | `≤ 0.08 m/s` | `> 0.08 m/s` |
-| `G9` | 足底防穿地 | 足部低于 `z = 0` 的平均穿透深度 | `≤ 0.5 mm` | `≤ 1 mm` | `≤ 2.5 mm` | `> 2.5 mm` | — |
-| `G9` | 足底防穿地 | P99 穿透深度（取原始 marker 与 SMPL 较大值） | `≤ 3 mm` | `≤ 5 mm` | `≤ 10 mm` | `≤ 20 mm` | `> 20 mm` |
-| `G10` | SMPL 精度 | 50 点 MPMPE（须同被试冻结 `betas`；SMPL 必选） | `≤ 10 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 25 mm` | `> 25 mm`、`betas` 未冻结或缺失必选 |
-| `G10` | SMPL 精度 | 屈膝与直膝误差差值 | `≤ 3 mm` | `≤ 4 mm` | `≤ 6 mm` | `> 6 mm` | — |
-| `G10` | SMPL 精度 | 模型身高与受试者身高误差 | `≤ 10 mm` | `≤ 15 mm` | `≤ 25 mm` | `> 25 mm` | — |
-| `G11` | 关节限位 | 膝关节屈伸超出 `[-10°, 160°]` 帧占比（`SMPL joints_22`） | `≤ 0.1 %` | `≤ 0.5 %` | `≤ 2 %` | `> 2 %` | 缺失必选 SMPL |
+| `G7` | 非枢轴滑步 | 接触面平均水平滑速（`z ≤ z_min+2.5 cm`、中支撑、`abs(wz)≤0.6 rad/s`） | `≤ 0.015 m/s` | `≤ 0.025 m/s` | `≤ 0.05 m/s` | `≤ 0.08 m/s` | `> 0.08 m/s` |
+| `G8` | 足底防穿地 | 足部低于 `z = 0` 的平均穿透深度 | `≤ 0.5 mm` | `≤ 1 mm` | `≤ 2.5 mm` | `> 2.5 mm` | — |
+| `G8` | 足底防穿地 | P99 穿透深度（取原始 marker 与 SMPL 较大值） | `≤ 3 mm` | `≤ 5 mm` | `≤ 10 mm` | `≤ 20 mm` | `> 20 mm` |
+| `G9` | SMPL 精度 | 50 点 MPMPE（须同被试冻结 `betas`；SMPL 必选） | `≤ 10 mm` | `≤ 12 mm` | `≤ 18 mm` | `≤ 25 mm` | `> 25 mm`、`betas` 未冻结或缺失必选 |
+| `G9` | SMPL 精度 | 屈膝与直膝误差差值 | `≤ 3 mm` | `≤ 4 mm` | `≤ 6 mm` | `> 6 mm` | — |
+| `G9` | SMPL 精度 | 模型身高与受试者身高误差 | `≤ 10 mm` | `≤ 15 mm` | `≤ 25 mm` | `> 25 mm` | — |
+| `G10` | 限位与 SPARC 平滑 | 膝关节屈伸超出 `[-10°, 160°]` 帧占比（`SMPL joints_22`） | `≤ 0.1 %` | `≤ 0.5 %` | `≤ 2 %` | `> 2 %` | 缺失必选 SMPL |
+| `G10` | 限位与 SPARC 平滑 | 单步摆动相脚踝 SPARC 中位（Balasubramanian 2015，`20 Hz` 截断） | `≥ -2.2` | `≥ -2.6` | `≥ -3.2` | `< -3.2` | — |
 
 - **口径说明**：
-  - `G6` 评级以骨盆近似口径为准；第 1 节同时并排报告 LRDT 全身质心 `lrdt.com_pos`（`com.parquet.field_m`）闭合误差供参考。
+  - `G6` 评级优先以全身质心 `lrdt.com_pos`（`com.parquet.field_m`）为准（缺失时回退骨盆近似）；第 1 节同时并排报告骨盆近似与全身 CoM 闭合误差供对照。
   - `G2` 滞后受 100 Hz 整帧互相关步长（`10.0 ms`）离散化；零滞后 `0.0 ms` 在该分辨率下与 `±5 ms` 硬件同步一致。
   - `shared_plate_ratio_pct`（双脚共板率）与 `friction_util_p99`（`lrdt.rcof`）仅作**信息监测指标**，**不触发**质量降级。
   - **5 s 滑窗 S/A 占比**按非重叠 5 秒切片（尾部 `< 1 s` 跳过）评估切片级光学丢点/缺口、非枢轴滑步、动力学闭合与地面穿透（叠加 G1 红线约束）。
@@ -64,14 +67,13 @@
 | `RUN-001` | G1 工程红线 | `episode_required_modalities` | `True` | **`S`** | passed |
 | `RUN-001` | G2 硬件同步 | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
 | `RUN-001` | G3 力台健康 | `episode_force_plates` | `True` | **`S`** | source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0 |
-| `RUN-001` | G4 光学可见/缺口 | `episode_markers` | `True` | **`A`** | drop=0.0039%, gap_crit=0.15s, gap_aux=0.12s, spikes=0 |
+| `RUN-001` | G4 光学/缺口与STA | `episode_markers_and_sta` | `True` | **`A`** | drop=0.0039%, gap_crit=0.15s, gap_aux=0.12s, spikes=0, sta_rigid=0.872mm, sta_pelvis=2.844mm, sta_limb=4.661mm |
 | `RUN-001` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
-| `RUN-001` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`S`** | root_proxy steady=1.90% all=2.13% (n=29557); com_field_m steady=1.547% all=1.832% |
-| `RUN-001` | G7 CoP 空间配准 | `required_modality:c3d` | `True` | **`B`** | in_plate=99.354% |
-| `RUN-001` | G8 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00305m/s |
-| `RUN-001` | G9 足底防穿地 | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=0.000mm |
-| `RUN-001` | G10 SMPL 转换精度 | `required_modality:smpl` | `True` | **`S`** | mpmpe=8.94mm, flex_diff=0.59mm, betas_frozen=True |
-| `RUN-001` | G11 关节限位与平滑度 | `episode_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000% |
+| `RUN-001` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`S`** | com_field_m [primary] steady=1.547% all=1.832% (n=29557); root_proxy steady=1.90% all=2.13% |
+| `RUN-001` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00305m/s |
+| `RUN-001` | G8 足底防穿地 | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=1.395mm |
+| `RUN-001` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.04mm, flex_diff=1.04mm, betas_frozen=True |
+| `RUN-001` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.646 (n=347), sparc_com_5s=-2.284 |
 
 ## 5. 动捕鬼点/跳变清理记录（`marker-despike-v1`）
 

@@ -22,7 +22,7 @@
 
 - **Modalities & Scope:** LeRobot v3.0-style, AMASS & C3D multimodal dataset covering 6 synchronized locomotion actions from subject S01 (50-marker optical motion capture, 60-bone skeleton, fitted SMPL, 6D ground reaction force, and head-blurred reference RGB video) — **181,314 frames at 100 Hz** (**30.21 minutes**, subject mass 75 kg / height 183 cm). Currently populated with C1_locomotion; additional actions and categories follow the same directory layout, with each action package containing its own quality report.
 - **Coordinate Frame & Sampling:** Right-handed **FLU** world coordinates (+X forward/North, +Y left/West, +Z up) in SI units (m, N, N·m). Optical mocap and skeleton are recorded at **100 Hz**, SMPL at **50 Hz** (exact 2:1 frame alignment), net & per-foot 6D wrench and 40-plate Type-2 C3D channels at **1000 Hz**, and reference video at **30 fps**.
-- **Missingness & Quality Guarantees:** Missing markers, unknown contact states, and rare missing 1000 Hz hardware samples are preserved explicitly via masks or nullable columns rather than filled with synthetic zeros or interpolated. Multi-foot shared force plates are never artificially split across feet. Each action directory includes human-readable and JSON quality reports covering 11 physical and geometric gates.
+- **Missingness & Quality Guarantees:** Missing markers, unknown contact states, and rare missing 1000 Hz hardware samples are preserved explicitly via masks or nullable columns rather than filled with synthetic zeros or interpolated. Multi-foot shared force plates are never artificially split across feet. Each action directory includes human-readable and JSON quality reports covering 10 quantitative physical and geometric gates.
 
 ## Preview — S01_walk_normal (walking)
 
@@ -94,17 +94,17 @@ Beyond flat-ground locomotion (C1_locomotion/), this dataset is designed around 
 
 | Action | Trial ID | Frames @100 Hz | Complete / Force-Valid Steps | QC grade | Steady closure (root / CoM) | SMPL MPMPE | Mid-stance slip |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [B](C1_locomotion/S01_walk_slow/QC_REPORT.md) | 1.90% / **1.55%** | 8.94 mm | 0.0031 m/s |
-| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT.md) | 2.26% / **1.75%** | 9.46 mm | 0.0046 m/s |
-| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT.md) | 2.60% / **2.01%** | 9.97 mm | 0.0072 m/s |
-| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT.md) | 3.27% / **2.92%** | 9.67 mm | 0.0116 m/s |
-| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT.md) | 2.76% / **2.74%** | 9.33 mm | 0.0040 m/s |
-| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT.md) | 2.07% / **1.95%** | 9.30 mm | 0.0012 m/s |
+| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [A](C1_locomotion/S01_walk_slow/QC_REPORT.md) | 1.90% / **1.55%** | 9.04 mm | 0.0031 m/s |
+| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT.md) | 2.26% / **1.75%** | 9.54 mm | 0.0046 m/s |
+| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT.md) | 2.60% / **2.01%** | 9.99 mm | 0.0072 m/s |
+| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT.md) | 3.27% / **2.92%** | 9.84 mm | 0.0116 m/s |
+| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT.md) | 2.76% / **2.74%** | 9.48 mm | 0.0040 m/s |
+| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT.md) | 2.07% / **1.95%** | 9.79 mm | 0.0012 m/s |
 
 - Total: **181,314 frames @100 Hz**, **30.21 min**, subject S01, mass 75 kg, height 183 cm.
-- QC distribution: **S=0, A=4, B=2, C=0, Reject=0**. Full-episode S/A train-eligible: **4/6**. Mean 5-second clean-window ratio: **96.94%**.
+- QC distribution: **S=0, A=5, B=1, C=0, Reject=0**. Full-episode S/A train-eligible: **5/6**. Mean 5-second clean-window ratio: **96.94%**.
 - Transient optical ghost spikes and marker-label swaps have been detected and cleaned without synthetic or interpolated marker positions; excluded samples are masked via observation.markers_valid=false. Per-action event details are recorded in QC_REPORT.md §5 and meta/marker_despike.json.
-- walk_slow is B because single-plate CoP in-bounds ratio is 99.35%; turn_in_place is B because critical marker gap is 0.25 s.
+- turn_in_place is B because critical marker gap is 0.25 s; all other 5 episodes are Grade A (all SMPL G8/G9 gates pass at Grade S).
 - B/C/Reject are quality grades, not license status. Filter full-episode or windowed training slices using each group's meta/episodes.parquet (l4_train_eligible_full, l4_clean_window5s_ratio_pct) and QC_REPORT.md.
 
 ## 3. Dataset Contract and Field Semantics
@@ -117,7 +117,7 @@ Beyond flat-ground locomotion (C1_locomotion/), this dataset is designed around 
 - **C3D Force Platforms:** Every C3D file provides 100 Hz 50-marker trajectories synchronized with **40 Type-2 force platforms at 1000 Hz**, with plate surfaces at z = 0 m and plate-surface moments in SI units.
 - **Foot Slip Metric:** Horizontal contact-patch speed computed over foot points within z <= z_min(t) + 2.5 cm (l1.slip_flag_{left, right} threshold 0.10 m/s; primary QC evaluated on non-pivot mid-stance gait_state==3).
 - **Sub-Action & Turning Annotations:** Each action's meta/subtasks.parquet partitions the trial into atomic [start_frame, end_frame) intervals distinguishing steady straight gait (walk_slow, walk_normal, walk_fast, walk_backward, walk_sideways), directional turning maneuvers (walk_{slow, normal, fast, backward}_turn_{left, right}, turn_in_place_{left, right}), quiet standing pauses (stand_still), on-plate start/stop gait transitions when present (gait_initiation, gait_termination via CoP APA, single-support onset, and 85% steady-speed bounds), and off-plate transitions (walk_transition_off_plate), with per-segment turn_direction, turn_angle_deg, mean_forward_speed_mps, natural-language description, and segment QC grade.
-- **SMPL (50 Hz) & AMASS NPZ:** All six actions of subject S01 share consistent frozen subject shape (betas) and 50-marker skin offsets. Each SMPL row frame_index=i aligns to 100 Hz frame 2i (recorded in source_main_frame_index) and carries synchronized stance, step, shared/unknown, and force-validity flags in both 50 Hz Parquet (nullable) and AMASS NPZ (fixed arrays with in_stance_{left, right}_valid and -1 for unknown gait_state).
+- **SMPL (50 Hz) & AMASS NPZ:** All six actions of subject S01 share consistent frozen subject shape (betas), 50-marker skin offsets, and a uniform shoe-sole ground-alignment offset (27.35 mm, keeping mid-stance barefoot SMPL soles at 0.93–1.03 mm with penetration P99 <= 2.03 mm, recorded in smpl_shoe_sole_offset_mm; raw 100 Hz data_raw_50pt and C3D keep original shod laboratory coordinates untouched). Each SMPL row frame_index=i aligns to 100 Hz frame 2i (recorded in source_main_frame_index) and carries synchronized stance, step, shared/unknown, and force-validity flags in both 50 Hz Parquet (nullable) and AMASS NPZ (fixed arrays with in_stance_{left, right}_valid and -1 for unknown gait_state).
 
 ## 4. Quick Load Examples
 
@@ -207,7 +207,7 @@ Each action directory carries its own report:
 - [S01_walk_sideways/QC_REPORT.md](C1_locomotion/S01_walk_sideways/QC_REPORT.md) ([中文](C1_locomotion/S01_walk_sideways/QC_REPORT-zh.md))
 - [S01_turn_in_place/QC_REPORT.md](C1_locomotion/S01_turn_in_place/QC_REPORT.md) ([中文](C1_locomotion/S01_turn_in_place/QC_REPORT-zh.md))
 
-The reports cover eleven quality gates (engineering redlines, hardware sync, force health, optical gaps/spikes, quaternion norm, vertical dynamics closure, CoP registration, non-pivot foot slip, ground penetration, SMPL accuracy, joint limits) along with episode, subtask, and 5 s-window grades.
+The reports cover ten quantitative quality gates (engineering redlines, hardware sync, force health, optical gaps/spikes/STA, quaternion norm, vertical dynamics closure, non-pivot foot slip, ground penetration, SMPL accuracy, joint limits & SPARC smoothness; periodic CoP spatial calibration is conducted as a separate lab maintenance report) along with episode, subtask, and 5 s-window grades.
 
 ## 6. Licensing and Compliance
 

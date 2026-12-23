@@ -1828,6 +1828,8 @@
     "fps": 50,
     "same_subject_calib_reused": true,
     "coordinate_frame": "right_handed_Z_up (AMASS compatible)",
+    "ground_aligned": true,
+    "shoe_sole_offset_mm": 27.35,
     "amass_npz_dir": "data_smpl/amass_npz/",
     "parquet_path": "data_smpl/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
     "license_note": "SMPL model weights (.pkl) are NOT bundled; data_smpl/ follows SMPL/Meshcapade license terms.",

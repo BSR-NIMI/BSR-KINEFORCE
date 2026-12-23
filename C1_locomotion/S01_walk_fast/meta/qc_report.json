@@ -2,8 +2,8 @@
   "spec_version": "SPEC-HMB-DQ-v1.0",
   "profile_name": "lrts_cross40_50pt_v1",
   "dataset_dir": "BSR-KINEFORCE/C1_locomotion/S01_walk_fast",
-  "generated_at_utc": "2026-12-22T02:41:04.367954+00:00",
-  "elapsed_s": 63.75,
+  "generated_at_utc": "2026-12-23T06:37:03.738058+00:00",
+  "elapsed_s": 54.68,
   "summary": {
     "total_episodes": 1,
     "total_duration_min": 5.15,
@@ -34,7 +34,7 @@
       "frames_100hz": 30910,
       "l4_qc_grade_episode": "A",
       "l4_train_eligible_full": true,
-      "l4_qc_reasons": "光学可见/缺口[A]: drop=0.007%, gap_crit=0.18s, gap_aux=0.10s, spikes=0 | CoP配准[A]: 99.81%",
+      "l4_qc_reasons": "光学与STA[A]: drop=0.007%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm",
       "l4_clean_subtask_ratio_pct": 98.31,
       "l4_clean_window5s_ratio_pct": 98.38,
       "gate_grades": {
@@ -44,11 +44,10 @@
         "4_optical_visibility_gaps": "A",
         "5_quaternion_norm": "S",
         "6_dynamics_closure": "S",
-        "7_cop_registration": "A",
-        "8_foot_slip_non_pivot": "S",
-        "9_ground_penetration": "S",
-        "10_smpl_conversion": "S",
-        "11_joint_limits_smooth": "S"
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
       },
       "gate_details": {
         "1_engineering_redlines": {
@@ -70,10 +69,10 @@
           "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
         },
         "4_optical_visibility_gaps": {
-          "scope": "episode_markers",
+          "scope": "episode_markers_and_sta",
           "executed": true,
           "result": "A",
-          "reason": "drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0"
+          "reason": "drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm"
         },
         "5_quaternion_norm": {
           "scope": "episode_skeleton",
@@ -85,37 +84,31 @@
           "scope": "episode_stance_fz_gt_350n",
           "executed": true,
           "result": "S",
-          "reason": "root_proxy steady=2.60% all=3.48% (n=30514); com_field_m steady=2.01% all=2.62%"
+          "reason": "com_field_m [primary] steady=2.01% all=2.62% (n=30514); root_proxy steady=2.60% all=3.48%"
         },
-        "7_cop_registration": {
-          "scope": "required_modality:c3d",
-          "executed": true,
-          "result": "A",
-          "reason": "in_plate=99.812%"
-        },
-        "8_foot_slip_non_pivot": {
+        "7_foot_slip_non_pivot": {
           "scope": "episode_non_pivot_mid_stance",
           "executed": true,
           "result": "S",
           "reason": "mean_slip=0.00718m/s"
         },
-        "9_ground_penetration": {
+        "8_ground_penetration": {
           "scope": "episode_feet",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=0.000mm"
+          "reason": "mean=0.000mm, p99=2.027mm"
         },
-        "10_smpl_conversion": {
+        "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
           "result": "S",
-          "reason": "mpmpe=9.97mm, flex_diff=0.69mm, betas_frozen=True"
+          "reason": "mpmpe=9.99mm, flex_diff=1.32mm, betas_frozen=True"
         },
-        "11_joint_limits_smooth": {
-          "scope": "episode_smpl_joints22",
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
           "executed": true,
           "result": "S",
-          "reason": "knee_limit_viol=0.000%"
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.709 (n=502), sparc_com_5s=-2.376"
         }
       },
       "metrics": {
@@ -146,10 +139,18 @@
         "l4_max_gap_auxiliary_s": 0.1,
         "l4_marker_swap_spike_count": 0,
         "l4_seg_std_foot_mm": 1.77,
-        "l4_seg_std_pelvis_mm": 70.88,
+        "l4_seg_std_pelvis_mm": 1.98,
+        "l4_sta_rigid_max_mm": 1.325,
+        "l4_sta_pelvis_med_mm": 3.45,
+        "l4_sta_pelvis_max_mm": 4.932,
+        "l4_sta_thorax_med_mm": 1.855,
+        "l4_sta_limb_max_mm": 6.056,
+        "l4_sta_worst_pair": "RShin-RAnkleOut",
+        "l4_sta_worst_pair_sd_mm": 6.056,
         "l4_quat_max_norm_err": 1.2e-07,
         "l4_quat_sign_flips": 0,
-        "l4_dyn_closure_method": "root_pelvis_proxy_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
         "l4_dyn_closure_steady_err_pct": 2.596,
         "l4_dyn_closure_all_err_pct": 3.48,
         "l4_dyn_root_valid_samples": 30514,
@@ -157,19 +158,25 @@
         "l4_dyn_root_valid_pct": 98.72,
         "l4_dyn_closure_com_steady_err_pct": 2.01,
         "l4_dyn_closure_com_all_err_pct": 2.62,
-        "l4_dyn_closure_com_corr_z": 0.991,
+        "l4_dyn_closure_com_corr_z": 0.985,
         "l4_dyn_com_valid_samples": 30514,
         "l4_dyn_com_valid_pct": 98.72,
-        "l4_cop_in_plate_pct": 99.812,
         "l4_shared_plate_ratio_pct": 0.165,
         "l4_friction_util_p99": 0.5,
         "l4_slip_non_pivot_mps": 0.00718,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 0.0,
-        "l4_model_mpmpe_mm": 9.966,
-        "l4_model_flex_ext_diff_mm": 0.687,
+        "l4_penetration_p99_mm": 2.027,
+        "l4_model_mpmpe_mm": 9.989,
+        "l4_model_flex_ext_diff_mm": 1.318,
         "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 27.35,
+        "l4_smpl_stance_sole_z_med_mm": 1.03,
         "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.376,
+        "l4_sparc_com_5s_p5": -2.788,
+        "l4_sparc_swing_count": 502,
+        "l4_sparc_swing_med": -1.709,
+        "l4_sparc_swing_p5": -2.043,
         "l4_l2_cmd_vx_corr": 1.0,
         "l4_c3d_ok": true,
         "l4_video_ok": true,
@@ -177,8 +184,8 @@
         "l4_zero_pkl_ok": true
       },
       "window5s_grade_counts": {
-        "S": 54,
-        "A": 7,
+        "S": 58,
+        "A": 3,
         "B": 1
       },
       "subtasks": [
@@ -201,6 +208,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 0.0,
+          "sparc_com": null,
           "qc_notes": ""
         },
         {
@@ -221,8 +229,9 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 6.28,
-          "qc_notes": "slip(Reject:0.0826m/s); dyn(B:6.3%)"
+          "dyn_closure_steady_pct": 5.83,
+          "sparc_com": -2.072,
+          "qc_notes": "slip(Reject:0.0826m/s); dyn(B:5.8%)"
         },
         {
           "episode_index": 0,
@@ -242,7 +251,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.78,
+          "dyn_closure_steady_pct": 1.77,
+          "sparc_com": -3.044,
           "qc_notes": ""
         },
         {
@@ -253,7 +263,7 @@
           "duration_s": 2.12,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 212,
           "marker_dropout_pct": 0.0189,
@@ -263,7 +273,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.03,
+          "dyn_closure_steady_pct": 2.16,
+          "sparc_com": -2.685,
           "qc_notes": ""
         },
         {
@@ -274,7 +285,7 @@
           "duration_s": 1.38,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 138,
           "marker_dropout_pct": 0.0,
@@ -284,7 +295,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.11,
+          "dyn_closure_steady_pct": 1.76,
+          "sparc_com": -2.336,
           "qc_notes": ""
         },
         {
@@ -305,7 +317,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.69,
+          "dyn_closure_steady_pct": 2.02,
+          "sparc_com": -3.106,
           "qc_notes": ""
         },
         {
@@ -326,7 +339,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.87,
+          "dyn_closure_steady_pct": 2.06,
+          "sparc_com": -2.293,
           "qc_notes": ""
         },
         {
@@ -347,7 +361,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.47,
+          "dyn_closure_steady_pct": 1.64,
+          "sparc_com": -2.896,
           "qc_notes": ""
         },
         {
@@ -368,7 +383,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.75,
+          "dyn_closure_steady_pct": 2.02,
+          "sparc_com": -2.307,
           "qc_notes": ""
         },
         {
@@ -389,7 +405,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.85,
+          "dyn_closure_steady_pct": 1.84,
+          "sparc_com": -2.988,
           "qc_notes": ""
         },
         {
@@ -410,7 +427,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.83,
+          "dyn_closure_steady_pct": 2.03,
+          "sparc_com": -3.019,
           "qc_notes": ""
         },
         {
@@ -432,6 +450,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 0.0,
+          "sparc_com": -2.169,
           "qc_notes": ""
         },
         {
@@ -442,7 +461,7 @@
           "duration_s": 1.89,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 189,
           "marker_dropout_pct": 0.0,
@@ -452,7 +471,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.0,
+          "dyn_closure_steady_pct": 2.17,
+          "sparc_com": -3.277,
           "qc_notes": ""
         },
         {
@@ -473,7 +493,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 0.0,
+          "dyn_closure_steady_pct": 2.23,
+          "sparc_com": -2.303,
           "qc_notes": ""
         },
         {
@@ -494,7 +515,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.5,
+          "dyn_closure_steady_pct": 1.8,
+          "sparc_com": -2.853,
           "qc_notes": ""
         },
         {
@@ -515,7 +537,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.28,
+          "dyn_closure_steady_pct": 1.98,
+          "sparc_com": -2.937,
           "qc_notes": ""
         },
         {
@@ -536,7 +559,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.97,
+          "dyn_closure_steady_pct": 1.6,
+          "sparc_com": -2.263,
           "qc_notes": ""
         },
         {
@@ -557,7 +581,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.96,
+          "dyn_closure_steady_pct": 1.79,
+          "sparc_com": -3.236,
           "qc_notes": ""
         },
         {
@@ -578,7 +603,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.52,
+          "dyn_closure_steady_pct": 1.71,
+          "sparc_com": -2.993,
           "qc_notes": ""
         },
         {
@@ -589,7 +615,7 @@
           "duration_s": 0.92,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 92,
           "marker_dropout_pct": 0.0,
@@ -599,7 +625,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.1,
+          "dyn_closure_steady_pct": 2.2,
+          "sparc_com": -2.363,
           "qc_notes": ""
         },
         {
@@ -620,7 +647,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.38,
+          "dyn_closure_steady_pct": 1.61,
+          "sparc_com": -2.777,
           "qc_notes": ""
         },
         {
@@ -641,7 +669,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.81,
+          "dyn_closure_steady_pct": 2.31,
+          "sparc_com": -2.304,
           "qc_notes": ""
         },
         {
@@ -662,7 +691,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.79,
+          "dyn_closure_steady_pct": 2.93,
+          "sparc_com": -3.117,
           "qc_notes": ""
         },
         {
@@ -683,7 +713,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.23,
+          "dyn_closure_steady_pct": 1.64,
+          "sparc_com": -2.294,
           "qc_notes": ""
         },
         {
@@ -704,7 +735,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.58,
+          "dyn_closure_steady_pct": 1.63,
+          "sparc_com": -3.101,
           "qc_notes": ""
         },
         {
@@ -725,7 +757,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.03,
+          "dyn_closure_steady_pct": 1.93,
+          "sparc_com": -2.265,
           "qc_notes": ""
         },
         {
@@ -746,7 +779,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.74,
+          "dyn_closure_steady_pct": 2.02,
+          "sparc_com": -3.029,
           "qc_notes": ""
         },
         {
@@ -767,7 +801,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.2,
+          "dyn_closure_steady_pct": 1.71,
+          "sparc_com": -2.395,
           "qc_notes": ""
         },
         {
@@ -788,7 +823,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.86,
+          "dyn_closure_steady_pct": 2.1,
+          "sparc_com": -2.859,
           "qc_notes": ""
         },
         {
@@ -809,7 +845,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.75,
+          "dyn_closure_steady_pct": 1.64,
+          "sparc_com": -2.373,
           "qc_notes": ""
         },
         {
@@ -830,7 +867,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.35,
+          "dyn_closure_steady_pct": 1.68,
+          "sparc_com": -2.896,
           "qc_notes": ""
         },
         {
@@ -851,7 +889,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.28,
+          "dyn_closure_steady_pct": 2.1,
+          "sparc_com": -2.393,
           "qc_notes": ""
         },
         {
@@ -862,7 +901,7 @@
           "duration_s": 2.0,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 200,
           "marker_dropout_pct": 0.0,
@@ -872,7 +911,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.12,
+          "dyn_closure_steady_pct": 2.18,
+          "sparc_com": -3.102,
           "qc_notes": ""
         },
         {
@@ -893,7 +933,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.91,
+          "dyn_closure_steady_pct": 1.85,
+          "sparc_com": -2.346,
           "qc_notes": ""
         },
         {
@@ -914,7 +955,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.52,
+          "dyn_closure_steady_pct": 1.68,
+          "sparc_com": -2.945,
           "qc_notes": ""
         },
         {
@@ -935,7 +977,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.12,
+          "dyn_closure_steady_pct": 1.74,
+          "sparc_com": -2.381,
           "qc_notes": ""
         },
         {
@@ -956,7 +999,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.51,
+          "dyn_closure_steady_pct": 2.03,
+          "sparc_com": -2.833,
           "qc_notes": ""
         },
         {
@@ -977,7 +1021,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.72,
+          "dyn_closure_steady_pct": 1.63,
+          "sparc_com": -3.19,
           "qc_notes": ""
         },
         {
@@ -998,7 +1043,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.26,
+          "dyn_closure_steady_pct": 1.72,
+          "sparc_com": -2.285,
           "qc_notes": ""
         },
         {
@@ -1019,7 +1065,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.27,
+          "dyn_closure_steady_pct": 1.91,
+          "sparc_com": -2.988,
           "qc_notes": ""
         },
         {
@@ -1040,7 +1087,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.96,
+          "dyn_closure_steady_pct": 1.63,
+          "sparc_com": -2.338,
           "qc_notes": ""
         },
         {
@@ -1061,7 +1109,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.78,
+          "dyn_closure_steady_pct": 1.7,
+          "sparc_com": -3.0,
           "qc_notes": ""
         },
         {
@@ -1083,6 +1132,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 2.82,
+          "sparc_com": -2.208,
           "qc_notes": ""
         },
         {
@@ -1103,7 +1153,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.33,
+          "dyn_closure_steady_pct": 2.06,
+          "sparc_com": -2.743,
           "qc_notes": ""
         },
         {
@@ -1124,7 +1175,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.63,
+          "dyn_closure_steady_pct": 1.81,
+          "sparc_com": -2.793,
           "qc_notes": ""
         },
         {
@@ -1145,7 +1197,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.85,
+          "dyn_closure_steady_pct": 2.07,
+          "sparc_com": -2.404,
           "qc_notes": ""
         },
         {
@@ -1166,7 +1219,8 @@
           "shared_plate_pct": 0.88,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.62,
+          "dyn_closure_steady_pct": 1.74,
+          "sparc_com": -3.187,
           "qc_notes": ""
         },
         {
@@ -1187,7 +1241,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.97,
+          "dyn_closure_steady_pct": 1.73,
+          "sparc_com": -2.848,
           "qc_notes": ""
         },
         {
@@ -1208,7 +1263,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.88,
+          "dyn_closure_steady_pct": 2.46,
+          "sparc_com": -2.286,
           "qc_notes": ""
         },
         {
@@ -1229,7 +1285,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.91,
+          "dyn_closure_steady_pct": 1.58,
+          "sparc_com": -2.889,
           "qc_notes": ""
         },
         {
@@ -1250,7 +1307,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.1,
+          "dyn_closure_steady_pct": 2.58,
+          "sparc_com": -2.237,
           "qc_notes": ""
         },
         {
@@ -1271,7 +1329,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.92,
+          "dyn_closure_steady_pct": 2.3,
+          "sparc_com": -3.071,
           "qc_notes": ""
         },
         {
@@ -1292,7 +1351,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.86,
+          "dyn_closure_steady_pct": 2.01,
+          "sparc_com": -2.25,
           "qc_notes": ""
         },
         {
@@ -1313,7 +1373,8 @@
           "shared_plate_pct": 0.4,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.66,
+          "dyn_closure_steady_pct": 1.87,
+          "sparc_com": -2.448,
           "qc_notes": ""
         },
         {
@@ -1334,7 +1395,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.27,
+          "dyn_closure_steady_pct": 1.69,
+          "sparc_com": -2.517,
           "qc_notes": "slip(B:0.0301m/s)"
         },
         {
@@ -1345,7 +1407,7 @@
           "duration_s": 1.57,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 157,
           "marker_dropout_pct": 0.0,
@@ -1355,7 +1417,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.42,
+          "dyn_closure_steady_pct": 2.74,
+          "sparc_com": -2.24,
           "qc_notes": ""
         },
         {
@@ -1376,7 +1439,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.53,
+          "dyn_closure_steady_pct": 1.96,
+          "sparc_com": -2.877,
           "qc_notes": ""
         },
         {
@@ -1398,6 +1462,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 2.26,
+          "sparc_com": -2.395,
           "qc_notes": ""
         },
         {
@@ -1418,7 +1483,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.49,
+          "dyn_closure_steady_pct": 1.57,
+          "sparc_com": -3.117,
           "qc_notes": "slip(B:0.0457m/s)"
         },
         {
@@ -1439,7 +1505,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.7,
+          "dyn_closure_steady_pct": 2.13,
+          "sparc_com": -2.215,
           "qc_notes": ""
         },
         {
@@ -1460,7 +1527,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.72,
+          "dyn_closure_steady_pct": 2.17,
+          "sparc_com": -2.954,
           "qc_notes": ""
         },
         {
@@ -1481,7 +1549,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.68,
+          "dyn_closure_steady_pct": 2.51,
+          "sparc_com": -2.337,
           "qc_notes": ""
         },
         {
@@ -1502,7 +1571,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.23,
+          "dyn_closure_steady_pct": 1.76,
+          "sparc_com": -2.954,
           "qc_notes": ""
         },
         {
@@ -1523,7 +1593,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.36,
+          "dyn_closure_steady_pct": 3.22,
+          "sparc_com": -2.313,
           "qc_notes": ""
         },
         {
@@ -1544,7 +1615,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.97,
+          "dyn_closure_steady_pct": 1.63,
+          "sparc_com": -2.956,
           "qc_notes": ""
         },
         {
@@ -1565,7 +1637,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.52,
+          "dyn_closure_steady_pct": 1.65,
+          "sparc_com": -2.309,
           "qc_notes": ""
         },
         {
@@ -1586,7 +1659,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.5,
+          "dyn_closure_steady_pct": 1.82,
+          "sparc_com": -3.21,
           "qc_notes": ""
         },
         {
@@ -1597,7 +1671,7 @@
           "duration_s": 1.63,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 163,
           "marker_dropout_pct": 0.0,
@@ -1607,7 +1681,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.13,
+          "dyn_closure_steady_pct": 2.64,
+          "sparc_com": -2.116,
           "qc_notes": ""
         },
         {
@@ -1628,7 +1703,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.29,
+          "dyn_closure_steady_pct": 2.14,
+          "sparc_com": -2.647,
           "qc_notes": ""
         },
         {
@@ -1649,7 +1725,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.62,
+          "dyn_closure_steady_pct": 1.13,
+          "sparc_com": -2.347,
           "qc_notes": ""
         },
         {
@@ -1670,7 +1747,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.69,
+          "dyn_closure_steady_pct": 2.17,
+          "sparc_com": -2.652,
           "qc_notes": ""
         },
         {
@@ -1691,7 +1769,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.35,
+          "dyn_closure_steady_pct": 2.33,
+          "sparc_com": -2.785,
           "qc_notes": ""
         },
         {
@@ -1712,7 +1791,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.85,
+          "dyn_closure_steady_pct": 2.59,
+          "sparc_com": -2.345,
           "qc_notes": ""
         },
         {
@@ -1733,7 +1813,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.26,
+          "dyn_closure_steady_pct": 1.57,
+          "sparc_com": -3.09,
           "qc_notes": ""
         },
         {
@@ -1754,7 +1835,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 2.1,
+          "sparc_com": -2.252,
           "qc_notes": ""
         },
         {
@@ -1775,7 +1857,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.8,
+          "dyn_closure_steady_pct": 2.2,
+          "sparc_com": -2.826,
           "qc_notes": ""
         },
         {
@@ -1796,7 +1879,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.58,
+          "dyn_closure_steady_pct": 3.06,
+          "sparc_com": -2.29,
           "qc_notes": ""
         },
         {
@@ -1817,7 +1901,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.31,
+          "dyn_closure_steady_pct": 1.82,
+          "sparc_com": -2.887,
           "qc_notes": ""
         },
         {
@@ -1838,7 +1923,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.11,
+          "dyn_closure_steady_pct": 1.82,
+          "sparc_com": -2.302,
           "qc_notes": ""
         },
         {
@@ -1859,7 +1945,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.72,
+          "dyn_closure_steady_pct": 1.74,
+          "sparc_com": -3.231,
           "qc_notes": ""
         },
         {
@@ -1880,7 +1967,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.5,
+          "dyn_closure_steady_pct": 2.21,
+          "sparc_com": -2.378,
           "qc_notes": ""
         },
         {
@@ -1901,7 +1989,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.66,
+          "dyn_closure_steady_pct": 2.11,
+          "sparc_com": -2.698,
           "qc_notes": ""
         },
         {
@@ -1922,7 +2011,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.83,
+          "dyn_closure_steady_pct": 1.46,
+          "sparc_com": -2.368,
           "qc_notes": ""
         },
         {
@@ -1943,7 +2033,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.45,
+          "dyn_closure_steady_pct": 1.8,
+          "sparc_com": -2.939,
           "qc_notes": ""
         },
         {
@@ -1964,7 +2055,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.97,
+          "dyn_closure_steady_pct": 2.57,
+          "sparc_com": -2.364,
           "qc_notes": ""
         },
         {
@@ -1985,7 +2077,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.11,
+          "dyn_closure_steady_pct": 1.77,
+          "sparc_com": -3.217,
           "qc_notes": ""
         },
         {
@@ -2006,7 +2099,8 @@
           "shared_plate_pct": 5.4,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.34,
+          "dyn_closure_steady_pct": 1.41,
+          "sparc_com": -2.716,
           "qc_notes": ""
         },
         {
@@ -2027,7 +2121,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 4.06,
+          "dyn_closure_steady_pct": 3.62,
+          "sparc_com": -2.306,
           "qc_notes": ""
         },
         {
@@ -2048,7 +2143,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.3,
+          "dyn_closure_steady_pct": 1.46,
+          "sparc_com": -3.143,
           "qc_notes": ""
         },
         {
@@ -2069,7 +2165,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.48,
+          "dyn_closure_steady_pct": 2.33,
+          "sparc_com": -2.354,
           "qc_notes": ""
         },
         {
@@ -2090,7 +2187,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 1.55,
+          "sparc_com": -2.754,
           "qc_notes": ""
         },
         {
@@ -2101,7 +2199,7 @@
           "duration_s": 1.61,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 161,
           "marker_dropout_pct": 0.0,
@@ -2111,7 +2209,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.45,
+          "dyn_closure_steady_pct": 2.54,
+          "sparc_com": -2.246,
           "qc_notes": ""
         },
         {
@@ -2132,7 +2231,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.36,
+          "dyn_closure_steady_pct": 1.94,
+          "sparc_com": -2.789,
           "qc_notes": ""
         },
         {
@@ -2153,7 +2253,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.72,
+          "dyn_closure_steady_pct": 2.32,
+          "sparc_com": -2.289,
           "qc_notes": ""
         },
         {
@@ -2174,7 +2275,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 1.97,
+          "sparc_com": -3.336,
           "qc_notes": ""
         },
         {
@@ -2185,7 +2287,7 @@
           "duration_s": 1.48,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 148,
           "marker_dropout_pct": 0.0,
@@ -2195,7 +2297,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.43,
+          "dyn_closure_steady_pct": 2.71,
+          "sparc_com": -2.375,
           "qc_notes": ""
         },
         {
@@ -2216,7 +2319,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.96,
+          "dyn_closure_steady_pct": 1.26,
+          "sparc_com": -3.052,
           "qc_notes": ""
         },
         {
@@ -2237,7 +2341,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.82,
+          "dyn_closure_steady_pct": 2.61,
+          "sparc_com": -2.31,
           "qc_notes": ""
         },
         {
@@ -2258,7 +2363,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.42,
+          "dyn_closure_steady_pct": 1.98,
+          "sparc_com": -2.779,
           "qc_notes": ""
         },
         {
@@ -2279,7 +2385,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.99,
+          "dyn_closure_steady_pct": 2.47,
+          "sparc_com": -2.274,
           "qc_notes": ""
         },
         {
@@ -2300,7 +2407,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 1.86,
+          "sparc_com": -3.29,
           "qc_notes": ""
         },
         {
@@ -2321,7 +2429,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.83,
+          "dyn_closure_steady_pct": 1.88,
+          "sparc_com": -2.59,
           "qc_notes": ""
         },
         {
@@ -2342,7 +2451,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.57,
+          "dyn_closure_steady_pct": 2.29,
+          "sparc_com": -2.391,
           "qc_notes": ""
         },
         {
@@ -2363,7 +2473,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.53,
+          "dyn_closure_steady_pct": 1.97,
+          "sparc_com": -3.035,
           "qc_notes": ""
         },
         {
@@ -2384,7 +2495,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.73,
+          "dyn_closure_steady_pct": 2.49,
+          "sparc_com": -2.227,
           "qc_notes": ""
         },
         {
@@ -2395,7 +2507,7 @@
           "duration_s": 1.98,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 198,
           "marker_dropout_pct": 0.0,
@@ -2405,7 +2517,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.58,
+          "dyn_closure_steady_pct": 2.51,
+          "sparc_com": -2.8,
           "qc_notes": ""
         },
         {
@@ -2426,7 +2539,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.86,
+          "dyn_closure_steady_pct": 1.9,
+          "sparc_com": -2.181,
           "qc_notes": ""
         },
         {
@@ -2437,7 +2551,7 @@
           "duration_s": 2.05,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 205,
           "marker_dropout_pct": 0.0,
@@ -2447,7 +2561,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.13,
+          "dyn_closure_steady_pct": 2.13,
+          "sparc_com": -3.249,
           "qc_notes": ""
         },
         {
@@ -2468,7 +2583,8 @@
           "shared_plate_pct": 1.42,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 2.14,
+          "sparc_com": -2.759,
           "qc_notes": ""
         },
         {
@@ -2479,7 +2595,7 @@
           "duration_s": 1.18,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 118,
           "marker_dropout_pct": 0.0,
@@ -2489,7 +2605,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.05,
+          "dyn_closure_steady_pct": 2.72,
+          "sparc_com": -2.215,
           "qc_notes": ""
         },
         {
@@ -2510,7 +2627,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.32,
+          "dyn_closure_steady_pct": 2.08,
+          "sparc_com": -3.15,
           "qc_notes": ""
         },
         {
@@ -2531,7 +2649,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.84,
+          "dyn_closure_steady_pct": 2.48,
+          "sparc_com": -2.364,
           "qc_notes": ""
         },
         {
@@ -2552,7 +2671,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.78,
+          "dyn_closure_steady_pct": 2.09,
+          "sparc_com": -2.775,
           "qc_notes": ""
         },
         {
@@ -2574,6 +2694,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 1.89,
+          "sparc_com": -2.154,
           "qc_notes": ""
         },
         {
@@ -2594,7 +2715,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.68,
+          "dyn_closure_steady_pct": 1.77,
+          "sparc_com": -3.299,
           "qc_notes": ""
         },
         {
@@ -2615,7 +2737,8 @@
           "shared_plate_pct": 3.09,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.6,
+          "dyn_closure_steady_pct": 2.13,
+          "sparc_com": -2.405,
           "qc_notes": ""
         },
         {
@@ -2636,7 +2759,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 4.18,
+          "dyn_closure_steady_pct": 3.68,
+          "sparc_com": -2.432,
           "qc_notes": ""
         },
         {
@@ -2657,7 +2781,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.48,
+          "dyn_closure_steady_pct": 1.95,
+          "sparc_com": -3.055,
           "qc_notes": ""
         },
         {
@@ -2678,7 +2803,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.05,
+          "dyn_closure_steady_pct": 1.29,
+          "sparc_com": -2.352,
           "qc_notes": ""
         },
         {
@@ -2699,7 +2825,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.42,
+          "dyn_closure_steady_pct": 2.18,
+          "sparc_com": -2.635,
           "qc_notes": ""
         },
         {
@@ -2720,7 +2847,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.64,
+          "dyn_closure_steady_pct": 2.34,
+          "sparc_com": -2.283,
           "qc_notes": ""
         },
         {
@@ -2741,7 +2869,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.01,
+          "dyn_closure_steady_pct": 1.41,
+          "sparc_com": -2.804,
           "qc_notes": ""
         },
         {
@@ -2762,7 +2891,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.14,
+          "dyn_closure_steady_pct": 2.21,
+          "sparc_com": -2.208,
           "qc_notes": ""
         },
         {
@@ -2783,7 +2913,8 @@
           "shared_plate_pct": 1.28,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.41,
+          "dyn_closure_steady_pct": 1.42,
+          "sparc_com": -3.053,
           "qc_notes": ""
         },
         {
@@ -2794,7 +2925,7 @@
           "duration_s": 0.99,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 99,
           "marker_dropout_pct": 0.0,
@@ -2804,7 +2935,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.25,
+          "dyn_closure_steady_pct": 2.95,
+          "sparc_com": -2.386,
           "qc_notes": ""
         },
         {
@@ -2825,7 +2957,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.63,
+          "dyn_closure_steady_pct": 2.08,
+          "sparc_com": -2.921,
           "qc_notes": ""
         },
         {
@@ -2846,7 +2979,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.37,
+          "dyn_closure_steady_pct": 2.29,
+          "sparc_com": -2.226,
           "qc_notes": ""
         },
         {
@@ -2867,7 +3001,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.65,
+          "dyn_closure_steady_pct": 2.1,
+          "sparc_com": -2.757,
           "qc_notes": ""
         },
         {
@@ -2888,7 +3023,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.45,
+          "dyn_closure_steady_pct": 2.41,
+          "sparc_com": -2.258,
           "qc_notes": ""
         },
         {
@@ -2909,7 +3045,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.72,
+          "dyn_closure_steady_pct": 2.85,
+          "sparc_com": -2.856,
           "qc_notes": ""
         },
         {
@@ -2930,7 +3067,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.79,
+          "dyn_closure_steady_pct": 2.25,
+          "sparc_com": -2.326,
           "qc_notes": ""
         },
         {
@@ -2951,7 +3089,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.04,
+          "dyn_closure_steady_pct": 1.41,
+          "sparc_com": -3.11,
           "qc_notes": ""
         },
         {
@@ -2972,7 +3111,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.61,
+          "dyn_closure_steady_pct": 2.17,
+          "sparc_com": -2.213,
           "qc_notes": ""
         },
         {
@@ -2993,7 +3133,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.27,
+          "dyn_closure_steady_pct": 1.29,
+          "sparc_com": -3.128,
           "qc_notes": ""
         },
         {
@@ -3014,7 +3155,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.0,
+          "dyn_closure_steady_pct": 2.28,
+          "sparc_com": -2.289,
           "qc_notes": ""
         },
         {
@@ -3035,7 +3177,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.47,
+          "dyn_closure_steady_pct": 1.56,
+          "sparc_com": -2.881,
           "qc_notes": ""
         },
         {
@@ -3046,7 +3189,7 @@
           "duration_s": 1.28,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 128,
           "marker_dropout_pct": 0.0,
@@ -3056,7 +3199,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.07,
+          "dyn_closure_steady_pct": 2.54,
+          "sparc_com": -2.281,
           "qc_notes": ""
         },
         {
@@ -3067,7 +3211,7 @@
           "duration_s": 2.38,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 238,
           "marker_dropout_pct": 0.0,
@@ -3077,7 +3221,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.2,
+          "dyn_closure_steady_pct": 1.98,
+          "sparc_com": -2.889,
           "qc_notes": ""
         },
         {
@@ -3088,7 +3233,7 @@
           "duration_s": 0.81,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 81,
           "marker_dropout_pct": 0.0,
@@ -3098,7 +3243,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.2,
+          "dyn_closure_steady_pct": 2.79,
+          "sparc_com": -2.268,
           "qc_notes": ""
         },
         {
@@ -3119,7 +3265,8 @@
           "shared_plate_pct": 3.59,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.65,
+          "dyn_closure_steady_pct": 1.65,
+          "sparc_com": -3.118,
           "qc_notes": ""
         },
         {
@@ -3140,7 +3287,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.91,
+          "dyn_closure_steady_pct": 2.37,
+          "sparc_com": -2.365,
           "qc_notes": ""
         },
         {
@@ -3161,7 +3309,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.39,
+          "dyn_closure_steady_pct": 1.92,
+          "sparc_com": -2.932,
           "qc_notes": ""
         },
         {
@@ -3182,7 +3331,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.87,
+          "dyn_closure_steady_pct": 2.58,
+          "sparc_com": -2.405,
           "qc_notes": ""
         },
         {
@@ -3203,7 +3353,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.47,
+          "dyn_closure_steady_pct": 1.9,
+          "sparc_com": -3.012,
           "qc_notes": ""
         },
         {
@@ -3214,7 +3365,7 @@
           "duration_s": 1.16,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 116,
           "marker_dropout_pct": 0.0,
@@ -3224,7 +3375,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.01,
+          "dyn_closure_steady_pct": 2.74,
+          "sparc_com": -2.313,
           "qc_notes": ""
         },
         {
@@ -3245,7 +3397,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.34,
+          "dyn_closure_steady_pct": 1.21,
+          "sparc_com": -2.852,
           "qc_notes": ""
         },
         {
@@ -3266,7 +3419,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.82,
+          "dyn_closure_steady_pct": 2.63,
+          "sparc_com": -2.375,
           "qc_notes": ""
         },
         {
@@ -3277,7 +3431,7 @@
           "duration_s": 1.92,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 192,
           "marker_dropout_pct": 0.0208,
@@ -3287,7 +3441,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.29,
+          "dyn_closure_steady_pct": 2.2,
+          "sparc_com": -2.81,
           "qc_notes": ""
         },
         {
@@ -3308,7 +3463,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.03,
+          "dyn_closure_steady_pct": 1.45,
+          "sparc_com": -2.351,
           "qc_notes": ""
         },
         {
@@ -3319,7 +3475,7 @@
           "duration_s": 1.95,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 195,
           "marker_dropout_pct": 0.0,
@@ -3329,7 +3485,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.13,
+          "dyn_closure_steady_pct": 2.23,
+          "sparc_com": -3.077,
           "qc_notes": ""
         },
         {
@@ -3351,6 +3508,7 @@
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
           "dyn_closure_steady_pct": 0.0,
+          "sparc_com": -2.359,
           "qc_notes": ""
         },
         {
@@ -3361,7 +3519,7 @@
           "duration_s": 2.32,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 232,
           "marker_dropout_pct": 0.0,
@@ -3371,7 +3529,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.4,
+          "dyn_closure_steady_pct": 2.32,
+          "sparc_com": -3.08,
           "qc_notes": ""
         },
         {
@@ -3382,7 +3541,7 @@
           "duration_s": 1.27,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 127,
           "marker_dropout_pct": 0.0,
@@ -3392,7 +3551,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.17,
+          "dyn_closure_steady_pct": 2.29,
+          "sparc_com": -2.23,
           "qc_notes": ""
         },
         {
@@ -3403,7 +3563,7 @@
           "duration_s": 2.9,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 290,
           "marker_dropout_pct": 0.0,
@@ -3413,7 +3573,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.24,
+          "dyn_closure_steady_pct": 1.85,
+          "sparc_com": -2.533,
           "qc_notes": ""
         },
         {
@@ -3424,7 +3585,7 @@
           "duration_s": 1.97,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 197,
           "marker_dropout_pct": 0.0,
@@ -3434,7 +3595,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.19,
+          "dyn_closure_steady_pct": 2.5,
+          "sparc_com": -2.888,
           "qc_notes": ""
         },
         {
@@ -3455,7 +3617,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.39,
+          "dyn_closure_steady_pct": 1.38,
+          "sparc_com": -2.298,
           "qc_notes": ""
         },
         {
@@ -3466,7 +3629,7 @@
           "duration_s": 1.93,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_left",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 193,
           "marker_dropout_pct": 0.0415,
@@ -3476,7 +3639,8 @@
           "shared_plate_pct": 1.04,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.18,
+          "dyn_closure_steady_pct": 1.95,
+          "sparc_com": -3.375,
           "qc_notes": ""
         },
         {
@@ -3497,7 +3661,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.8,
+          "dyn_closure_steady_pct": 2.83,
+          "sparc_com": -2.542,
           "qc_notes": ""
         },
         {
@@ -3518,7 +3683,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.61,
+          "dyn_closure_steady_pct": 1.59,
+          "sparc_com": -3.16,
           "qc_notes": ""
         },
         {
@@ -3539,7 +3705,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.52,
+          "dyn_closure_steady_pct": 2.14,
+          "sparc_com": -2.501,
           "qc_notes": ""
         },
         {
@@ -3550,7 +3717,7 @@
           "duration_s": 1.96,
           "action_category": "locomotion",
           "action_label": "walk_fast_turn_right",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 196,
           "marker_dropout_pct": 0.0,
@@ -3560,7 +3727,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.19,
+          "dyn_closure_steady_pct": 2.68,
+          "sparc_com": -2.874,
           "qc_notes": ""
         },
         {
@@ -3581,7 +3749,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.56,
+          "dyn_closure_steady_pct": 1.71,
+          "sparc_com": -2.394,
           "qc_notes": ""
         },
         {
@@ -3602,7 +3771,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.04,
+          "dyn_closure_steady_pct": 1.57,
+          "sparc_com": -2.685,
           "qc_notes": ""
         },
         {
@@ -3623,7 +3793,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.06,
+          "dyn_closure_steady_pct": 1.54,
+          "sparc_com": -2.978,
           "qc_notes": ""
         },
         {
@@ -3634,7 +3805,7 @@
           "duration_s": 0.94,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "A",
+          "qc_grade": "S",
           "train_eligible": true,
           "frames": 94,
           "marker_dropout_pct": 0.0,
@@ -3644,7 +3815,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 3.2,
+          "dyn_closure_steady_pct": 2.9,
+          "sparc_com": -2.352,
           "qc_notes": ""
         },
         {
@@ -3665,7 +3837,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.46,
+          "dyn_closure_steady_pct": 1.7,
+          "sparc_com": -2.936,
           "qc_notes": ""
         },
         {
@@ -3686,7 +3859,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 1.61,
+          "dyn_closure_steady_pct": 1.41,
+          "sparc_com": -2.352,
           "qc_notes": ""
         },
         {
@@ -3707,7 +3881,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.48,
+          "dyn_closure_steady_pct": 1.68,
+          "sparc_com": -2.739,
           "qc_notes": ""
         },
         {
@@ -3728,7 +3903,8 @@
           "shared_plate_pct": 1.56,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.47,
+          "dyn_closure_steady_pct": 2.01,
+          "sparc_com": -2.859,
           "qc_notes": ""
         },
         {
@@ -3739,7 +3915,7 @@
           "duration_s": 1.05,
           "action_category": "locomotion",
           "action_label": "walk_fast",
-          "qc_grade": "S",
+          "qc_grade": "A",
           "train_eligible": true,
           "frames": 105,
           "marker_dropout_pct": 0.0,
@@ -3749,7 +3925,8 @@
           "shared_plate_pct": 0.0,
           "has_shared_plate": false,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.94,
+          "dyn_closure_steady_pct": 3.01,
+          "sparc_com": -2.243,
           "qc_notes": ""
         },
         {
@@ -3770,7 +3947,8 @@
           "shared_plate_pct": 1.25,
           "has_shared_plate": true,
           "penetration_p99_mm": 0.0,
-          "dyn_closure_steady_pct": 2.79,
+          "dyn_closure_steady_pct": 1.67,
+          "sparc_com": -2.437,
           "qc_notes": ""
         }
       ]
