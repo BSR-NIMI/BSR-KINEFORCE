@@ -1,50 +1,71 @@
 {
-  "schema": "humanoid-lrdt-provenance-v1",
+  "schema": "humanoid-lrdt-provenance-v2",
   "dataset_name": "BSR-KINEFORCE",
-  "dataset_version": "1.0",
-  "dataset_edition": "first",
-  "dataset_release_date": "2026-12-21",
+  "dataset_version": "1.2",
+  "dataset_release_date": "2026-12-24",
   "target_frame": "FLU (+X up-image/North, +Y left-image/West, +Z up)",
-  "lrdt_format": "lrdt-processed-v1.1",
-  "lrdt_program": "58081891 (lrdt-observation-replay-foot-v21, projection_cop_temporal_v13)",
+  "lrdt_format": "lrdt-processed-v1.2",
+  "force_input_mode": "processed_plus_lrtsfp2",
+  "smpl_ground_align": {
+    "enabled": true,
+    "frozen_shoe_sole_offset_mm": 26.41,
+    "stance_sole_z_med_range_mm": [
+      0.96,
+      1.06
+    ],
+    "penetration_p99_max_mm": 2.02
+  },
+  "c3d_policy": "Option A: lossless LRTSFP2 40-plate 1000 Hz waveforms; LRDT missing/invalid samples encoded as explicit NaN (counted in LRDT:MISSING_ANALOG_CHANNELS); confirmed refined foot_step events embedded in EVENT groups.",
   "runs": [
     {
       "run_id": "RUN-001",
       "legacy_run_id": "RUN-165",
       "action_label": "walk_slow",
-      "lrdt_version": "269ab84c596bd2e01bd152ff78f3423bf2f1a44383dc637d878a5cf848442ee8",
-      "lrdt_recipe_sha256": "fb54e911ad86d76a0bd121eeedbb99ea81e0d64b8f709b6f77f409413fca2283",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "21be903fa9a5bec868bffcc58ea48abc0b27acdc51de20b5f337b364b3456b9c",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "c0af6dce9080164340f16e673bbbbdbcae2765e3930469c42d56aee4a6572732",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "4b755f0104e3ab08749b67e58d1151d0a7ab57266e9662335eccd3ad64d5c23c",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-001/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "e1fe19b6921d9493ea22e2d73ddf57829799c5a952d6e9192a6df2f3021862dd",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 597018208,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-001/raw/force-raw.bin",
+        "raw_force_bin_bytes": 166571087,
+        "raw_capture_id": "c3a59cbe-104e-4537-85af-668c8eba1dd3",
+        "raw_source_sha256": "002e970ab4bce07071cc2bd7cd8c7363283e0d902f09f34bbbe938dac0ab94c3",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1568,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1488
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12184000,
         "total_samples": 12184000,
         "missing_samples": 0,
-        "retained_rows": 619579,
-        "retained_valid_match": 619579,
+        "retained_rows": 623905,
+        "retained_valid_match": 623905,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0517544814756548e-05,
         "moment_max_abs_err_nm": 3.814642170141269e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 716.71,
         "implied_mass_kg": 73.08
       },
       "quality": {
-        "quality_sha256": "4b755f0104e3ab08749b67e58d1151d0a7ab57266e9662335eccd3ad64d5c23c",
+        "quality_sha256": "e1fe19b6921d9493ea22e2d73ddf57829799c5a952d6e9192a6df2f3021862dd",
         "group_counts": {
           "cop_outside_plate": 8,
           "shared": 4
@@ -58,46 +79,66 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 29397,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 1.3758595402084504,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     },
     {
       "run_id": "RUN-002",
       "legacy_run_id": "RUN-166",
       "action_label": "walk_normal",
-      "lrdt_version": "421f4d36dd941f73012a078cf220c0945664f76d6558a3bcd23bb692cc677ca9",
-      "lrdt_recipe_sha256": "f89bb208d586a6c638affa47704ba8a63999a96767bf72b80a1adf6ea8f4479d",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "b3144f366bafdf6b23b007a95fc927464b4959f9911ce7bf2addc3fb60ba6aad",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "3da0fac76f202a2883cf7584c78e965960390b47a83bdc3ca67288cdcfb1db10",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "8e84acae51a29e56b238ef83f5ca52e8185e6a78432f0fb25b9f25f1649546cc",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-002/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "9f023b1660763e0055ce5cb1526500177d23dd4475b5a850a4dde956bd1cb78c",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 595526942,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-002/raw/force-raw.bin",
+        "raw_force_bin_bytes": 166399980,
+        "raw_capture_id": "b51b46f5-3c30-4760-a673-019209f0780f",
+        "raw_source_sha256": "e82b193fce360e2de4f4db81a309feaec4d29d154a814602c34ccdf3055ea2a5",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1564,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1484
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12153566,
         "total_samples": 12153600,
         "missing_samples": 34,
-        "retained_rows": 649398,
-        "retained_valid_match": 649398,
+        "retained_rows": 654329,
+        "retained_valid_match": 654329,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0517568347931956e-05,
         "moment_max_abs_err_nm": 3.8146556278206845e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 720.12,
         "implied_mass_kg": 73.43
       },
       "quality": {
-        "quality_sha256": "8e84acae51a29e56b238ef83f5ca52e8185e6a78432f0fb25b9f25f1649546cc",
+        "quality_sha256": "9f023b1660763e0055ce5cb1526500177d23dd4475b5a850a4dde956bd1cb78c",
         "group_counts": {
           "cop_outside_plate": 7,
           "shared": 4,
@@ -112,46 +153,66 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 29304,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 1.1520255523321101,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     },
     {
       "run_id": "RUN-003",
       "legacy_run_id": "RUN-167",
       "action_label": "walk_fast",
-      "lrdt_version": "c8c40791b8b61a91a9866e2b6ead27b1d4c7f6e977b5bbafefd214185e616d2f",
-      "lrdt_recipe_sha256": "2aa790e5178a31791dddda849cc332924d316e15c437e7b5daf1cacb232dfa99",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "4e288f212a313e2e82fd37cc9780762d24a1c139516c560d7e3668f630db0891",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "a7343ed2244e322e31b63291fafd7800e8222d700dd6bbe962b4ee514754f287",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "3b86197e36a162dc2e88ee57f830e88091eced1aea7a30d60ce874de8e16c875",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-003/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "80c4b25672a5d0887cc5c06f67b8753fc934039d4a4ddb5db322e4439ca16f8f",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 615697008,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-003/raw/force-raw.bin",
+        "raw_force_bin_bytes": 172617936,
+        "raw_capture_id": "e60a2e44-c843-445b-a62f-26b135fb2ba3",
+        "raw_source_sha256": "ad24f7d1b9960231822eb1a976ebaeb384c30422fd6eb8f7d144608b621c3a9b",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1614,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1534
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12565200,
         "total_samples": 12565200,
         "missing_samples": 0,
-        "retained_rows": 686493,
-        "retained_valid_match": 686493,
+        "retained_rows": 692742,
+        "retained_valid_match": 692742,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0517520599460113e-05,
         "moment_max_abs_err_nm": 7.6189052435893245e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 723.3,
         "implied_mass_kg": 73.76
       },
       "quality": {
-        "quality_sha256": "3b86197e36a162dc2e88ee57f830e88091eced1aea7a30d60ce874de8e16c875",
+        "quality_sha256": "80c4b25672a5d0887cc5c06f67b8753fc934039d4a4ddb5db322e4439ca16f8f",
         "group_counts": {
           "cop_outside_plate": 13,
           "shared": 5,
@@ -166,52 +227,73 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 30356,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 1.3310241593204737,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     },
     {
       "run_id": "RUN-004",
       "legacy_run_id": "RUN-168",
       "action_label": "walk_backward",
-      "lrdt_version": "1fbe89d6c85e5e75ae6d1d334187fc2b1d49cf49560d8f9a21319fb8219e1a18",
-      "lrdt_recipe_sha256": "65b1846f5e8a2b2330d8bb1ddcc93cc090f584a40d9624ab464b2e3ab5dca490",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "d6b8f4578fac1800f0305fc6f9f379d2dc6e1b218fb367e2671497e4ec638df1",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "22d13110363097e3b017fae9603f629c7e27ab8762a169b27d779bf9df25111c",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "820a314e9bfd0db06cd287730dc6cb87d04f4d646156ee94320437251a90a5e6",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-004/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "100082253786c94f0dd9d9e65d4fed4b40807a8bbbc82215bce95cdf86c428a3",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 607406110,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-004/raw/force-raw.bin",
+        "raw_force_bin_bytes": 170321683,
+        "raw_capture_id": "aa9b963d-fcc3-43c6-bea2-41260e7401d8",
+        "raw_source_sha256": "2a536d35fa17b03261be7dc4abe4171419374aed427f2238e2ea64ed94b3ab13",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1594,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1514
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12395998,
         "total_samples": 12396000,
         "missing_samples": 2,
-        "retained_rows": 644805,
-        "retained_valid_match": 644805,
+        "retained_rows": 649590,
+        "retained_valid_match": 649590,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0517405889440852e-05,
         "moment_max_abs_err_nm": 7.6102448929304956e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 706.04,
         "implied_mass_kg": 72.0
       },
       "quality": {
-        "quality_sha256": "820a314e9bfd0db06cd287730dc6cb87d04f4d646156ee94320437251a90a5e6",
+        "quality_sha256": "100082253786c94f0dd9d9e65d4fed4b40807a8bbbc82215bce95cdf86c428a3",
         "group_counts": {
           "cop_outside_plate": 17,
           "force_gap": 2,
           "shared": 2,
           "shoe_estimated": 3,
-          "unknown": 2
+          "unknown": 2,
+          "vertical_force_deviation": 1
         },
         "noise_summary": {
           "fz_std_n_median": 0.09763392919909755,
@@ -222,46 +304,66 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 29811,
+          "event_count": 6,
+          "flagged_ticks": 389,
+          "mean_abs_pct_bw": 2.071696056222285,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     },
     {
       "run_id": "RUN-005",
       "legacy_run_id": "RUN-169",
       "action_label": "walk_sideways",
-      "lrdt_version": "893f8439d21e76d350ca851e4601f078c362f7752a23eab66a45e2369af2609b",
-      "lrdt_recipe_sha256": "9a20ae995df4cd4d9940e38b5f5a25626c0e2686e579d40a9681d48e5073c859",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "43f852749f37f79f97320275ee5261cbd7a6786fe57ad4ff59cbcc2e8ea505aa",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "61ade264379f2d924697e348621fa826b2aceb07785f04e19bc2737e55a74f0e",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "26d49271e7f050c47413f4d6a3b41ff4f793fc09867628c2b95426abf507a74b",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-005/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "365a8bfcf2741f1bd43b0c01613ad08cad3ba2279c2e53ff1bb110505c804217",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 597998208,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-005/raw/force-raw.bin",
+        "raw_force_bin_bytes": 166618611,
+        "raw_capture_id": "70e42af6-4d71-4aa0-a2af-4607188879d9",
+        "raw_source_sha256": "02f65ae95c141d21ea439447378c842ac9b6bbbf652128b56a44612622897255",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1570,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1490
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12204000,
         "total_samples": 12204000,
         "missing_samples": 0,
-        "retained_rows": 519654,
-        "retained_valid_match": 519654,
+        "retained_rows": 522508,
+        "retained_valid_match": 522508,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0517512641381472e-05,
         "moment_max_abs_err_nm": 3.814286856140825e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 704.32,
         "implied_mass_kg": 71.82
       },
       "quality": {
-        "quality_sha256": "26d49271e7f050c47413f4d6a3b41ff4f793fc09867628c2b95426abf507a74b",
+        "quality_sha256": "365a8bfcf2741f1bd43b0c01613ad08cad3ba2279c2e53ff1bb110505c804217",
         "group_counts": {},
         "noise_summary": {
           "fz_std_n_median": 0.09924693925161276,
@@ -272,46 +374,66 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 29444,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.3647583977411357,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     },
     {
       "run_id": "RUN-006",
       "legacy_run_id": "RUN-170",
       "action_label": "turn_in_place",
-      "lrdt_version": "02b4a4cca90f645e9ae7dcdeace0e1288d5f892d181592b4838badf0c72a37d5",
-      "lrdt_recipe_sha256": "98eaae88f710f93a370fee46284e8784d1bdc9bc42ef6a5a742b880c0f2d01b7",
+      "lrdt_format": "lrdt-processed-v1.2",
+      "lrdt_publication_id": "1bf7abb2c2f9ca65b3d11d866e8e2ff73ffd8030bd67f2e6c473025c004baa9d",
+      "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+      "lrdt_recipe_sha256": "a9757ac96421818f42c42e46c180b7b86aea2524a8a8db7cb2eb6ddbbe772cf0",
       "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-      "lrdt_quality_sha256": "2b63a6234f051a12684bec8b71795b1359b1b2b5952ecc516761960dd2e9671c",
-      "source_processed_dir": "EXP-20261216-LLY-01/RUN-006/processed",
-      "subject": {
-        "mass_kg": 75.0,
-        "height_cm": 183.0
-      },
+      "lrdt_quality_sha256": "c9f272811ec52ba3d72a4b320beaab3285e676b3bd6f3a5bacc0eb1571c6751f",
+      "force_input_mode": "processed_plus_lrtsfp2",
       "force_plate_validation": {
-        "source": "raw_force_bin_full_1000hz",
-        "decode_mode": "vectorized",
-        "raw_force_bin_bytes": 599155049,
+        "source": "raw_force_bin_lrtsfp2_full_1000hz",
+        "raw_format": "LRTSFP2",
+        "raw_force_bin_path": "/mnt/d/项目文件/LRTS算法集成/LRTS_wt_lrdt_adapt/data/EXP-20261216-LLY-01/RUN-006/raw/force-raw.bin",
+        "raw_force_bin_bytes": 166001880,
+        "raw_capture_id": "9da3de0c-d9af-4eda-84d9-c4a06eae28cc",
+        "raw_source_sha256": "6f32c64a96f2f22524c4ec73c5a4647c37c58b9f6668ced52b37893ee360ddc9",
+        "raw_source_sha256_verified": true,
+        "raw_layout_sha256": "2d65cbba7e556cedb1814a88b2ccc8070061e74d47814b2ba1aefbaf82cccb6f",
+        "decode_mode": "fp2_blocks",
+        "fp2_blocks": 1573,
+        "fp2_mode_counts": {
+          "0": 80,
+          "1": 1493
+        },
         "non_sync_skipped": 80,
         "oob_skipped": 0,
         "saturated_samples": 0,
         "valid_samples": 12227609,
         "total_samples": 12228000,
         "missing_samples": 391,
-        "retained_rows": 537063,
-        "retained_valid_match": 537063,
+        "retained_rows": 537882,
+        "retained_valid_match": 537882,
+        "retained_mismatch_rows": 0,
         "force_max_abs_err_n": 3.0516807441927085e-05,
         "moment_max_abs_err_nm": 3.8146909986380706e-06
       },
       "force_summary": {
         "num_plates": 40,
         "contact_threshold_n": 20.0,
+        "contact_exit_threshold_n": 15.0,
+        "friction_mu": 1.036,
         "gravity_m_s2": 9.80665,
         "median_loaded_total_fz_n": 721.61,
         "implied_mass_kg": 73.58
       },
       "quality": {
-        "quality_sha256": "2b63a6234f051a12684bec8b71795b1359b1b2b5952ecc516761960dd2e9671c",
+        "quality_sha256": "c9f272811ec52ba3d72a4b320beaab3285e676b3bd6f3a5bacc0eb1571c6751f",
         "group_counts": {
           "cop_outside_plate": 2,
           "force_gap": 1,
@@ -328,39 +450,18 @@
           "source": "LRDT quality.json capture.boards baseline std_counts x calibrated Fz gain",
           "drift_note": "LRDT freezes and subtracts the pre-trial baseline mean; residual baseline drift is not independently measured by this adapter."
         },
-        "foot_assessed": true
+        "foot_assessed": true,
+        "vertical_force": {
+          "assessed_ticks": 29353,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 1.8114782939321343,
+          "status": "measured"
+        },
+        "foot_quality_gate": "paired_shoes_action_window_v2"
       }
     }
   ],
-  "adapter": {
-    "target_frame": "FLU",
-    "lrdt_force_output": "RFU; field force/moment/CoP/midfoot and CoM rotated to FLU via R_FLU<-RFU",
-    "force_rfu_to_flu_R": [
-      [
-        0.0,
-        1.0,
-        0.0
-      ],
-      [
-        -1.0,
-        0.0,
-        0.0
-      ],
-      [
-        0.0,
-        0.0,
-        1.0
-      ]
-    ],
-    "markers": "LRDT native positions -> FLU via frozen layout.mocap_to_world; missing preserved with 0 sentinel + markers_valid mask; no interpolation",
-    "skeleton_quats": "LRDT absolute native XY ZW -> parent-relative local XY ZW; Hips carries global FLU root orientation; no extra filtering",
-    "contact": "l1.contact_* is a compatibility alias of LRDT force_feet.in_stance; no 20 N foot threshold recomputation",
-    "shared_unknown": "LRDT explicit shared/unknown/step flags; force_feet is exclusive-plate only; shared frames may have partial or zero foot force; step_force_valid is the complete-step analysis gate",
-    "support_cop": "l1.support_cop_global_xy is LRDT force_total.cop_m (support CoP), not a classic ZMP; LRDT plane_equivalent is absent for this layout",
-    "moment_reference": "foot force_feet moments about LRDT midfoot_m; C3D plate surface z=0 with native -28 mm moment-origin parallel-axis correction",
-    "force_plates": "LRDT force_plates is sparse; dense 1000 Hz arrays are zero-filled convenience arrays with retained mask; derived per-foot 1000 Hz flagged by ft_1000hz_consistent",
-    "marker_ghost_filter": "marker-despike-v1: adaptive per-marker speed threshold max(3.0 m/s, 2.0 x p99.5); reciprocal simultaneous label swaps are exactly relabelled; other ghost samples are rejected as markers_valid=false; no interpolation. Per-action audits are in C1_locomotion/<group>/meta/marker_despike.json"
-  },
   "marker_despike": {
     "schema": "marker-despike-v1",
     "reports": [

@@ -1,3 +1,26 @@
+---
+license: cc-by-nc-4.0
+task_categories:
+  - robotics
+tags:
+  - humanoid
+  - whole-body-control
+  - motion-capture
+  - force-plate
+  - ground-reaction-force
+  - smpl
+  - amass
+  - c3d
+  - video
+  - lerobot
+pretty_name: BSR-KINEFORCE — Physics-Grounded Multimodal Motion Dataset
+configs:
+  - config_name: default
+    data_files:
+      - split: metadata
+        path: meta/kineforce_metadata.parquet
+---
+
 <p align="center">
   <a href="https://kineforce.bsr-robotics.com">
     <img src="assets/bsr-logo.png" alt="BSR 佰赛睿" width="620">
@@ -94,12 +117,12 @@ Beyond flat-ground locomotion (C1_locomotion/), this dataset is designed around 
 
 | Action | Trial ID | Frames @100 Hz | Complete / Force-Valid Steps | QC grade | Steady closure (root / CoM) | SMPL MPMPE | Mid-stance slip |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [A](C1_locomotion/S01_walk_slow/QC_REPORT.md) | 1.90% / **1.55%** | 9.04 mm | 0.0031 m/s |
-| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT.md) | 2.26% / **1.75%** | 9.54 mm | 0.0046 m/s |
-| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT.md) | 2.60% / **2.01%** | 9.99 mm | 0.0072 m/s |
-| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT.md) | 3.27% / **2.92%** | 9.84 mm | 0.0116 m/s |
-| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT.md) | 2.76% / **2.74%** | 9.48 mm | 0.0040 m/s |
-| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT.md) | 2.07% / **1.95%** | 9.79 mm | 0.0012 m/s |
+| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [A](C1_locomotion/S01_walk_slow/QC_REPORT.md) | 1.90% / **1.55%** | 8.99 mm | 0.0031 m/s |
+| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT.md) | 2.26% / **1.75%** | 9.50 mm | 0.0046 m/s |
+| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT.md) | 2.60% / **2.01%** | 9.97 mm | 0.0072 m/s |
+| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT.md) | 3.27% / **2.92%** | 9.79 mm | 0.0116 m/s |
+| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT.md) | 2.76% / **2.73%** | 9.39 mm | 0.0040 m/s |
+| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT.md) | 2.06% / **1.95%** | 9.63 mm | 0.0012 m/s |
 
 - Total: **181,314 frames @100 Hz**, **30.21 min**, subject S01, mass 75 kg, height 183 cm.
 - QC distribution: **S=0, A=5, B=1, C=0, Reject=0**. Full-episode S/A train-eligible: **5/6**. Mean 5-second clean-window ratio: **96.94%**.
@@ -111,13 +134,14 @@ Beyond flat-ground locomotion (C1_locomotion/), this dataset is designed around 
 
 - **Sampling & Modalities:** Optical 50-marker motion capture and 60-bone skeleton kinematics at **100 Hz**; fitted SMPL kinematics at **50 Hz** (exact 2:1 frame alignment); net ground reaction force (observation.ft_total_grf_1000hz) and per-foot 6D force/moment (observation.ft_left_1000hz, observation.ft_right_1000hz, plus 100 Hz observation.ft_left, observation.ft_right) at **1000 Hz**; Type-2 C3D combining 100 Hz markers and **40-plate × 1000 Hz** force platforms; and **30 fps** head-blurred reference RGB video.
 - **Coordinate System & Units:** Right-handed **FLU** world coordinates (+X forward/North, +Y left/West, +Z up) in SI units (m, N, N·m). Skeleton rotations are parent-relative local XYZW quaternions, with Hips carrying the global FLU root orientation.
+- **Native 1000 Hz Per-Foot Force & Millisecond Boundaries (`lrdt-processed-v1.2`):** `observation.ft_{left,right}_1000hz` (`float32[60]`, nullable) preserves LRDT native 1000 Hz per-foot 6D wrenches with exact per-sample `_valid`, `_state` (`0=absent, 1=valid, 2=partial_invalid, 3=missing_invalid`), `_valid_count`, `l1.step_id_*_1000hz`, `l1.edge_sample_*_1000hz`, `l1.step_complete_*`, `l1.friction_margin_*_pct`, and `source_lrdt_frame_idx`. 100 Hz `observation.ft_{left,right}` averages valid (`state==1`) samples only, excluding partial diagnostic subtotals (`state==2`). Whole-step summaries are stored in `meta/foot_steps.parquet`; read-only pelvis heading/yaw rate/CoM velocity (`lrdt.pelvis_heading_deg`, `lrdt.pelvis_yaw_rate_deg_s`, `lrdt.com_vel_flu`) and automatic labels (`meta/lrdt_auto_labels.parquet`) are preserved alongside manual L2 `subtasks.parquet`.
 - **Stance, Steps & Force Validity:** l1.in_stance_{left, right}, l1.contact_mode, l1.step_id_{left, right}, l1.plates_{left, right}, l1.attribution_{left, right}, l1.shared_{left, right}, l1.shared_plate_flag, l1.unknown_{left, right}, l1.foot_force_valid_{left, right}, and l1.step_force_valid_{left, right} define foot-ground contact, assigned force plates, and complete-step force validity. Use l1.step_force_valid_{left, right} to select complete single-foot stance kinetics and observation.ft_total_grf_1000hz for complete net ground reaction force.
 - **Foot Wrench & Center of Pressure:** Per-foot wrench channels summarize exclusive-plate ground reaction forces and moments expressed about the foot midfoot reference point. l1.support_cop_global_xy (with l1.support_cop_valid) provides the overall ground support Center of Pressure (CoP), while l1.cop_{left, right}_local_xy and l1.cop_{left, right}_global_xy provide single-foot CoP relative to midfoot XY and in global FLU XY respectively.
 - **Nullability & Missingness:** l1.in_stance_{left, right}, l1.contact_mode (0=flight, 1=left, 2=right, 3=double when l1.contact_mode_valid=true), l1.gait_state_{left, right}, l1.friction_util_{left, right}, l1.slip_flag_{left, right}, l1.impact_flag_{left, right}, and per-foot CoP vectors are nullable and stored as null whenever stance or plate ownership is unknown (l1.in_stance_{left, right}_valid=false, l1.unknown_{left, right}=true). Missing markers (observation.markers_valid=false), untracked bones (observation.bones_valid=false), and missing 1000 Hz net-force samples (observation.ft_total_grf_1000hz_valid=false) are explicitly indicated by validity masks (0 sentinel for vectors; null for 1000 Hz net-force samples).
 - **C3D Force Platforms:** Every C3D file provides 100 Hz 50-marker trajectories synchronized with **40 Type-2 force platforms at 1000 Hz**, with plate surfaces at z = 0 m and plate-surface moments in SI units.
 - **Foot Slip Metric:** Horizontal contact-patch speed computed over foot points within z <= z_min(t) + 2.5 cm (l1.slip_flag_{left, right} threshold 0.10 m/s; primary QC evaluated on non-pivot mid-stance gait_state==3).
 - **Sub-Action & Turning Annotations:** Each action's meta/subtasks.parquet partitions the trial into atomic [start_frame, end_frame) intervals distinguishing steady straight gait (walk_slow, walk_normal, walk_fast, walk_backward, walk_sideways), directional turning maneuvers (walk_{slow, normal, fast, backward}_turn_{left, right}, turn_in_place_{left, right}), quiet standing pauses (stand_still), on-plate start/stop gait transitions when present (gait_initiation, gait_termination via CoP APA, single-support onset, and 85% steady-speed bounds), and off-plate transitions (walk_transition_off_plate), with per-segment turn_direction, turn_angle_deg, mean_forward_speed_mps, natural-language description, and segment QC grade.
-- **SMPL (50 Hz) & AMASS NPZ:** All six actions of subject S01 share consistent frozen subject shape (betas), 50-marker skin offsets, and a uniform shoe-sole ground-alignment offset (27.35 mm, keeping mid-stance barefoot SMPL soles at 0.93–1.03 mm with penetration P99 <= 2.03 mm, recorded in smpl_shoe_sole_offset_mm; raw 100 Hz data_raw_50pt and C3D keep original shod laboratory coordinates untouched). Each SMPL row frame_index=i aligns to 100 Hz frame 2i (recorded in source_main_frame_index) and carries synchronized stance, step, shared/unknown, and force-validity flags in both 50 Hz Parquet (nullable) and AMASS NPZ (fixed arrays with in_stance_{left, right}_valid and -1 for unknown gait_state).
+- **SMPL (50 Hz) & AMASS NPZ:** All six actions of subject S01 share consistent frozen subject shape (betas), 50-marker skin offsets, and a uniform shoe-sole ground-alignment offset (26.41 mm, keeping mid-stance barefoot SMPL soles at 0.96–1.06 mm with penetration P99 <= 2.02 mm, recorded in smpl_shoe_sole_offset_mm; raw 100 Hz data_raw_50pt and C3D keep original shod laboratory coordinates untouched). Each SMPL row frame_index=i aligns to 100 Hz frame 2i (recorded in source_main_frame_index) and carries synchronized stance, step, shared/unknown, and force-validity flags in both 50 Hz Parquet (nullable) and AMASS NPZ (fixed arrays with in_stance_{left, right}_valid and -1 for unknown gait_state).
 
 ## 4. Quick Load Examples
 
@@ -183,7 +207,7 @@ platforms = c3d["data"]["platform"]    # 40 Type-2 platforms @ 1000 Hz
 print(platforms[0]["force"].shape, platforms[0]["center_of_pressure"].shape)
 ```
 
-All 6 C3Ds contain full 40-plate × 1000 Hz calibrated waveforms (rare hardware packet-loss placeholders: RUN-002: 34, RUN-004: 2, RUN-006: 391; RUN-001/003/005: 0).
+All 6 C3Ds contain full 40-plate × 1000 Hz calibrated waveforms decoded losslessly from `LRTSFP2` and cross-validated against `processed/force_plates.parquet`, plus confirmed refined `foot_step` events (`EVENT` groups). Rare hardware packet-loss samples inside the trial window are written explicitly as `NaN` on the affected analog channels (`LRDT:MISSING_ANALOG_CHANNELS`: RUN-004: 2 samples / 12 ch, RUN-006: 391 samples / 2,346 ch; RUN-001/002/003/005: 0).
 
 ### E. Load Synchronized Reference Video
 

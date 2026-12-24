@@ -4,7 +4,7 @@
 
 - **Dataset Directory**: `BSR-KINEFORCE/C1_locomotion/S01_walk_fast`
 - **QC Profile**: `lrts_cross40_50pt_v1`
-- **Generated At (UTC)**: `2026-12-23T06:37:03.738058+00:00` (elapsed `54.68 s`)
+- **Generated At (UTC)**: `2026-12-24T03:55:17.051643+00:00` (elapsed `4.35 s`)
 - **Total Scale**: `1` episode(s) / `5.15` min
 - **Episode Grade Distribution**: `S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
 - **Full-Episode Train-Eligible (S/A)**: `1/1` | **Mean 5 s Window S/A Ratio**: `98.38%`
@@ -13,7 +13,7 @@
 
 | Ep | Run | Action | Duration | **Final Grade** | 5s Window S/A | Sync Lag (10 ms step) | Force Noise (med / max) | Dropout % / Crit. Gap | STA (Rigid/Pelvis/Limb mm) | Steady Closure (Root / CoM) | Non-Pivot Slip (m/s) | Shared Plate % | SMPL (mm) | SPARC (Swing / CoM5s) | Downgrade Drivers |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `1.325/3.45/6.056` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.989` | `-1.709/-2.376` | G4 Optical, Gaps & STA [A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
+| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `1.325/3.45/6.056` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.973` | `-1.709/-2.376` | G4 Optical, Gaps & STA [A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
 
 ## 2. 10-Gate Grade Matrix
 
@@ -71,8 +71,8 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `RUN-003` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
 | `RUN-003` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`S`** | com_field_m [primary] steady=2.01% all=2.62% (n=30514); root_proxy steady=2.60% all=3.48% |
 | `RUN-003` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00718m/s |
-| `RUN-003` | G8 Ground Penetration | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=2.027mm |
-| `RUN-003` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.99mm, flex_diff=1.32mm, betas_frozen=True |
+| `RUN-003` | G8 Ground Penetration | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=2.022mm |
+| `RUN-003` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.97mm, flex_diff=1.31mm, betas_frozen=True |
 | `RUN-003` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.709 (n=502), sparc_com_5s=-2.376 |
 
 ## 5. Marker Despike / Label-Swap Cleanup Record (`marker-despike-v1`)

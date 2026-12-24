@@ -706,216 +706,225 @@
     ],
     "moment_origins_m": [
       [
-        -1.4149999618530273,
-        0.6100000143051147,
-        -0.02800000086426735
+        -1.415,
+        0.61,
+        -0.028
       ],
       [
-        -1.4149999618530273,
-        0.20499999821186066,
-        -0.02800000086426735
+        -1.415,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        -1.4149999618530273,
-        -0.20000000298023224,
-        -0.02800000086426735
+        -1.415,
+        -0.2,
+        -0.028
       ],
       [
-        -1.4149999618530273,
-        -0.6050000190734863,
-        -0.02800000086426735
+        -1.415,
+        -0.605,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        1.4199999570846558,
-        -0.02800000086426735
+        -0.2,
+        1.42,
+        -0.028
       ],
       [
-        -1.0099999904632568,
-        0.6100000143051147,
-        -0.02800000086426735
+        -1.01,
+        0.61,
+        -0.028
       ],
       [
-        -1.0099999904632568,
-        0.20499999821186066,
-        -0.02800000086426735
+        -1.01,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        -1.0099999904632568,
-        -0.20000000298023224,
-        -0.02800000086426735
+        -1.01,
+        -0.2,
+        -0.028
       ],
       [
-        -1.0099999904632568,
-        -0.6050000190734863,
-        -0.02800000086426735
+        -1.01,
+        -0.605,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        1.4199999570846558,
-        -0.02800000086426735
+        0.20500000000000002,
+        1.42,
+        -0.028
       ],
       [
-        -0.6050000190734863,
-        0.6100000143051147,
-        -0.02800000086426735
+        -0.605,
+        0.61,
+        -0.028
       ],
       [
-        -0.6050000190734863,
-        0.20499999821186066,
-        -0.02800000086426735
+        -0.605,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        -0.6050000190734863,
-        -0.20000000298023224,
-        -0.02800000086426735
+        -0.605,
+        -0.2,
+        -0.028
       ],
       [
-        -0.6050000190734863,
-        -0.6050000190734863,
-        -0.02800000086426735
+        -0.605,
+        -0.605,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        1.0149999856948853,
-        -0.02800000086426735
+        -0.2,
+        1.0150000000000001,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        0.6100000143051147,
-        -0.02800000086426735
+        -0.2,
+        0.61,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        0.20499999821186066,
-        -0.02800000086426735
+        -0.2,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        -0.20000000298023224,
-        -0.02800000086426735
+        -0.2,
+        -0.2,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        -0.6050000190734863,
-        -0.02800000086426735
+        -0.2,
+        -0.605,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        1.0149999856948853,
-        -0.02800000086426735
+        0.20500000000000002,
+        1.0150000000000001,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        0.6100000143051147,
-        -0.02800000086426735
+        0.20500000000000002,
+        0.61,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        0.20499999821186066,
-        -0.02800000086426735
+        0.20500000000000002,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        -0.20000000298023224,
-        -0.02800000086426735
+        0.20500000000000002,
+        -0.2,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        -0.6050000190734863,
-        -0.02800000086426735
+        0.20500000000000002,
+        -0.605,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        -1.0099999904632568,
-        -0.02800000086426735
+        -0.2,
+        -1.01,
+        -0.028
       ],
       [
-        0.6100000143051147,
-        0.6100000143051147,
-        -0.02800000086426735
+        0.61,
+        0.61,
+        -0.028
       ],
       [
-        0.6100000143051147,
-        0.20499999821186066,
-        -0.02800000086426735
+        0.61,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        0.6100000143051147,
-        -0.20000000298023224,
-        -0.02800000086426735
+        0.61,
+        -0.2,
+        -0.028
       ],
       [
-        0.6100000143051147,
-        -0.6050000190734863,
-        -0.02800000086426735
+        0.61,
+        -0.605,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        -1.0099999904632568,
-        -0.02800000086426735
+        0.20500000000000002,
+        -1.01,
+        -0.028
       ],
       [
-        1.0149999856948853,
-        0.6100000143051147,
-        -0.02800000086426735
+        1.0150000000000001,
+        0.61,
+        -0.028
       ],
       [
-        1.0149999856948853,
-        0.20499999821186066,
-        -0.02800000086426735
+        1.0150000000000001,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        1.0149999856948853,
-        -0.20000000298023224,
-        -0.02800000086426735
+        1.0150000000000001,
+        -0.2,
+        -0.028
       ],
       [
-        1.0149999856948853,
-        -0.6050000190734863,
-        -0.02800000086426735
+        1.0150000000000001,
+        -0.605,
+        -0.028
       ],
       [
-        -0.20000000298023224,
-        -1.4149999618530273,
-        -0.02800000086426735
+        -0.2,
+        -1.415,
+        -0.028
       ],
       [
-        1.4199999570846558,
-        0.6100000143051147,
-        -0.02800000086426735
+        1.42,
+        0.61,
+        -0.028
       ],
       [
-        1.4199999570846558,
-        0.20499999821186066,
-        -0.02800000086426735
+        1.42,
+        0.20500000000000002,
+        -0.028
       ],
       [
-        1.4199999570846558,
-        -0.20000000298023224,
-        -0.02800000086426735
+        1.42,
+        -0.2,
+        -0.028
       ],
       [
-        1.4199999570846558,
-        -0.6050000190734863,
-        -0.02800000086426735
+        1.42,
+        -0.605,
+        -0.028
       ],
       [
-        0.20499999821186066,
-        -1.4149999618530273,
-        -0.02800000086426735
+        0.20500000000000002,
+        -1.415,
+        -0.028
       ]
     ],
     "plate_moment_origin_note": "Surface centers are at z=0; LRDT moment origins are 28 mm below the plate surface for this batch."
   },
   "preprocessing": {
-    "authoritative_source": "lrdt-processed-v1.1",
-    "lrdt_version": "421f4d36dd941f73012a078cf220c0945664f76d6558a3bcd23bb692cc677ca9",
-    "lrdt_recipe_sha256": "f89bb208d586a6c638affa47704ba8a63999a96767bf72b80a1adf6ea8f4479d",
+    "authoritative_source": "lrdt-processed-v1.2",
+    "lrdt_version": "b3144f366bafdf6b23b007a95fc927464b4959f9911ce7bf2addc3fb60ba6aad",
+    "lrdt_publication_id": "b3144f366bafdf6b23b007a95fc927464b4959f9911ce7bf2addc3fb60ba6aad",
+    "lrdt_capture_id": "b51b46f5-3c30-4760-a673-019209f0780f",
+    "lrdt_program_sha256": "6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723",
+    "lrdt_recipe_sha256": "3da0fac76f202a2883cf7584c78e965960390b47a83bdc3ca67288cdcfb1db10",
     "lrdt_layout_sha256": "cf7a9d810284334a4a8d6bb444c1334759bd8c6ac5578cd45a4428e2413134f6",
-    "lrdt_quality_sha256": "8e84acae51a29e56b238ef83f5ca52e8185e6a78432f0fb25b9f25f1649546cc",
+    "lrdt_quality_sha256": "9f023b1660763e0055ce5cb1526500177d23dd4475b5a850a4dde956bd1cb78c",
     "lrdt_quality_schema": "lrdt-quality-v1",
-    "lrdt_session_sha256": "53e1ee7dfd0a474401f97ae91fab70abae452d4490ed34f64b4ba450e838d051",
+    "lrdt_session_sha256": "b73b9a36f511a3af2fedd4fe137a0e2d4265a2e3394f68a91b66018d05c3c9bc",
+    "force_input_mode": "processed_plus_lrtsfp2",
+    "force_plate_source": "raw_force_bin_lrtsfp2_full_1000hz",
+    "per_foot_1000hz_source": "lrdt_force_feet_native_1000hz",
+    "friction_mu": 1.0360000133514404,
+    "foot_steps_table": "meta/foot_steps.parquet",
+    "lrdt_auto_labels_table": "meta/lrdt_auto_labels.parquet",
     "mocap_lowpass_hz": null,
     "force_lowpass_hz": null,
     "filter_type": "none_lrdt_processed_no_extra_filter",
@@ -925,55 +934,35 @@
       "exit": 15.0,
       "basis": "LRDT tick-level spatial/steps; native sample contact is threshold-only"
     },
-    "contact_source": "LRDT force_feet.in_stance (step-level stance, includes shared/unknown)",
-    "shared_plate_policy": "LRDT force_feet is exclusive-plate only. Shared/unknown frames may have partial or zero per-foot force and are incomplete; in_stance remains true, step_force_valid is false for a shared/incomplete step. Use observation.ft_total_grf_1000hz for complete net force (missing samples are null with a validity mask).",
-    "shared_plate_detection": "LRDT force_feet explicit shared/unknown/step_* flags (projection_cop_temporal_v13)",
+    "contact_source": "LRDT foot_assignment.in_stance (step-level stance, includes shared/unknown)",
+    "shared_plate_policy": "LRDT force_feet is exclusive-plate only. Shared/unknown frames may have partial or zero per-foot force and are incomplete; in_stance remains true, step_force_valid is false for a shared/incomplete step. Use observation.ft_total_grf_1000hz for complete net force; missing 1000 Hz samples are null (see its validity mask).",
+    "shared_plate_detection": "LRDT foot_assignment and foot_step events",
     "shoe_height_ref_l_m": null,
     "shoe_height_ref_r_m": null,
     "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
     "force_coordinate_frame": "FLU; LRDT RFU field force/moment/CoP/CoM rotated by R_FLU<-RFU",
     "support_cop_policy": "l1.support_cop_global_xy is LRDT force_total.cop_m (support CoP), not a classic ZMP; LRDT plane_equivalent is absent because layout has no projection_plane",
     "markers_interpolated": false,
-    "markers_missing_policy": "LRDT missingness is preserved; after marker-despike-v1 ghost/jump samples are rejected as markers_valid=false; invalid positions use a 0 sentinel and are never interpolated",
+    "markers_missing_policy": "LRDT preserves missingness; markers_valid=false positions use a 0 sentinel and are never interpolated",
     "marker_ghost_handling": {
+      "report": "mocap_100hz_clean_report.json",
+      "included_in_dataset": "meta/marker_despike.json",
       "schema": "marker-despike-v1",
-      "audit": "meta/marker_despike.json",
-      "clean_cache_not_shipped": "mocap_100hz_clean.npz (aligned work archive)",
-      "applied_before": "dataset raw_50pt packaging, SMPL fit, C3D marker export, and QC Gate4",
-      "method": "adaptive per-marker speed ghost detection; exact relabel for simultaneous swaps; reject unpaired ghost samples",
-      "parameters": {
-        "speed_floor_mps": 3.0,
-        "p99_5_multiplier": 2.0,
-        "speed_threshold_rule": "max(speed_floor_mps, p99_5_multiplier * per-marker p99.5 consecutive-valid speed)",
-        "swap_cross_displacement_max_m": 0.02,
-        "swap_interval_rule": "two markers have a simultaneous threshold event and mutual cross-displacement <= max; swapped frames run from the next frame through the next threshold event of either marker",
-        "non_simultaneous_event_rule": "paired enter/return events reject the intervening samples; a lone event is resolved from the recent pre-event trajectory",
-        "missing_policy": "rejected samples become markers_valid=false; no interpolation or synthetic positions",
-        "frame_index_convention": "dataset_frame_* are 0-based frames in the cropped action dataset; aligned_frame_* = dataset frame + frame_offset; source_frame_ids are original mocap frame_ids"
-      },
       "events_detected": 1,
       "ghost_rejected_marker_samples": 1,
       "relabelled_marker_samples": 0,
-      "post_clean_threshold_events": 0,
-      "post_clean_verified": true,
-      "missing_policy": "ghost-rejected samples are markers_valid=false; no interpolation or synthetic positions"
+      "policy": "adaptive per-marker speed ghost detection; exact relabel for simultaneous marker swaps; reject unpaired ghost samples without interpolation"
     },
     "bones_interpolated": false,
     "bones_missing_policy": "LRDT tracked mask preserved as observation.bones_valid; invalid positions use a 0 sentinel",
     "bones_quaternion_semantics": "LRDT absolute native unit quats converted to parent-relative local quats; Hips/root carries global FLU orientation after R",
     "lrdt_quats_source_absolute_native": true,
-    "lrdt_force_sparse_policy": "force_plates.parquet is sparse (+/-100 ms retained windows); dense 1000 Hz arrays are zero-filled convenience arrays with force_plates_retained_mask.npy",
-    "lrdt_per_foot_1000hz_policy": "derived from LRDT assigned plates and local wrench; LRDT itself publishes per-foot 100 Hz tick means, not per-foot 1000 Hz; l1.ft_1000hz_consistent_* flags whether the derived mean reproduces the official 100 Hz value",
-    "total_force_missing_policy": "LRDT force_total.force_n null samples are preserved as null in observation.ft_total_grf_1000hz; no zero fill. The 100 Hz aggregate observation.ft_total_grf is not exported.",
+    "lrdt_force_sparse_policy": "Full 1000 Hz 40-plate local wrench decoded from verified raw FP2/FP1 archive and cross-validated against every retained processed/force_plates.parquet row.",
+    "lrdt_per_foot_1000hz_policy": "Native LRDT force_feet. Nullable elements: present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Always filter by observation.ft_{left,right}_1000hz_valid for valid force analysis.",
+    "total_force_missing_policy": "LRDT force_total.force_n null samples are preserved as null in observation.ft_total_grf_1000hz (no zero fill); observation.ft_total_grf_1000hz_valid and valid_count describe coverage. The 100 Hz aggregate observation.ft_total_grf is not exported.",
     "slip_definition": "Weighted contact-patch slip: mean per-point central-difference horizontal speed over foot points within z <= z_min(t) + 0.025 m; primary QC evaluated on mid-stance (contact & gait_state == 3), per-frame slip_flag threshold > 0.10 m/s. LRDT-mode missing-foot-marker frames are excluded.",
-    "native_rate_preservation": "mocap=100Hz LRDT ticks; total force 1000Hz from LRDT; per-foot subframes 10x derived from assigned sparse force_plates; no extra filtering",
-    "floor_offset_applied_m": 0.0,
-    "contact_unknown_policy": "LRDT in_stance null is preserved as null (Parquet) and via in_stance_*_valid (Parquet/NPZ); contact_mode is null when either side is unknown and contact_mode_valid=false. Never interpret null/unknown contact as flight or as definite single-foot stance.",
-    "per_foot_1000hz_source": "raw_force_bin_full_1000hz_lrdt_attribution",
-    "per_foot_1000hz_note": "observation.ft_left_1000hz/right_1000hz are decoded at full native 1000 Hz from raw/force-raw.bin using LRDT baseline mean_counts, gains, and local_to_world, then summed over LRDT force_feet.plates and shifted to midfoot_m. No sparse +/-100 ms window truncation.",
-    "unknown_contact_derived_policy": "On frames where l1.in_stance_{side}_valid=false, gait_state/friction_util/slip_flag/impact_flag/cop_* are explicitly set to null (Parquet) or -1 (NPZ gait_state) instead of deterministic swing/zero values.",
-    "c3d_force_source": "raw_force_bin_full_40plates_1000hz",
-    "c3d_force_scope": "Full native 40-plate x 1000 Hz calibrated local wrench decoded from raw/force-raw.bin with LRDT baseline offsets, gains, and -28 mm moment-origin shift to plate surface (no sparse +/-100 ms truncation). Only rare hardware packet losses (see force_plates_retained_mask / provenance) are zero-filled."
+    "native_rate_preservation": "mocap=100Hz LRDT ticks; total force 1000Hz from LRDT; per-foot subframes 10x, Native LRDT force_feet; no extra filtering",
+    "floor_offset_applied_m": 0.0
   },
   "marker_names_50": [
     "LKneeOut",
@@ -1202,6 +1191,13 @@
       ],
       "note": "Original 1-based / aligned source mocap frame identifier for traceability."
     },
+    "source_lrdt_frame_idx": {
+      "dtype": "int32",
+      "shape": [
+        1
+      ],
+      "note": "Original 0-based LRDT timeline frame_idx (preserves exact pre-trial crop offset without assuming fixed 500 frames)."
+    },
     "observation.markers_pos": {
       "dtype": "float32",
       "shape": [
@@ -1291,7 +1287,7 @@
       ],
       "unit": "N, N*m",
       "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
-      "note": "Exclusive-plate response for left foot; zero when LRDT has no assigned exclusive-plate force. Shared/unknown may be partial or zero; use step/foot validity and total force."
+      "note": "100 Hz tick mean of LRDT force_valid=true exclusive-plate left-foot force only; invalid partial subtotals are excluded (see l1.foot_force_valid_left and 1000 Hz state)."
     },
     "observation.ft_right": {
       "dtype": "float32",
@@ -1308,7 +1304,7 @@
       ],
       "unit": "N, N*m",
       "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
-      "note": "Exclusive-plate response for right foot; zero when LRDT has no assigned exclusive-plate force. Shared/unknown may be partial or zero; use step/foot validity and total force."
+      "note": "100 Hz tick mean of LRDT force_valid=true exclusive-plate right-foot force only; invalid partial subtotals are excluded (see l1.foot_force_valid_right and 1000 Hz state)."
     },
     "observation.ft_left_1000hz": {
       "dtype": "float32",
@@ -1320,8 +1316,9 @@
         6
       ],
       "unit": "N, N*m",
+      "nullable": true,
       "moment_reference_point": "LRDT midfoot_m (FLU)",
-      "note": "Derived from LRDT assigned sparse force_plates local wrench; 0 where LRDT has no assigned plate (outside retained/contact windows). Not a complete native per-foot 1000 Hz waveform."
+      "note": "Native LRDT force_feet. Present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Filter with observation.ft_left_1000hz_valid."
     },
     "observation.ft_right_1000hz": {
       "dtype": "float32",
@@ -1333,8 +1330,67 @@
         6
       ],
       "unit": "N, N*m",
+      "nullable": true,
       "moment_reference_point": "LRDT midfoot_m (FLU)",
-      "note": "Derived from LRDT assigned sparse force_plates local wrench; 0 where LRDT has no assigned plate (outside retained/contact windows). Not a complete native per-foot 1000 Hz waveform."
+      "note": "Native LRDT force_feet. Present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Filter with observation.ft_right_1000hz_valid."
+    },
+    "observation.ft_left_1000hz_valid": {
+      "dtype": "bool",
+      "shape": [
+        10
+      ],
+      "note": "Per-millisecond LRDT force_feet.force_valid mask for observation.ft_left_1000hz (preserves millisecond stance boundary samples)."
+    },
+    "observation.ft_right_1000hz_valid": {
+      "dtype": "bool",
+      "shape": [
+        10
+      ],
+      "note": "Per-millisecond LRDT force_feet.force_valid mask for observation.ft_right_1000hz (preserves millisecond stance boundary samples)."
+    },
+    "observation.ft_left_1000hz_state": {
+      "dtype": "int8",
+      "shape": [
+        10
+      ],
+      "enum": {
+        "0": "absent",
+        "1": "valid",
+        "2": "partial_invalid",
+        "3": "missing_invalid"
+      },
+      "note": "Per-millisecond 4-state code distinguishing absent/swing (0), valid exclusive force (1), diagnostic partial subtotal with force_valid=false (2), and present row with null force (3)."
+    },
+    "observation.ft_right_1000hz_state": {
+      "dtype": "int8",
+      "shape": [
+        10
+      ],
+      "enum": {
+        "0": "absent",
+        "1": "valid",
+        "2": "partial_invalid",
+        "3": "missing_invalid"
+      },
+      "note": "Per-millisecond 4-state code distinguishing absent/swing (0), valid exclusive force (1), diagnostic partial subtotal with force_valid=false (2), and present row with null force (3)."
+    },
+    "observation.ft_left_1000hz_valid_count": {
+      "dtype": "int8",
+      "shape": [
+        1
+      ],
+      "minimum": 0,
+      "maximum": 10,
+      "note": "Number of force_valid=true 1000 Hz left-foot samples in this 100 Hz row."
+    },
+    "observation.ft_right_1000hz_valid_count": {
+      "dtype": "int8",
+      "shape": [
+        1
+      ],
+      "minimum": 0,
+      "maximum": 10,
+      "note": "Number of force_valid=true 1000 Hz right-foot samples in this 100 Hz row."
     },
     "observation.ft_total_grf_1000hz": {
       "dtype": "float32",
@@ -1499,14 +1555,14 @@
       "shape": [
         1
       ],
-      "note": "LRDT force_feet.rcof (friction utilization)"
+      "note": "Mean of native per-sample RCOF values"
     },
     "l1.friction_util_right": {
       "dtype": "float32",
       "shape": [
         1
       ],
-      "note": "LRDT force_feet.rcof (friction utilization)"
+      "note": "Mean of native per-sample RCOF values"
     },
     "l1.slip_flag_left": {
       "dtype": "bool",
@@ -1552,14 +1608,14 @@
       "shape": [
         1
       ],
-      "note": "Authoritative LRDT force_feet.parquet attribution status"
+      "note": "Authoritative LRDT foot_assignment.parquet attribution status"
     },
     "l1.foot_reason_right": {
       "dtype": "string",
       "shape": [
         1
       ],
-      "note": "Authoritative LRDT force_feet.parquet attribution status"
+      "note": "Authoritative LRDT foot_assignment.parquet attribution status"
     },
     "l1.in_stance_left": {
       "dtype": "bool",
@@ -1567,7 +1623,7 @@
         1
       ],
       "nullable": true,
-      "note": "LRDT force_feet.in_stance at 100 Hz; null when LRDT is unknown. Do not read null as flight; see l1.in_stance_left_valid."
+      "note": "LRDT foot_assignment.in_stance at 100 Hz; null when LRDT is unknown. Do not read null as flight; see l1.in_stance_left_valid."
     },
     "l1.in_stance_right": {
       "dtype": "bool",
@@ -1575,21 +1631,21 @@
         1
       ],
       "nullable": true,
-      "note": "LRDT force_feet.in_stance at 100 Hz; null when LRDT is unknown. Do not read null as flight; see l1.in_stance_right_valid."
+      "note": "LRDT foot_assignment.in_stance at 100 Hz; null when LRDT is unknown. Do not read null as flight; see l1.in_stance_right_valid."
     },
     "l1.in_stance_left_valid": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "True when LRDT force_feet.in_stance is known for the left side"
+      "note": "True when LRDT foot_assignment.in_stance is known for the left side"
     },
     "l1.in_stance_right_valid": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "True when LRDT force_feet.in_stance is known for the right side"
+      "note": "True when LRDT foot_assignment.in_stance is known for the right side"
     },
     "l1.contact_mode_valid": {
       "dtype": "bool",
@@ -1631,14 +1687,58 @@
       "shape": [
         1
       ],
-      "note": "LRDT step_id; empty when not in stance"
+      "note": "LRDT 100 Hz tick step_id; empty when not in stance (millisecond boundary samples may carry a step_id in l1.step_id_left_1000hz)."
     },
     "l1.step_id_right": {
       "dtype": "string",
       "shape": [
         1
       ],
-      "note": "LRDT step_id; empty when not in stance"
+      "note": "LRDT 100 Hz tick step_id; empty when not in stance (millisecond boundary samples may carry a step_id in l1.step_id_right_1000hz)."
+    },
+    "l1.step_id_left_1000hz": {
+      "dtype": "string",
+      "shape": [
+        10
+      ],
+      "nullable": true,
+      "note": "Per-millisecond LRDT force_feet.step_id (null when absent or unassociated; preserves millisecond boundary step ownership)."
+    },
+    "l1.step_id_right_1000hz": {
+      "dtype": "string",
+      "shape": [
+        10
+      ],
+      "nullable": true,
+      "note": "Per-millisecond LRDT force_feet.step_id (null when absent or unassociated; preserves millisecond boundary step ownership)."
+    },
+    "l1.edge_sample_left_1000hz": {
+      "dtype": "bool",
+      "shape": [
+        10
+      ],
+      "note": "True for millisecond samples added at refined step boundaries (non-null LRDT force_feet.edge_plates)."
+    },
+    "l1.edge_sample_right_1000hz": {
+      "dtype": "bool",
+      "shape": [
+        10
+      ],
+      "note": "True for millisecond samples added at refined step boundaries (non-null LRDT force_feet.edge_plates)."
+    },
+    "l1.step_complete_left": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "LRDT foot_step.complete for this tick's left step (distinct from step_force_valid_left)."
+    },
+    "l1.step_complete_right": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "LRDT foot_step.complete for this tick's right step (distinct from step_force_valid_right)."
     },
     "l1.step_has_shared_left": {
       "dtype": "bool",
@@ -1701,28 +1801,46 @@
       "shape": [
         1
       ],
-      "note": "Per-frame foot force present in LRDT force_feet (exclusive plates)"
+      "note": "True only when this 100 Hz tick has valid (force_valid=true) LRDT exclusive-plate left-foot force; invalid partial subtotals are False."
     },
     "l1.foot_force_valid_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Per-frame foot force present in LRDT force_feet (exclusive plates)"
+      "note": "True only when this 100 Hz tick has valid (force_valid=true) LRDT exclusive-plate right-foot force; invalid partial subtotals are False."
     },
     "l1.ft_1000hz_consistent_left": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Derived 1000 Hz left-foot subframe mean reproduces LRDT's official 100 Hz force/moment within 0.01 N / 0.01 N*m"
+      "note": "Assigned plate mean matches LRDT valid per-foot tick mean within 0.01 N / 0.01 N*m, a same-source consistency check"
     },
     "l1.ft_1000hz_consistent_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Derived 1000 Hz right-foot subframe mean reproduces LRDT's official 100 Hz force/moment within 0.01 N / 0.01 N*m"
+      "note": "Assigned plate mean matches LRDT valid per-foot tick mean within 0.01 N / 0.01 N*m, a same-source consistency check"
+    },
+    "l1.friction_margin_left_pct": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "unit": "%",
+      "nullable": true,
+      "note": "100 * (1 - RCOF / friction_mu) from native CoP-valid positive-normal samples; null when unavailable."
+    },
+    "l1.friction_margin_right_pct": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "unit": "%",
+      "nullable": true,
+      "note": "100 * (1 - RCOF / friction_mu) from native CoP-valid positive-normal samples; null when unavailable."
     },
     "l1.plates_left": {
       "dtype": "string",
@@ -1764,6 +1882,38 @@
       ],
       "unit": "m",
       "note": "LRDT de Leva 16-segment body CoM (com.field_m), converted RFU -> FLU"
+    },
+    "lrdt.pelvis_heading_deg": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "unit": "deg",
+      "nullable": true,
+      "note": "LRDT body_motion.heading_deg (pelvis Hips +Z from RFU +Y, left turn positive, continuous unwrapped)."
+    },
+    "lrdt.pelvis_yaw_rate_deg_s": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "unit": "deg/s",
+      "nullable": true,
+      "note": "LRDT body_motion.yaw_rate_deg_s (left turn positive)."
+    },
+    "lrdt.com_vel_flu": {
+      "dtype": "float32",
+      "shape": [
+        3
+      ],
+      "names": [
+        "vx",
+        "vy",
+        "vz"
+      ],
+      "unit": "m/s",
+      "nullable": true,
+      "note": "LRDT body_motion whole-body CoM velocity rotated RFU -> FLU (distinct from l2.cmd_root_vel)."
     },
     "lrdt.joint_angles_6_deg": {
       "dtype": "float32",
@@ -1829,12 +1979,12 @@
     "same_subject_calib_reused": true,
     "coordinate_frame": "right_handed_Z_up (AMASS compatible)",
     "ground_aligned": true,
-    "shoe_sole_offset_mm": 27.35,
+    "shoe_sole_offset_mm": 26.41,
     "amass_npz_dir": "data_smpl/amass_npz/",
     "parquet_path": "data_smpl/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
     "license_note": "SMPL model weights (.pkl) are NOT bundled; data_smpl/ follows SMPL/Meshcapade license terms.",
     "source_frame_stride": 2,
-    "source_main_frame_mapping": "SMPL row frame_index i is copied from 100 Hz data_raw_50pt frame_index 2*i; see source_main_frame_index. All l1.* state fields in data_smpl use this same sampled frame."
+    "source_main_frame_mapping": "SMPL row frame_index i is copied from 100 Hz data_raw_50pt frame_index 2*i; see source_main_frame_index and source_lrdt_frame_idx. All l1.* state fields in data_smpl use this same sampled frame."
   },
   "total_videos": 1,
   "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
@@ -1859,7 +2009,7 @@
       "end_sync_err_ms": -10.0,
       "source_dropped_frames_in_trial": 0,
       "source_incomplete_frames_in_trial": 0,
-      "file_size_mb": 38.86,
+      "file_size_mb": 38.85,
       "bitrate_mbps": 1.09,
       "crf": 23,
       "privacy_anonymization": {
@@ -1888,7 +2038,7 @@
     "end_sync_err_ms": -10.0,
     "source_dropped_frames_in_trial": 0,
     "source_incomplete_frames_in_trial": 0,
-    "file_size_mb": 38.86,
+    "file_size_mb": 38.85,
     "bitrate_mbps": 1.09,
     "crf": 23,
     "privacy_anonymization": {
@@ -1979,7 +2129,7 @@
       "shape": [
         10
       ],
-      "note": "Frozen per-subject male SMPL shape parameters (reused across same-subject episodes)"
+      "note": "Frozen per-subject SMPL shape parameters (reused across same-subject episodes)"
     },
     "smpl.joints_22": {
       "dtype": "float32",
@@ -1997,7 +2147,14 @@
       "shape": [
         1
       ],
-      "note": "0-based frame index in the 100 Hz data_raw_50pt table selected for this 50 Hz SMPL row; equals 2 * frame_index for the current 2:1 dataset"
+      "note": "0-based frame index in the 100 Hz data_raw_50pt table selected for this 50 Hz SMPL row (use this to trace 1000 Hz samples in data_raw_50pt); equals 2 * frame_index for the current 2:1 dataset."
+    },
+    "source_lrdt_frame_idx": {
+      "dtype": "int32",
+      "shape": [
+        1
+      ],
+      "note": "Original 0-based LRDT timeline frame_idx corresponding to this sampled 50 Hz SMPL row."
     },
     "observation.ft_left": {
       "dtype": "float32",
@@ -2006,7 +2163,7 @@
       ],
       "unit": "N, N*m",
       "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
-      "note": "50 Hz sample of LRDT exclusive-plate left-foot force; zero/partial when LRDT has no assigned exclusive-plate force. Use l1.unknown_left, l1.foot_force_valid_left, l1.step_force_valid_left and l1.shared_left."
+      "note": "50 Hz sample of valid-only 100 Hz left-foot exclusive-plate force; invalid partial subtotals are excluded. Use source_main_frame_index to read 1000 Hz samples in data_raw_50pt."
     },
     "observation.ft_right": {
       "dtype": "float32",
@@ -2015,35 +2172,53 @@
       ],
       "unit": "N, N*m",
       "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
-      "note": "50 Hz sample of LRDT exclusive-plate right-foot force; zero/partial when LRDT has no assigned exclusive-plate force. Use l1.unknown_right, l1.foot_force_valid_right, l1.step_force_valid_right and l1.shared_right."
+      "note": "50 Hz sample of valid-only 100 Hz right-foot exclusive-plate force; invalid partial subtotals are excluded. Use source_main_frame_index to read 1000 Hz samples in data_raw_50pt."
     },
     "l1.contact_left": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Legacy alias of l1.in_stance_left; LRDT stance including shared/unknown"
+      "nullable": true,
+      "note": "Nullable legacy alias of l1.in_stance_left (null = unknown; see l1.in_stance_left_valid)."
     },
     "l1.contact_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Legacy alias of l1.in_stance_right; LRDT stance including shared/unknown"
+      "nullable": true,
+      "note": "Nullable legacy alias of l1.in_stance_right (null = unknown; see l1.in_stance_right_valid)."
     },
     "l1.in_stance_left": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "LRDT tick-level stance for left foot; false can be swing or an unknown state collapsed to false. Filter unknown_left too."
+      "nullable": true,
+      "note": "LRDT tick-level stance for left foot; null when LRDT contact is unknown (do not read null as flight; check l1.in_stance_left_valid)."
     },
     "l1.in_stance_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "LRDT tick-level stance for right foot; false can be swing or an unknown state collapsed to false. Filter unknown_right too."
+      "nullable": true,
+      "note": "LRDT tick-level stance for right foot; null when LRDT contact is unknown (do not read null as flight; check l1.in_stance_right_valid)."
+    },
+    "l1.in_stance_left_valid": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "True when LRDT in_stance is known (non-null) for the left foot."
+    },
+    "l1.in_stance_right_valid": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "True when LRDT in_stance is known (non-null) for the right foot."
     },
     "l1.shared_left": {
       "dtype": "bool",
@@ -2071,14 +2246,14 @@
       "shape": [
         1
       ],
-      "note": "LRDT left-foot contact/ownership unknown flag; do not read contact_left=false as definite swing when this is true"
+      "note": "LRDT left-foot contact/ownership unknown flag"
     },
     "l1.unknown_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "LRDT right-foot contact/ownership unknown flag; do not read contact_right=false as definite swing when this is true"
+      "note": "LRDT right-foot contact/ownership unknown flag"
     },
     "l1.step_id_left": {
       "dtype": "string",
@@ -2093,6 +2268,20 @@
         1
       ],
       "note": "LRDT right-foot step identifier (empty when not assigned)"
+    },
+    "l1.step_complete_left": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "LRDT foot_step.complete for the left foot's step (distinct from step_force_valid_left)"
+    },
+    "l1.step_complete_right": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "note": "LRDT foot_step.complete for the right foot's step (distinct from step_force_valid_right)"
     },
     "l1.step_has_shared_left": {
       "dtype": "bool",
@@ -2155,51 +2344,44 @@
       "shape": [
         1
       ],
-      "note": "This 50 Hz frame has LRDT exclusive-plate left-foot force present"
+      "note": "True only when this 50 Hz sampled tick has valid (force_valid=true) LRDT exclusive-plate left-foot force"
     },
     "l1.foot_force_valid_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "This 50 Hz frame has LRDT exclusive-plate right-foot force present"
+      "note": "True only when this 50 Hz sampled tick has valid (force_valid=true) LRDT exclusive-plate right-foot force"
     },
     "l1.ft_1000hz_consistent_left": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Copied flag: the derived 1000 Hz left-foot subframe mean matches LRDT's official 100 Hz value. This is not a 1000 Hz signal in the SMPL table."
+      "note": "Copied flag: assigned plate sum matches LRDT valid 100 Hz left-foot mean (same-source cross-check)."
     },
     "l1.ft_1000hz_consistent_right": {
       "dtype": "bool",
       "shape": [
         1
       ],
-      "note": "Copied flag: the derived 1000 Hz right-foot subframe mean matches LRDT's official 100 Hz value. This is not a 1000 Hz signal in the SMPL table."
+      "note": "Copied flag: assigned plate sum matches LRDT valid 100 Hz right-foot mean (same-source cross-check)."
     },
     "l1.gait_state_left": {
       "dtype": "int8",
       "shape": [
         1
       ],
-      "note": "Copied LRDT-derived gait state for the left foot: 0 swing, 1 heel strike, 2 loading response, 3 mid-stance, 4 terminal stance, 5 pre-swing"
+      "nullable": true,
+      "note": "Copied LRDT-derived gait state for the left foot (null when in_stance unknown): 0 swing, 1 heel strike, 2 loading response, 3 mid-stance, 4 terminal stance, 5 pre-swing"
     },
     "l1.gait_state_right": {
       "dtype": "int8",
       "shape": [
         1
       ],
-      "note": "Copied LRDT-derived gait state for the right foot; same enum as l1.gait_state_left"
+      "nullable": true,
+      "note": "Copied LRDT-derived gait state for the right foot (null when in_stance unknown); same enum as l1.gait_state_left"
     }
-  },
-  "assets": {
-    "verification_keyframes": "assets/verification_keyframes.png",
-    "synchronized_preview_gif": "assets/smpl_50pt_grf_preview.gif"
-  },
-  "dataset_version": "1.0",
-  "dataset_edition": "first",
-  "dataset_release_date": "2026-12-21",
-  "license": "cc-by-nc-4.0",
-  "license_status": "confirmed"
+  }
 }

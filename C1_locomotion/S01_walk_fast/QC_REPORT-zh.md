@@ -4,7 +4,7 @@
 
 - **检测目录**：`BSR-KINEFORCE/C1_locomotion/S01_walk_fast`
 - **配置文件**：`lrts_cross40_50pt_v1`
-- **生成时间 (UTC)**：`2026-12-23T06:37:03.738058+00:00`（耗时 `54.68 s`）
+- **生成时间 (UTC)**：`2026-12-24T03:55:17.051643+00:00`（耗时 `4.35 s`）
 - **总体规模**：`1` 条试次 / `5.15` 分钟
 - **整段评级分布**：`S=0` · `A=1` · `B=0` · `C=0` · `Reject=0`
 - **整段默认入训率（S/A）**：`1/1` | **5s 切片级平均 S/A 占比**：`98.38%`
@@ -13,7 +13,7 @@
 
 | Ep | Run | 动作 | 时长 | **整段评级** | 5s切片 S/A | 滞后(10ms步长) | 力台底噪(中/极) | 丢点% / 核心Gap | STA(硬/骨盆/肢 mm) | 稳态闭合(根/CoM) | 非枢轴滑步(m/s) | 共板% | SMPL(mm) | SPARC(摆动/CoM5s) | 触发降级短板 |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `1.325/3.45/6.056` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.989` | `-1.709/-2.376` | G4 光学/缺口与STA[A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
+| `0` | `RUN-003` | `walk_fast` | `309.1s` | **`A`** | `98.38%` | `0.0ms` | `0.0988/0.1204 N` | `0.0071%` / `0.18s` | `1.325/3.45/6.056` | `2.596%` / `2.01%` | `0.00718` | `0.165%` | `9.973` | `-1.709/-2.376` | G4 光学/缺口与STA[A]: drop=0.0071%, gap_crit=0.18s, gap_aux=0.10s, spikes=0, sta_rigid=1.325mm, sta_pelvis=3.45mm, sta_limb=6.056mm |
 
 ## 2. 10 项门禁逐项等级矩阵
 
@@ -71,8 +71,8 @@
 | `RUN-003` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
 | `RUN-003` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`S`** | com_field_m [primary] steady=2.01% all=2.62% (n=30514); root_proxy steady=2.60% all=3.48% |
 | `RUN-003` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00718m/s |
-| `RUN-003` | G8 足底防穿地 | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=2.027mm |
-| `RUN-003` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.99mm, flex_diff=1.32mm, betas_frozen=True |
+| `RUN-003` | G8 足底防穿地 | `episode_feet` | `True` | **`S`** | mean=0.000mm, p99=2.022mm |
+| `RUN-003` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`S`** | mpmpe=9.97mm, flex_diff=1.31mm, betas_frozen=True |
 | `RUN-003` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.709 (n=502), sparc_com_5s=-2.376 |
 
 ## 5. 动捕鬼点/跳变清理记录（`marker-despike-v1`）

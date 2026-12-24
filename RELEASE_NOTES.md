@@ -1,5 +1,15 @@
 # BSR-KINEFORCE (Physics-Grounded Multimodal Motion Dataset) — Release Notes
 
+## 2026-12-24 Update (`lrdt-processed-v1.2` + Lossless `with_fp2` + Option-A `NaN` C3D + Ground-Aligned SMPL)
+
+- **Authoritative Source Upgraded to `lrdt-processed-v1.2` (2026-12-24 EXP-20261216-LLY-01):** Program fingerprint `6447a0f5becebe4bfac519a8f8b66231dd1fab25b7f8c01c313fa9e865f6a723`; all 6 runs cross-checked end-to-end (2,451 total / 2,442 complete / 2,258 force-valid steps).
+- **Native 1000 Hz Per-Foot Forces & Millisecond Step Boundaries:** Preserves LRDT native 1000 Hz `force_feet.parquet` in nullable `observation.ft_{left,right}_1000hz` (`float32[60]`) with per-sample `_valid`, `_state` (`0/1/2/3`), `_valid_count`, `l1.step_id_*_1000hz`, `l1.edge_sample_*_1000hz`, `l1.step_complete_*`, `l1.friction_margin_*_pct`, and `source_lrdt_frame_idx`. 100 Hz `observation.ft_{left,right}` excludes `state==2` partial diagnostic subtotals.
+- **New Auxiliary Metadata Tables:** Added `meta/foot_steps.parquet` (whole-step boundaries, completeness, validity, FLU impulse/peaks) and read-only `meta/lrdt_auto_labels.parquet` (A1/A2/A3 automatic directional labels, preserving manual L2 `subtasks.parquet`), plus read-only `lrdt.pelvis_heading_deg`, `lrdt.pelvis_yaw_rate_deg_s`, and `lrdt.com_vel_flu`.
+- **Lossless `LRTSFP2` Full 40-Plate 1000 Hz + Option-A C3D:** All 6 C3Ds decoded losslessly from `raw/force-raw.bin` (`LRTSFP2`) and row-by-row cross-validated against all 3,680,956 retained rows in `processed/force_plates.parquet` (0 mismatches, max error `3.05e-5 N`). Rare missing/invalid plate samples inside the trial window are written explicitly as `NaN` (`LRDT:MISSING_ANALOG_CHANNELS`: RUN-004 = 12 ch, RUN-006 = 2,346 ch; others = 0) and confirmed refined `foot_step` boundaries are embedded in `EVENT` groups.
+- **Ground-Aligned SMPL (`--ground-align`) & Full 4-Modality QC:** Frozen S01 shoe-sole compensation `26.41 mm` keeps mid-stance SMPL soles at `0.96–1.06 mm` (penetration `P99 <= 2.02 mm`, `MPMPE = 8.99–9.97 mm`). Full 4-modality 10-gate QC: **S=0, A=5, B=1, C=0, Reject=0** (5/6 full-episode S/A; mean 5 s clean window `96.94%`); 26/26 semantic audit passed across all 6 groups.
+
+---
+
 ## Source and scope
 
 - Dataset: `BSR-KINEFORCE`; currently populated action category: `C1_locomotion` (S01, six locomotion episodes, 30.21 min).

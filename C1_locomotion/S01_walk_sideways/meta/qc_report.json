@@ -2,8 +2,8 @@
   "spec_version": "SPEC-HMB-DQ-v1.0",
   "profile_name": "lrts_cross40_50pt_v1",
   "dataset_dir": "BSR-KINEFORCE/C1_locomotion/S01_walk_sideways",
-  "generated_at_utc": "2026-12-23T06:38:50.688857+00:00",
-  "elapsed_s": 53.84,
+  "generated_at_utc": "2026-12-24T04:01:00.795097+00:00",
+  "elapsed_s": 4.08,
   "summary": {
     "total_episodes": 1,
     "total_duration_min": 5.0,
@@ -96,13 +96,13 @@
           "scope": "episode_feet",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=1.579mm"
+          "reason": "mean=0.000mm, p99=1.498mm"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
           "result": "S",
-          "reason": "mpmpe=9.47mm, flex_diff=0.08mm, betas_frozen=True"
+          "reason": "mpmpe=9.39mm, flex_diff=0.13mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -127,8 +127,17 @@
         "l4_force_drift_assessment": "not_independently_measured",
         "l4_force_health_source": "lrdt_quality.json capture.boards",
         "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
-        "l4_lrdt_quality_sha256": "26d49271e7f050c47413f4d6a3b41ff4f793fc09867628c2b95426abf507a74b",
+        "l4_lrdt_quality_sha256": "365a8bfcf2741f1bd43b0c01613ad08cad3ba2279c2e53ff1bb110505c804217",
         "l4_lrdt_quality_group_counts": {},
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 29444,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.3647583977411357,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
         "l4_force_saturation_count": 0,
         "l4_marker_dropout_pct": 0.0055,
         "l4_max_gap_critical_s": 0.04,
@@ -158,15 +167,15 @@
         "l4_dyn_com_valid_samples": 29602,
         "l4_dyn_com_valid_pct": 98.65,
         "l4_shared_plate_ratio_pct": 0.0,
-        "l4_friction_util_p99": 0.567,
+        "l4_friction_util_p99": 0.573,
         "l4_slip_non_pivot_mps": 0.00404,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 1.579,
-        "l4_model_mpmpe_mm": 9.475,
-        "l4_model_flex_ext_diff_mm": 0.084,
+        "l4_penetration_p99_mm": 1.498,
+        "l4_model_mpmpe_mm": 9.388,
+        "l4_model_flex_ext_diff_mm": 0.128,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 27.35,
-        "l4_smpl_stance_sole_z_med_mm": 0.93,
+        "l4_smpl_shoe_sole_offset_mm": 26.41,
+        "l4_smpl_stance_sole_z_med_mm": 0.96,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -3.245,
         "l4_sparc_com_5s_p5": -3.874,
@@ -563,7 +572,7 @@
       }
     },
     "input_file": "mocap_100hz.npz",
-    "input_sha256": "801d9b0efc28af292d50e05db6bd32b23aa995e0e2342c5a44d9d26c42416289",
+    "input_sha256": "2e1b5c442b1cf2b153db2dce619c4348a8390324dc0f3e0063f596136b02b8a0",
     "output_file": "mocap_100hz_clean.npz",
     "crop_aligned_start": 502,
     "crop_aligned_end_exclusive": 30510,

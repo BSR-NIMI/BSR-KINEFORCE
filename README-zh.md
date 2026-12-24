@@ -94,12 +94,12 @@ BSR-KINEFORCE/
 
 | 动作 | 试次编号 | 100 Hz 帧数 | 完整步 / 受力有效步 | QC 等级 | 稳态闭合（根近似 / 全身 CoM） | SMPL MPMPE | 中支撑滑步 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [A](C1_locomotion/S01_walk_slow/QC_REPORT-zh.md) | 1.90% / **1.55%** | 9.04 mm | 0.0031 m/s |
-| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT-zh.md) | 2.26% / **1.75%** | 9.54 mm | 0.0046 m/s |
-| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT-zh.md) | 2.60% / **2.01%** | 9.99 mm | 0.0072 m/s |
-| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT-zh.md) | 3.27% / **2.92%** | 9.84 mm | 0.0116 m/s |
-| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT-zh.md) | 2.76% / **2.74%** | 9.48 mm | 0.0040 m/s |
-| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT-zh.md) | 2.07% / **1.95%** | 9.79 mm | 0.0012 m/s |
+| [walk_slow](C1_locomotion/S01_walk_slow/) | RUN-001 | 29,958 | 347 / 333 (96.0%) | [A](C1_locomotion/S01_walk_slow/QC_REPORT-zh.md) | 1.90% / **1.55%** | 8.99 mm | 0.0031 m/s |
+| [walk_normal](C1_locomotion/S01_walk_normal/) | RUN-002 | 29,882 | 419 / 401 (95.7%) | [A](C1_locomotion/S01_walk_normal/QC_REPORT-zh.md) | 2.26% / **1.75%** | 9.50 mm | 0.0046 m/s |
+| [walk_fast](C1_locomotion/S01_walk_fast/) | RUN-003 | 30,910 | 503 / 483 (96.0%) | [A](C1_locomotion/S01_walk_fast/QC_REPORT-zh.md) | 2.60% / **2.01%** | 9.97 mm | 0.0072 m/s |
+| [walk_backward](C1_locomotion/S01_walk_backward/) | RUN-004 | 30,488 | 458 / 452 (98.7%) | [A](C1_locomotion/S01_walk_backward/QC_REPORT-zh.md) | 3.27% / **2.92%** | 9.79 mm | 0.0116 m/s |
+| [walk_sideways](C1_locomotion/S01_walk_sideways/) | RUN-005 | 30,008 | 475 / 475 (100.0%) | [A](C1_locomotion/S01_walk_sideways/QC_REPORT-zh.md) | 2.76% / **2.73%** | 9.39 mm | 0.0040 m/s |
+| [turn_in_place](C1_locomotion/S01_turn_in_place/) | RUN-006 | 30,068 | 240 / 114 (47.5%) | [B](C1_locomotion/S01_turn_in_place/QC_REPORT-zh.md) | 2.06% / **1.95%** | 9.63 mm | 0.0012 m/s |
 
 - 合计 **181,314** 帧 @100 Hz，**30.21** 分钟，受试者 S01，质量 75 kg、身高 183 cm。
 - QC 分布 **S=0，A=5，B=1，C=0，Reject=0**；完整 S/A 入训资格 **5/6**；5 秒清洁窗口平均比例 **96.94%**。
@@ -111,13 +111,14 @@ BSR-KINEFORCE/
 
 - **采样与模态**：50 点光学动捕与 60 根骨架运动学为 **100 Hz**；拟合 SMPL 参数为 **50 Hz**（严格 2:1 帧对齐）；地面净反力（observation.ft_total_grf_1000hz）与逐脚六维力/力矩（observation.ft_left_1000hz、observation.ft_right_1000hz 及 100 Hz observation.ft_left / ft_right）为 **1000 Hz**；Type-2 C3D 包含 100 Hz marker 与 **40 块测力台 × 1000 Hz** 通道；头部脱敏参考 RGB 视频为 **30 fps**。
 - **坐标与单位**：采用右手 **FLU** 世界坐标系（+X 向前/北、+Y 向左/西、+Z 向上），国际单位制（m、N、N·m）。skeleton 四元数为 XYZW 父级相对 local 四元数，Hips 携带全局 FLU 根朝向。
+- **原生 1000 Hz 逐脚六维力与毫秒级整步边界（`lrdt-processed-v1.2`）**：主表 `observation.ft_{left,right}_1000hz`（可空 `float32[60]`）原样保留 LRDT 1000 Hz 逐脚六维力，配套逐样本 `_valid`、四态 `_state`（`0=无记录, 1=有效, 2=部分独占板诊断小计/无效, 3=缺失/无效`）、`_valid_count`、`l1.step_id_*_1000hz`、`l1.edge_sample_*_1000hz`、`l1.step_complete_*`、`l1.friction_margin_*_pct` 与 `source_lrdt_frame_idx`。100 Hz `observation.ft_{left,right}` 仅对 `state==1` 有效样本求均值，严格隔离 `state==2` 残缺小计。整步汇总存于 `meta/foot_steps.parquet`，只读骨盆朝向/角速度/质心速度（`lrdt.pelvis_heading_deg`、`lrdt.pelvis_yaw_rate_deg_s`、`lrdt.com_vel_flu`）与自动标签表 `meta/lrdt_auto_labels.parquet` 独立保留且不覆盖人工 L2 `subtasks.parquet`。
 - **支撑状态、步段与受力有效性**：l1.in_stance_{left, right}、l1.contact_mode、l1.step_id_{left, right}、l1.plates_{left, right}、l1.attribution_{left, right}、l1.shared_{left, right}、l1.shared_plate_flag、l1.unknown_{left, right}、l1.foot_force_valid_{left, right} 与 l1.step_force_valid_{left, right} 定义了足底接触状态、力板归属与完整步受力有效资格。完整步单脚动力学分析使用 l1.step_force_valid_{left, right} 筛选，完整地面净反力使用 observation.ft_total_grf_1000hz。
 - **逐脚力矩与压力中心（CoP）**：逐脚六维力通道汇总结算独占板地反力与力矩，力矩参考点为足部 midfoot 点。l1.support_cop_global_xy（配 l1.support_cop_valid）提供全局地面支撑压力中心，l1.cop_{left, right}_local_xy 与 l1.cop_{left, right}_global_xy 分别提供相对 midfoot 的局部偏移与全局 FLU XY 下的单脚 CoP。
 - **可空字段与缺测语义**：l1.in_stance_{left, right}、l1.contact_mode（l1.contact_mode_valid=true 时为 0=腾空、1=左脚、2=右脚、3=双脚）、l1.gait_state_{left, right}、l1.friction_util_{left, right}、l1.slip_flag_{left, right}、l1.impact_flag_{left, right} 与单脚 CoP 均支持可空；接触或力板归属未知时存储为 null（同时 l1.in_stance_{left, right}_valid=false、l1.unknown_{left, right}=true）。光学缺测 marker（observation.markers_valid=false）、无效骨架（observation.bones_valid=false）与 1000 Hz 净合力缺测样本（observation.ft_total_grf_1000hz_valid=false）均由有效掩码显式标出（向量使用 0 哨兵，1000 Hz 净合力样本保留 null）。
 - **C3D 测力台规格**：每份 C3D 文件提供 100 Hz 50 点轨迹与同步的 **40 块 Type-2 力台 × 1000 Hz** 校准波形，板面位于 z = 0 m，力矩以国际单位制表示并参考板面原点。
 - **滑步指标定义**：取 z <= z_min(t) + 2.5 cm 范围内的足底接触点计算平均水平速度（l1.slip_flag_{left, right} 阈值 0.10 m/s；主质检统计非枢轴中支撑阶段 gait_state==3）。
 - **子动作与转弯区间标注**：每个动作的 meta/subtasks.parquet 按 [start_frame, end_frame) 区间细粒度切分出稳定直行（walk_slow、walk_normal、walk_fast、walk_backward、walk_sideways）、定向转弯（walk_{slow, normal, fast, backward}_turn_{left, right}、turn_in_place_{left, right}）、静止停顿（stand_still）、测力台内步态启停过渡（若存在板内起止则基于 CoP APA、单足支撑切换与 85% 稳态步速自动界定 gait_initiation 与 gait_termination）以及板外过渡段（walk_transition_off_plate），并同步提供 turn_direction、turn_angle_deg、mean_forward_speed_mps、英文语义描述 description 及逐段 QC 等级。
-- **SMPL（50 Hz）与 AMASS NPZ**：受试者 S01 的六个动作共享冻结一致的体型参数（betas）、50 点皮肤偏置及统一的鞋底厚地面贴齐扣除量（27.35 mm，使支撑中期光脚 SMPL 脚底稳定贴地 0.93–1.03 mm、穿地 P99 <= 2.03 mm，记录于 smpl_shoe_sole_offset_mm；100 Hz 原始主表 data_raw_50pt 与 C3D 保留穿鞋真实实验室坐标不变）。SMPL 第 i 帧严格对齐 100 Hz 主表第 2i 帧（记录于 source_main_frame_index），并在 50 Hz Parquet（可空字段）与 AMASS NPZ（定长数组配 in_stance_{left, right}_valid，未知 gait_state 使用 -1）中同步提供支撑、步段、共享/未知与受力有效性标记。
+- **SMPL（50 Hz）与 AMASS NPZ**：受试者 S01 的六个动作共享冻结一致的体型参数（betas）、50 点皮肤偏置及统一的鞋底厚地面贴齐扣除量（26.41 mm，使支撑中期光脚 SMPL 脚底稳定贴地 0.96–1.06 mm、穿地 P99 <= 2.02 mm，记录于 smpl_shoe_sole_offset_mm；100 Hz 原始主表 data_raw_50pt 与 C3D 保留穿鞋真实实验室坐标不变）。SMPL 第 i 帧严格对齐 100 Hz 主表第 2i 帧（记录于 source_main_frame_index），并在 50 Hz Parquet（可空字段）与 AMASS NPZ（定长数组配 in_stance_{left, right}_valid，未知 gait_state 使用 -1）中同步提供支撑、步段、共享/未知与受力有效性标记。
 
 ## 4. Python 快速加载示例
 
@@ -183,7 +184,7 @@ platforms = c3d["data"]["platform"]    # 40 块 Type-2 力台 @ 1000 Hz
 print(platforms[0]["force"].shape, platforms[0]["center_of_pressure"].shape)
 ```
 
-全部 6 份 C3D 均包含完整的 40 板 × 1000 Hz 校准波形（极少量硬件丢包以 0 占位：RUN-002 共 34、RUN-004 共 2、RUN-006 共 391；RUN-001/003/005 为 0）。
+全部 6 份 C3D 均由无损 `LRTSFP2` 原档解码并与 `processed/force_plates.parquet` 逐行核对导出，包含完整 40 板 × 1000 Hz 校准波形及确认精化后的 `foot_step` 整步事件（`EVENT` 组）。裁剪窗内极少量硬件缺测样本在对应模拟通道显式写 **`NaN`**（计数见 `LRDT:MISSING_ANALOG_CHANNELS`：RUN-004 共 2 样本 / 12 通道，RUN-006 共 391 样本 / 2,346 通道；RUN-001/002/003/005 为 0），不再以 0 掩盖缺测。
 
 ### E. 加载同步参考视频
 
