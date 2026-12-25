@@ -18,40 +18,32 @@
   "data_path": "data_raw_50pt/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
   "smpl_path": "data_smpl/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
   "coordinate_system": {
-    "global_frame": "right_handed_Z_up",
-    "global_axes_on_layout_image": {
-      "+X": "up (North, row 7 -> row 0)",
-      "+Y": "left (West, col 7 -> col 0)",
-      "+Z": "up (vertical)"
+    "frame": "RFU",
+    "axes": "+X right, +Y forward, +Z up (right-handed, LRDT native field frame)",
+    "units": {
+      "length": "m",
+      "force": "N",
+      "moment": "N*m",
+      "angle": "deg"
     },
-    "mocap_raw_to_global_R": [
+    "mocap_to_world_R": [
       [
-        -1,
-        0,
-        0
+        0.0,
+        0.0,
+        -1.0
       ],
       [
-        0,
-        0,
-        1
+        -1.0,
+        0.0,
+        0.0
       ],
       [
-        0,
-        1,
-        0
+        0.0,
+        1.0,
+        0.0
       ]
     ],
-    "mocap_raw_unit_to_m": 0.001,
-    "force_raw_scale_to_si": 0.000980665,
-    "plate_raw_to_global_grf_sign": [
-      -1.0,
-      1.0,
-      1.0,
-      -1.0,
-      1.0,
-      1.0
-    ],
-    "note": "Physical target frame is FLU (+X photo-up/North, +Y photo-left/West, +Z up). LRDT processed/layout.json is also FLU; LRDT field forces/CoP/CoM are emitted in RFU and must be rotated to FLU. mocap_to_world = [[-1,0,0],[0,0,1],[0,1,0]], plate_local_to_world = [[1,0,0],[0,-1,0],[0,0,-1]] (applied->FLU GRF sign [-1,1,1,-1,1,1]), S042C gain = 0.000980665 N/count, 400mm plates with 5mm nominal gap, moment origin z=-28mm."
+    "note": "All LRDT field vectors (force, moment, CoP, midfoot, CoM, CoM velocity, foot_steps) are consumed verbatim in LRDT native RFU; raw FZMotion markers/skeleton are registered into LRDT RFU."
   },
   "force_plate_layout": {
     "layout_id": "cross40_400x400_gap5mm_lrdt_v1.1",
@@ -67,8 +59,8 @@
         "row": 0,
         "col": 2,
         "center_m": [
+          -0.61,
           1.42,
-          0.61,
           0.0
         ]
       },
@@ -78,8 +70,8 @@
         "row": 0,
         "col": 3,
         "center_m": [
+          -0.205,
           1.42,
-          0.205,
           0.0
         ]
       },
@@ -89,8 +81,8 @@
         "row": 0,
         "col": 4,
         "center_m": [
+          0.2,
           1.42,
-          -0.2,
           0.0
         ]
       },
@@ -100,8 +92,8 @@
         "row": 0,
         "col": 5,
         "center_m": [
+          0.605,
           1.42,
-          -0.605,
           0.0
         ]
       },
@@ -111,8 +103,8 @@
         "row": 1,
         "col": 2,
         "center_m": [
+          -0.61,
           1.015,
-          0.61,
           0.0
         ]
       },
@@ -122,8 +114,8 @@
         "row": 1,
         "col": 3,
         "center_m": [
+          -0.205,
           1.015,
-          0.205,
           0.0
         ]
       },
@@ -133,8 +125,8 @@
         "row": 1,
         "col": 4,
         "center_m": [
+          0.2,
           1.015,
-          -0.2,
           0.0
         ]
       },
@@ -144,8 +136,8 @@
         "row": 1,
         "col": 5,
         "center_m": [
+          0.605,
           1.015,
-          -0.605,
           0.0
         ]
       },
@@ -155,7 +147,7 @@
         "row": 2,
         "col": 2,
         "center_m": [
-          0.61,
+          -0.61,
           0.61,
           0.0
         ]
@@ -166,8 +158,8 @@
         "row": 2,
         "col": 3,
         "center_m": [
+          -0.205,
           0.61,
-          0.205,
           0.0
         ]
       },
@@ -177,8 +169,8 @@
         "row": 2,
         "col": 4,
         "center_m": [
+          0.2,
           0.61,
-          -0.2,
           0.0
         ]
       },
@@ -188,8 +180,8 @@
         "row": 2,
         "col": 5,
         "center_m": [
+          0.605,
           0.61,
-          -0.605,
           0.0
         ]
       },
@@ -199,8 +191,8 @@
         "row": 3,
         "col": 0,
         "center_m": [
+          -1.42,
           0.205,
-          1.42,
           0.0
         ]
       },
@@ -210,8 +202,8 @@
         "row": 3,
         "col": 1,
         "center_m": [
+          -1.015,
           0.205,
-          1.015,
           0.0
         ]
       },
@@ -221,8 +213,8 @@
         "row": 3,
         "col": 2,
         "center_m": [
+          -0.61,
           0.205,
-          0.61,
           0.0
         ]
       },
@@ -232,7 +224,7 @@
         "row": 3,
         "col": 3,
         "center_m": [
-          0.205,
+          -0.205,
           0.205,
           0.0
         ]
@@ -243,8 +235,8 @@
         "row": 3,
         "col": 4,
         "center_m": [
+          0.2,
           0.205,
-          -0.2,
           0.0
         ]
       },
@@ -254,8 +246,8 @@
         "row": 3,
         "col": 5,
         "center_m": [
+          0.605,
           0.205,
-          -0.605,
           0.0
         ]
       },
@@ -265,8 +257,8 @@
         "row": 3,
         "col": 6,
         "center_m": [
+          1.01,
           0.205,
-          -1.01,
           0.0
         ]
       },
@@ -276,8 +268,8 @@
         "row": 3,
         "col": 7,
         "center_m": [
+          1.415,
           0.205,
-          -1.415,
           0.0
         ]
       },
@@ -287,8 +279,8 @@
         "row": 4,
         "col": 0,
         "center_m": [
+          -1.42,
           -0.2,
-          1.42,
           0.0
         ]
       },
@@ -298,8 +290,8 @@
         "row": 4,
         "col": 1,
         "center_m": [
+          -1.015,
           -0.2,
-          1.015,
           0.0
         ]
       },
@@ -309,8 +301,8 @@
         "row": 4,
         "col": 2,
         "center_m": [
+          -0.61,
           -0.2,
-          0.61,
           0.0
         ]
       },
@@ -320,8 +312,8 @@
         "row": 4,
         "col": 3,
         "center_m": [
+          -0.205,
           -0.2,
-          0.205,
           0.0
         ]
       },
@@ -331,7 +323,7 @@
         "row": 4,
         "col": 4,
         "center_m": [
-          -0.2,
+          0.2,
           -0.2,
           0.0
         ]
@@ -342,8 +334,8 @@
         "row": 4,
         "col": 5,
         "center_m": [
+          0.605,
           -0.2,
-          -0.605,
           0.0
         ]
       },
@@ -353,8 +345,8 @@
         "row": 4,
         "col": 6,
         "center_m": [
+          1.01,
           -0.2,
-          -1.01,
           0.0
         ]
       },
@@ -364,8 +356,8 @@
         "row": 4,
         "col": 7,
         "center_m": [
+          1.415,
           -0.2,
-          -1.415,
           0.0
         ]
       },
@@ -375,8 +367,8 @@
         "row": 5,
         "col": 2,
         "center_m": [
+          -0.61,
           -0.605,
-          0.61,
           0.0
         ]
       },
@@ -386,8 +378,8 @@
         "row": 5,
         "col": 3,
         "center_m": [
+          -0.205,
           -0.605,
-          0.205,
           0.0
         ]
       },
@@ -397,8 +389,8 @@
         "row": 5,
         "col": 4,
         "center_m": [
+          0.2,
           -0.605,
-          -0.2,
           0.0
         ]
       },
@@ -408,7 +400,7 @@
         "row": 5,
         "col": 5,
         "center_m": [
-          -0.605,
+          0.605,
           -0.605,
           0.0
         ]
@@ -419,8 +411,8 @@
         "row": 6,
         "col": 2,
         "center_m": [
+          -0.61,
           -1.01,
-          0.61,
           0.0
         ]
       },
@@ -430,8 +422,8 @@
         "row": 6,
         "col": 3,
         "center_m": [
+          -0.205,
           -1.01,
-          0.205,
           0.0
         ]
       },
@@ -441,8 +433,8 @@
         "row": 6,
         "col": 4,
         "center_m": [
+          0.2,
           -1.01,
-          -0.2,
           0.0
         ]
       },
@@ -452,8 +444,8 @@
         "row": 6,
         "col": 5,
         "center_m": [
+          0.605,
           -1.01,
-          -0.605,
           0.0
         ]
       },
@@ -463,8 +455,8 @@
         "row": 7,
         "col": 2,
         "center_m": [
+          -0.61,
           -1.415,
-          0.61,
           0.0
         ]
       },
@@ -474,8 +466,8 @@
         "row": 7,
         "col": 3,
         "center_m": [
+          -0.205,
           -1.415,
-          0.205,
           0.0
         ]
       },
@@ -485,8 +477,8 @@
         "row": 7,
         "col": 4,
         "center_m": [
+          0.2,
           -1.415,
-          -0.2,
           0.0
         ]
       },
@@ -496,417 +488,417 @@
         "row": 7,
         "col": 5,
         "center_m": [
+          0.605,
           -1.415,
-          -0.605,
           0.0
         ]
       }
     ],
     "surface_centers_m": [
       [
-        -1.4149999618530273,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        -1.4149999618530273,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        -1.4149999618530273,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        -1.4149999618530273,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        1.4199999570846558,
-        0.0
-      ],
-      [
-        -1.0099999904632568,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        -1.0099999904632568,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        -1.0099999904632568,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        -1.0099999904632568,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        1.4199999570846558,
-        0.0
-      ],
-      [
-        -0.6050000190734863,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        -0.6050000190734863,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        -0.6050000190734863,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        -0.6050000190734863,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        1.0149999856948853,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        1.0149999856948853,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
-        -1.0099999904632568,
-        0.0
-      ],
-      [
-        0.6100000143051147,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        0.6100000143051147,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        0.6100000143051147,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        0.6100000143051147,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        0.20499999821186066,
-        -1.0099999904632568,
-        0.0
-      ],
-      [
-        1.0149999856948853,
-        0.6100000143051147,
-        0.0
-      ],
-      [
-        1.0149999856948853,
-        0.20499999821186066,
-        0.0
-      ],
-      [
-        1.0149999856948853,
-        -0.20000000298023224,
-        0.0
-      ],
-      [
-        1.0149999856948853,
-        -0.6050000190734863,
-        0.0
-      ],
-      [
-        -0.20000000298023224,
+        -0.6100000143051147,
         -1.4149999618530273,
         0.0
       ],
       [
-        1.4199999570846558,
-        0.6100000143051147,
+        -0.20499999821186066,
+        -1.4149999618530273,
         0.0
       ],
       [
-        1.4199999570846558,
-        0.20499999821186066,
+        0.20000000298023224,
+        -1.4149999618530273,
         0.0
       ],
       [
-        1.4199999570846558,
+        0.6050000190734863,
+        -1.4149999618530273,
+        0.0
+      ],
+      [
+        -1.4199999570846558,
         -0.20000000298023224,
         0.0
       ],
       [
-        1.4199999570846558,
+        -0.6100000143051147,
+        -1.0099999904632568,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        -1.0099999904632568,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        -1.0099999904632568,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        -1.0099999904632568,
+        0.0
+      ],
+      [
+        -1.4199999570846558,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
         -0.6050000190734863,
         0.0
       ],
       [
+        -0.20499999821186066,
+        -0.6050000190734863,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        -0.6050000190734863,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        -0.6050000190734863,
+        0.0
+      ],
+      [
+        -1.0149999856948853,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        -1.0149999856948853,
         0.20499999821186066,
-        -1.4149999618530273,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        1.0099999904632568,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
+        0.6100000143051147,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        0.6100000143051147,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        0.6100000143051147,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        0.6100000143051147,
+        0.0
+      ],
+      [
+        1.0099999904632568,
+        0.20499999821186066,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
+        1.0149999856948853,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        1.0149999856948853,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        1.0149999856948853,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        1.0149999856948853,
+        0.0
+      ],
+      [
+        1.4149999618530273,
+        -0.20000000298023224,
+        0.0
+      ],
+      [
+        -0.6100000143051147,
+        1.4199999570846558,
+        0.0
+      ],
+      [
+        -0.20499999821186066,
+        1.4199999570846558,
+        0.0
+      ],
+      [
+        0.20000000298023224,
+        1.4199999570846558,
+        0.0
+      ],
+      [
+        0.6050000190734863,
+        1.4199999570846558,
+        0.0
+      ],
+      [
+        1.4149999618530273,
+        0.20499999821186066,
         0.0
       ]
     ],
     "moment_origins_m": [
       [
-        -1.415,
-        0.61,
-        -0.028
-      ],
-      [
-        -1.415,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        -1.415,
-        -0.2,
-        -0.028
-      ],
-      [
-        -1.415,
-        -0.605,
-        -0.028
-      ],
-      [
-        -0.2,
-        1.42,
-        -0.028
-      ],
-      [
-        -1.01,
-        0.61,
-        -0.028
-      ],
-      [
-        -1.01,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        -1.01,
-        -0.2,
-        -0.028
-      ],
-      [
-        -1.01,
-        -0.605,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        1.42,
-        -0.028
-      ],
-      [
-        -0.605,
-        0.61,
-        -0.028
-      ],
-      [
-        -0.605,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        -0.605,
-        -0.2,
-        -0.028
-      ],
-      [
-        -0.605,
-        -0.605,
-        -0.028
-      ],
-      [
-        -0.2,
-        1.0150000000000001,
-        -0.028
-      ],
-      [
-        -0.2,
-        0.61,
-        -0.028
-      ],
-      [
-        -0.2,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        -0.2,
-        -0.2,
-        -0.028
-      ],
-      [
-        -0.2,
-        -0.605,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        1.0150000000000001,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        0.61,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        -0.2,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        -0.605,
-        -0.028
-      ],
-      [
-        -0.2,
-        -1.01,
-        -0.028
-      ],
-      [
-        0.61,
-        0.61,
-        -0.028
-      ],
-      [
-        0.61,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        0.61,
-        -0.2,
-        -0.028
-      ],
-      [
-        0.61,
-        -0.605,
-        -0.028
-      ],
-      [
-        0.20500000000000002,
-        -1.01,
-        -0.028
-      ],
-      [
-        1.0150000000000001,
-        0.61,
-        -0.028
-      ],
-      [
-        1.0150000000000001,
-        0.20500000000000002,
-        -0.028
-      ],
-      [
-        1.0150000000000001,
-        -0.2,
-        -0.028
-      ],
-      [
-        1.0150000000000001,
-        -0.605,
-        -0.028
-      ],
-      [
-        -0.2,
+        -0.61,
         -1.415,
         -0.028
       ],
       [
-        1.42,
-        0.61,
+        -0.20500000000000002,
+        -1.415,
         -0.028
       ],
       [
-        1.42,
-        0.20500000000000002,
+        0.2,
+        -1.415,
         -0.028
       ],
       [
-        1.42,
+        0.605,
+        -1.415,
+        -0.028
+      ],
+      [
+        -1.42,
         -0.2,
         -0.028
       ],
       [
-        1.42,
+        -0.61,
+        -1.01,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        -1.01,
+        -0.028
+      ],
+      [
+        0.2,
+        -1.01,
+        -0.028
+      ],
+      [
+        0.605,
+        -1.01,
+        -0.028
+      ],
+      [
+        -1.42,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        -0.61,
         -0.605,
         -0.028
       ],
       [
+        -0.20500000000000002,
+        -0.605,
+        -0.028
+      ],
+      [
+        0.2,
+        -0.605,
+        -0.028
+      ],
+      [
+        0.605,
+        -0.605,
+        -0.028
+      ],
+      [
+        -1.0150000000000001,
+        -0.2,
+        -0.028
+      ],
+      [
+        -0.61,
+        -0.2,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        -0.2,
+        -0.028
+      ],
+      [
+        0.2,
+        -0.2,
+        -0.028
+      ],
+      [
+        0.605,
+        -0.2,
+        -0.028
+      ],
+      [
+        -1.0150000000000001,
         0.20500000000000002,
-        -1.415,
+        -0.028
+      ],
+      [
+        -0.61,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        0.2,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        0.605,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        1.01,
+        -0.2,
+        -0.028
+      ],
+      [
+        -0.61,
+        0.61,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        0.61,
+        -0.028
+      ],
+      [
+        0.2,
+        0.61,
+        -0.028
+      ],
+      [
+        0.605,
+        0.61,
+        -0.028
+      ],
+      [
+        1.01,
+        0.20500000000000002,
+        -0.028
+      ],
+      [
+        -0.61,
+        1.0150000000000001,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        1.0150000000000001,
+        -0.028
+      ],
+      [
+        0.2,
+        1.0150000000000001,
+        -0.028
+      ],
+      [
+        0.605,
+        1.0150000000000001,
+        -0.028
+      ],
+      [
+        1.415,
+        -0.2,
+        -0.028
+      ],
+      [
+        -0.61,
+        1.42,
+        -0.028
+      ],
+      [
+        -0.20500000000000002,
+        1.42,
+        -0.028
+      ],
+      [
+        0.2,
+        1.42,
+        -0.028
+      ],
+      [
+        0.605,
+        1.42,
+        -0.028
+      ],
+      [
+        1.415,
+        0.20500000000000002,
         -0.028
       ]
     ],
-    "plate_moment_origin_note": "Surface centers are at z=0; LRDT moment origins are 28 mm below the plate surface for this batch."
+    "plate_moment_origin_note": "Surface centers are at z=0 in LRDT RFU; LRDT moment origins are 28 mm below the plate surface for this batch."
   },
   "preprocessing": {
     "authoritative_source": "lrdt-processed-v1.2",
@@ -940,7 +932,7 @@
     "shoe_height_ref_l_m": null,
     "shoe_height_ref_r_m": null,
     "moment_reference_point": "LRDT midfoot_m (not ground-projected)",
-    "force_coordinate_frame": "FLU; LRDT RFU field force/moment/CoP/CoM rotated by R_FLU<-RFU",
+    "force_coordinate_frame": "RFU (LRDT native field frame; verbatim without extra rotation)",
     "support_cop_policy": "l1.support_cop_global_xy is LRDT force_total.cop_m (support CoP), not a classic ZMP; LRDT plane_equivalent is absent because layout has no projection_plane",
     "markers_interpolated": false,
     "markers_missing_policy": "LRDT preserves missingness; markers_valid=false positions use a 0 sentinel and are never interpolated",
@@ -955,7 +947,7 @@
     },
     "bones_interpolated": false,
     "bones_missing_policy": "LRDT tracked mask preserved as observation.bones_valid; invalid positions use a 0 sentinel",
-    "bones_quaternion_semantics": "LRDT absolute native unit quats converted to parent-relative local quats; Hips/root carries global FLU orientation after R",
+    "bones_quaternion_semantics": "LRDT absolute native unit quats converted to parent-relative local quats; Hips/root carries global RFU orientation after R",
     "lrdt_quats_source_absolute_native": true,
     "lrdt_force_sparse_policy": "Full 1000 Hz 40-plate local wrench decoded from verified raw FP2/FP1 archive and cross-validated against every retained processed/force_plates.parquet row.",
     "lrdt_per_foot_1000hz_policy": "Native LRDT force_feet. Nullable elements: present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Always filter by observation.ft_{left,right}_1000hz_valid for valid force analysis.",
@@ -1240,7 +1232,7 @@
         "qz",
         "qw"
       ],
-      "note": "Hips root orientation in global FLU"
+      "note": "Hips root orientation in global RFU"
     },
     "observation.bones_pos": {
       "dtype": "float32",
@@ -1252,7 +1244,7 @@
         3
       ],
       "unit": "m",
-      "note": "Global FLU skeleton positions; invalid positions use a 0 sentinel"
+      "note": "Global RFU skeleton positions; invalid positions use a 0 sentinel"
     },
     "observation.bones_valid": {
       "dtype": "bool",
@@ -1270,7 +1262,7 @@
         60,
         4
       ],
-      "note": "XYZW parent-relative local quats converted from LRDT absolute native quats; Hips local quat carries global FLU root orientation (legacy convention)"
+      "note": "XYZW parent-relative local quats converted from LRDT absolute native quats; Hips local quat carries global RFU root orientation (legacy convention)"
     },
     "observation.ft_left": {
       "dtype": "float32",
@@ -1317,7 +1309,7 @@
       ],
       "unit": "N, N*m",
       "nullable": true,
-      "moment_reference_point": "LRDT midfoot_m (FLU)",
+      "moment_reference_point": "LRDT midfoot_m (RFU)",
       "note": "Native LRDT force_feet. Present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Filter with observation.ft_left_1000hz_valid."
     },
     "observation.ft_right_1000hz": {
@@ -1331,7 +1323,7 @@
       ],
       "unit": "N, N*m",
       "nullable": true,
-      "moment_reference_point": "LRDT midfoot_m (FLU)",
+      "moment_reference_point": "LRDT midfoot_m (RFU)",
       "note": "Native LRDT force_feet. Present for state 1 (valid) and state 2 (partial_invalid diagnostic subtotal); null for state 0 (absent) and state 3 (missing_invalid). Filter with observation.ft_right_1000hz_valid."
     },
     "observation.ft_left_1000hz_valid": {
@@ -1503,7 +1495,7 @@
         2
       ],
       "unit": "m",
-      "note": "LRDT foot CoP minus LRDT midfoot XY, in FLU global axes"
+      "note": "LRDT foot CoP minus LRDT midfoot XY, in RFU global axes"
     },
     "l1.cop_right_local_xy": {
       "dtype": "float32",
@@ -1511,7 +1503,7 @@
         2
       ],
       "unit": "m",
-      "note": "LRDT foot CoP minus LRDT midfoot XY, in FLU global axes"
+      "note": "LRDT foot CoP minus LRDT midfoot XY, in RFU global axes"
     },
     "l1.cop_left_global_xy": {
       "dtype": "float32",
@@ -1519,7 +1511,7 @@
         2
       ],
       "unit": "m",
-      "note": "LRDT force_feet CoP rotated to FLU"
+      "note": "LRDT force_feet CoP verbatim in RFU"
     },
     "l1.cop_right_global_xy": {
       "dtype": "float32",
@@ -1527,7 +1519,7 @@
         2
       ],
       "unit": "m",
-      "note": "LRDT force_feet CoP rotated to FLU"
+      "note": "LRDT force_feet CoP verbatim in RFU"
     },
     "l1.support_cop_global_xy": {
       "dtype": "float32",
@@ -1881,7 +1873,7 @@
         "z"
       ],
       "unit": "m",
-      "note": "LRDT de Leva 16-segment body CoM (com.field_m), converted RFU -> FLU"
+      "note": "LRDT de Leva 16-segment body CoM (com.field_m), verbatim in LRDT RFU"
     },
     "lrdt.pelvis_heading_deg": {
       "dtype": "float32",
@@ -1901,7 +1893,7 @@
       "nullable": true,
       "note": "LRDT body_motion.yaw_rate_deg_s (left turn positive)."
     },
-    "lrdt.com_vel_flu": {
+    "lrdt.com_vel_rfu": {
       "dtype": "float32",
       "shape": [
         3
@@ -1913,7 +1905,7 @@
       ],
       "unit": "m/s",
       "nullable": true,
-      "note": "LRDT body_motion whole-body CoM velocity rotated RFU -> FLU (distinct from l2.cmd_root_vel)."
+      "note": "LRDT body_motion whole-body CoM velocity verbatim in LRDT RFU (distinct from l2.cmd_root_vel)."
     },
     "lrdt.joint_angles_6_deg": {
       "dtype": "float32",
@@ -1979,7 +1971,7 @@
     "same_subject_calib_reused": true,
     "coordinate_frame": "right_handed_Z_up (AMASS compatible)",
     "ground_aligned": true,
-    "shoe_sole_offset_mm": 26.41,
+    "shoe_sole_offset_mm": 26.95,
     "amass_npz_dir": "data_smpl/amass_npz/",
     "parquet_path": "data_smpl/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
     "license_note": "SMPL model weights (.pkl) are NOT bundled; data_smpl/ follows SMPL/Meshcapade license terms.",

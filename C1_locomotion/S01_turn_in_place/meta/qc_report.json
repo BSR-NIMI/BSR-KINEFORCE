@@ -2,8 +2,8 @@
   "spec_version": "SPEC-HMB-DQ-v1.0",
   "profile_name": "lrts_cross40_50pt_v1",
   "dataset_dir": "BSR-KINEFORCE/C1_locomotion/S01_turn_in_place",
-  "generated_at_utc": "2026-12-24T04:03:52.645877+00:00",
-  "elapsed_s": 4.37,
+  "generated_at_utc": "2026-12-25T02:40:25.292235+00:00",
+  "elapsed_s": 8.78,
   "summary": {
     "total_episodes": 1,
     "total_duration_min": 5.01,
@@ -96,13 +96,13 @@
           "scope": "episode_feet",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=0.967mm"
+          "reason": "mean=0.000mm, p99=0.972mm"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
           "result": "S",
-          "reason": "mpmpe=9.63mm, flex_diff=0.13mm, betas_frozen=True"
+          "reason": "mpmpe=9.65mm, flex_diff=0.08mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -117,8 +117,8 @@
         "l4_sync_lag_resolution_ms": 10.0,
         "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
         "l4_sync_corr_xyz": [
-          0.556,
           0.754,
+          0.556,
           0.628
         ],
         "l4_force_noise_med_n": 0.0975,
@@ -176,12 +176,12 @@
         "l4_friction_util_p99": 0.354,
         "l4_slip_non_pivot_mps": 0.00119,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 0.967,
-        "l4_model_mpmpe_mm": 9.633,
-        "l4_model_flex_ext_diff_mm": 0.129,
+        "l4_penetration_p99_mm": 0.972,
+        "l4_model_mpmpe_mm": 9.654,
+        "l4_model_flex_ext_diff_mm": 0.077,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 26.41,
-        "l4_smpl_stance_sole_z_med_mm": 0.99,
+        "l4_smpl_shoe_sole_offset_mm": 26.95,
+        "l4_smpl_stance_sole_z_med_mm": 0.97,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -2.275,
         "l4_sparc_com_5s_p5": -2.806,
@@ -3284,7 +3284,7 @@
       }
     },
     "input_file": "mocap_100hz.npz",
-    "input_sha256": "08e41ef98a6060cb143872e764097f0463b07cfdf6ff720eaf9216b2fdd99199",
+    "input_sha256": "fb093bebcc4f5bac001bf71e32869abc4d6c61a33858f1f93032c81065e64712",
     "output_file": "mocap_100hz_clean.npz",
     "crop_aligned_start": 502,
     "crop_aligned_end_exclusive": 30570,

@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  🌐 <b>语言 / Language</b>: <a href="README.md">English (README.md)</a> &nbsp;|&nbsp; <b>简体中文</b>
+  🌐 <b>语言 / Language</b>: <a href="https://huggingface.co/datasets/BSR-NIMI/BSR-KINEFORCE">English (README.md)</a> &nbsp;|&nbsp; <b>简体中文</b>
 </p>
 
 ---
@@ -110,10 +110,10 @@ BSR-KINEFORCE/
 ## 3. 数据合同与字段语义
 
 - **采样与模态**：50 点光学动捕与 60 根骨架运动学为 **100 Hz**；拟合 SMPL 参数为 **50 Hz**（严格 2:1 帧对齐）；地面净反力（observation.ft_total_grf_1000hz）与逐脚六维力/力矩（observation.ft_left_1000hz、observation.ft_right_1000hz 及 100 Hz observation.ft_left / ft_right）为 **1000 Hz**；Type-2 C3D 包含 100 Hz marker 与 **40 块测力台 × 1000 Hz** 通道；头部脱敏参考 RGB 视频为 **30 fps**。
-- **坐标与单位**：采用右手 **FLU** 世界坐标系（+X 向前/北、+Y 向左/西、+Z 向上），国际单位制（m、N、N·m）。skeleton 四元数为 XYZW 父级相对 local 四元数，Hips 携带全局 FLU 根朝向。
-- **原生 1000 Hz 逐脚六维力与毫秒级整步边界（`lrdt-processed-v1.2`）**：主表 `observation.ft_{left,right}_1000hz`（可空 `float32[60]`）原样保留 LRDT 1000 Hz 逐脚六维力，配套逐样本 `_valid`、四态 `_state`（`0=无记录, 1=有效, 2=部分独占板诊断小计/无效, 3=缺失/无效`）、`_valid_count`、`l1.step_id_*_1000hz`、`l1.edge_sample_*_1000hz`、`l1.step_complete_*`、`l1.friction_margin_*_pct` 与 `source_lrdt_frame_idx`。100 Hz `observation.ft_{left,right}` 仅对 `state==1` 有效样本求均值，严格隔离 `state==2` 残缺小计。整步汇总存于 `meta/foot_steps.parquet`，只读骨盆朝向/角速度/质心速度（`lrdt.pelvis_heading_deg`、`lrdt.pelvis_yaw_rate_deg_s`、`lrdt.com_vel_flu`）与自动标签表 `meta/lrdt_auto_labels.parquet` 独立保留且不覆盖人工 L2 `subtasks.parquet`。
+- **坐标与单位**：采用右手 **FLU** 世界坐标系（+X 向前/北、+Y 向左/西、+Z 向上），国际单位制（m、N、N·m）。skeleton 四元数为 XYZW 父级相对 local 四元数，Hips 携带全局 RFU 根朝向。
+- **原生 1000 Hz 逐脚六维力与毫秒级整步边界（`lrdt-processed-v1.2`）**：主表 `observation.ft_{left,right}_1000hz`（可空 `float32[60]`）原样保留 LRDT 1000 Hz 逐脚六维力，配套逐样本 `_valid`、四态 `_state`（`0=无记录, 1=有效, 2=部分独占板诊断小计/无效, 3=缺失/无效`）、`_valid_count`、`l1.step_id_*_1000hz`、`l1.edge_sample_*_1000hz`、`l1.step_complete_*`、`l1.friction_margin_*_pct` 与 `source_lrdt_frame_idx`。100 Hz `observation.ft_{left,right}` 仅对 `state==1` 有效样本求均值，严格隔离 `state==2` 残缺小计。整步汇总存于 `meta/foot_steps.parquet`，只读骨盆朝向/角速度/质心速度（`lrdt.pelvis_heading_deg`、`lrdt.pelvis_yaw_rate_deg_s`、`lrdt.com_vel_rfu`）与自动标签表 `meta/lrdt_auto_labels.parquet` 独立保留且不覆盖人工 L2 `subtasks.parquet`。
 - **支撑状态、步段与受力有效性**：l1.in_stance_{left, right}、l1.contact_mode、l1.step_id_{left, right}、l1.plates_{left, right}、l1.attribution_{left, right}、l1.shared_{left, right}、l1.shared_plate_flag、l1.unknown_{left, right}、l1.foot_force_valid_{left, right} 与 l1.step_force_valid_{left, right} 定义了足底接触状态、力板归属与完整步受力有效资格。完整步单脚动力学分析使用 l1.step_force_valid_{left, right} 筛选，完整地面净反力使用 observation.ft_total_grf_1000hz。
-- **逐脚力矩与压力中心（CoP）**：逐脚六维力通道汇总结算独占板地反力与力矩，力矩参考点为足部 midfoot 点。l1.support_cop_global_xy（配 l1.support_cop_valid）提供全局地面支撑压力中心，l1.cop_{left, right}_local_xy 与 l1.cop_{left, right}_global_xy 分别提供相对 midfoot 的局部偏移与全局 FLU XY 下的单脚 CoP。
+- **逐脚力矩与压力中心（CoP）**：逐脚六维力通道汇总结算独占板地反力与力矩，力矩参考点为足部 midfoot 点。l1.support_cop_global_xy（配 l1.support_cop_valid）提供全局地面支撑压力中心，l1.cop_{left, right}_local_xy 与 l1.cop_{left, right}_global_xy 分别提供相对 midfoot 的局部偏移与全局 RFU XY 下的单脚 CoP。
 - **可空字段与缺测语义**：l1.in_stance_{left, right}、l1.contact_mode（l1.contact_mode_valid=true 时为 0=腾空、1=左脚、2=右脚、3=双脚）、l1.gait_state_{left, right}、l1.friction_util_{left, right}、l1.slip_flag_{left, right}、l1.impact_flag_{left, right} 与单脚 CoP 均支持可空；接触或力板归属未知时存储为 null（同时 l1.in_stance_{left, right}_valid=false、l1.unknown_{left, right}=true）。光学缺测 marker（observation.markers_valid=false）、无效骨架（observation.bones_valid=false）与 1000 Hz 净合力缺测样本（observation.ft_total_grf_1000hz_valid=false）均由有效掩码显式标出（向量使用 0 哨兵，1000 Hz 净合力样本保留 null）。
 - **C3D 测力台规格**：每份 C3D 文件提供 100 Hz 50 点轨迹与同步的 **40 块 Type-2 力台 × 1000 Hz** 校准波形，板面位于 z = 0 m，力矩以国际单位制表示并参考板面原点。
 - **滑步指标定义**：取 z <= z_min(t) + 2.5 cm 范围内的足底接触点计算平均水平速度（l1.slip_flag_{left, right} 阈值 0.10 m/s；主质检统计非枢轴中支撑阶段 gait_state==3）。
@@ -167,7 +167,7 @@ eligible_left = (~smpl["l1.unknown_left"]) & smpl["l1.step_force_valid_left"]
 import numpy as np
 
 amass = np.load("C1_locomotion/S01_walk_normal/data_smpl/amass_npz/S01_C1_walk_normal_RUN002_0kg_20261216.npz")
-trans = amass["trans"]       # (14941, 3) m，全局 FLU
+trans = amass["trans"]       # (14941, 3) m，全局 RFU
 poses = amass["poses"]       # (14941, 72) axis-angle
 betas = amass["betas"]       # (10,) 冻结体型
 ft_left = amass["ft_left"]   # (14941, 6) 独占板足力（共享帧可为部分值或 0）

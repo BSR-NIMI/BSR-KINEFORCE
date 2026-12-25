@@ -329,7 +329,7 @@
     }
   },
   "input_file": "mocap_100hz.npz",
-  "input_sha256": "2e1b5c442b1cf2b153db2dce619c4348a8390324dc0f3e0063f596136b02b8a0",
+  "input_sha256": "9d7ad984911ac4c34b01a1d71babe7fcbf58cad02c567299720d323aa1bfaac9",
   "output_file": "mocap_100hz_clean.npz",
   "crop_aligned_start": 502,
   "crop_aligned_end_exclusive": 30510,

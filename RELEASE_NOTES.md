@@ -1,3 +1,8 @@
+## 2026-12-25 — Unified Native LRDT RFU Coordinate Frame
+
+- **Global Coordinate Frame Unified to RFU (`+X` right, `+Y` forward, `+Z` up):** Removed secondary `RFU -> FLU` rotation in downstream packaging. All LRDT field quantities (total & per-foot 1000 Hz 6D wrenches, CoP, midfoot, whole-body CoM, CoM velocity `lrdt.com_vel_rfu`, and `meta/foot_steps.parquet`) are now preserved verbatim in LRDT's native RFU frame; optical markers, 60-bone skeleton, ground-aligned SMPL, 40-plate Type-2 C3D, and 3D preview assets are co-registered in RFU.
+- **Verified Full 6-Run Rebuild (`with_fp2` + `--ground-align`):** 5 A / 1 B / 0 Reject, 96.94% mean 5 s clean window, 26/26 semantic audit pass across all 6 action groups, zero `.pkl` weights, zero scripts.
+
 # BSR-KINEFORCE (Physics-Grounded Multimodal Motion Dataset) — Release Notes
 
 ## 2026-12-24 Update (`lrdt-processed-v1.2` + Lossless `with_fp2` + Option-A `NaN` C3D + Ground-Aligned SMPL)
