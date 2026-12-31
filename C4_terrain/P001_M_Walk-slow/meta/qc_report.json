@@ -1,0 +1,1187 @@
+{
+  "spec_version": "SPEC-HMB-DQ-v1.0",
+  "profile_name": "lrts_cross40_50pt_v1",
+  "dataset_dir": "BSR-KINEFORCE/C4_terrain/P001_M_Walk-slow",
+  "generated_at_utc": "2026-12-31T10:38:12.453551+00:00",
+  "elapsed_s": 1.55,
+  "summary": {
+    "total_episodes": 5,
+    "total_duration_min": 0.88,
+    "episode_grade_distribution": {
+      "S": 0,
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "Reject": 0
+    },
+    "full_episode_train_eligible": 5,
+    "mean_clean_window5s_ratio_pct": 96.31,
+    "global_compliance": {
+      "zero_pkl_weights": true,
+      "raw_schema_consistent": true,
+      "smpl_schema_consistent": true,
+      "same_subject_betas_frozen": true
+    }
+  },
+  "episodes": [
+    {
+      "qc_schema_version": "SPEC-HMB-DQ-v1.0",
+      "episode_index": 0,
+      "episode_name": "P001_C4_M_Walk-slow_EXP007_RUN002_0kg_20261230",
+      "source_run_id": "EXP-007_RUN-002",
+      "action_label": "walk_slow",
+      "duration_s": 11.12,
+      "frames_100hz": 1112,
+      "l4_qc_grade_episode": "A",
+      "l4_train_eligible_full": true,
+      "l4_qc_reasons": "硬件同步[A]: lag=10.0ms, ratio_ok=True",
+      "l4_clean_subtask_ratio_pct": null,
+      "l4_clean_window5s_ratio_pct": 100.0,
+      "gate_grades": {
+        "1_engineering_redlines": "S",
+        "2_hardware_sync": "A",
+        "3_force_health": "S",
+        "4_optical_visibility_gaps": "S",
+        "5_quaternion_norm": "S",
+        "6_dynamics_closure": "S",
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
+      },
+      "gate_details": {
+        "1_engineering_redlines": {
+          "scope": "episode_required_modalities",
+          "executed": true,
+          "result": "S",
+          "reason": "passed"
+        },
+        "2_hardware_sync": {
+          "scope": "episode",
+          "executed": true,
+          "result": "A",
+          "reason": "lag=10.0ms (integer-frame step 10.0ms), ratio_ok=True"
+        },
+        "3_force_health": {
+          "scope": "episode_force_plates",
+          "executed": true,
+          "result": "S",
+          "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
+        },
+        "4_optical_visibility_gaps": {
+          "scope": "episode_rigid_observability_and_sta",
+          "executed": true,
+          "result": "S",
+          "reason": "drop=0.1583%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.21mm, sta_pelvis=3.076mm, sta_limb=4.355mm"
+        },
+        "5_quaternion_norm": {
+          "scope": "episode_skeleton",
+          "executed": true,
+          "result": "S",
+          "reason": "max_norm_err=5.96e-08, flips=0"
+        },
+        "6_dynamics_closure": {
+          "scope": "episode_stance_fz_gt_350n",
+          "executed": true,
+          "result": "S",
+          "reason": "com_field_m [primary] steady=2.545% all=2.613% (n=663); root_proxy steady=2.71% all=2.66%"
+        },
+        "7_foot_slip_non_pivot": {
+          "scope": "episode_non_pivot_mid_stance",
+          "executed": true,
+          "result": "S",
+          "reason": "mean_slip=0.00493m/s"
+        },
+        "8_ground_penetration": {
+          "scope": "episode_feet_3d_plate_surfaces",
+          "executed": true,
+          "result": "S",
+          "reason": "mean=0.000mm, p99=1.626mm (vs 3D plate surfaces + prep floor)"
+        },
+        "9_smpl_conversion": {
+          "scope": "required_modality:smpl",
+          "executed": true,
+          "result": "S",
+          "reason": "mpmpe=8.18mm, flex_diff=2.04mm, betas_frozen=True"
+        },
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
+          "executed": true,
+          "result": "S",
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.597 (n=4), sparc_com_5s=-2.113"
+        }
+      },
+      "metrics": {
+        "l4_strict_rate_ratio_ok": true,
+        "l4_sync_lag_ms": 10.0,
+        "l4_sync_lag_resolution_ms": 10.0,
+        "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
+        "l4_sync_corr_xyz": [
+          0.877,
+          0.929,
+          0.913
+        ],
+        "l4_force_noise_med_n": 0.0984,
+        "l4_force_noise_max_n": 0.1059,
+        "l4_force_drift_max_n": null,
+        "l4_force_drift_assessment": "not_independently_measured",
+        "l4_force_health_source": "lrdt_quality.json capture.boards",
+        "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
+        "l4_lrdt_quality_sha256": "0e220839b26bc61f4e7bf25b468debc64bc940ee45105b92b852111c5c210765",
+        "l4_lrdt_quality_group_counts": {
+          "unknown": 12
+        },
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 577,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.33963332063475,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
+        "l4_force_saturation_count": 0,
+        "l4_marker_dropout_pct": 0.1583,
+        "l4_rigid_observable_pct": 100.0,
+        "l4_rigid_underdet_core_s": 0.0,
+        "l4_rigid_underdet_aux_s": 0.0,
+        "l4_rigid_worst_segment": "none",
+        "l4_marker_swap_spike_count": 0,
+        "l4_seg_std_foot_mm": 1.27,
+        "l4_seg_std_pelvis_mm": 3.04,
+        "l4_sta_rigid_max_mm": 1.21,
+        "l4_sta_pelvis_med_mm": 3.076,
+        "l4_sta_pelvis_max_mm": 7.971,
+        "l4_sta_thorax_med_mm": 2.164,
+        "l4_sta_limb_max_mm": 4.355,
+        "l4_sta_worst_pair": "WaistLBack-WaistCBack",
+        "l4_sta_worst_pair_sd_mm": 7.971,
+        "l4_quat_max_norm_err": 6e-08,
+        "l4_quat_sign_flips": 0,
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
+        "l4_dyn_closure_steady_err_pct": 2.71,
+        "l4_dyn_closure_all_err_pct": 2.664,
+        "l4_dyn_root_valid_samples": 663,
+        "l4_dyn_root_steady_samples": 485,
+        "l4_dyn_root_valid_pct": 59.62,
+        "l4_dyn_closure_com_steady_err_pct": 2.545,
+        "l4_dyn_closure_com_all_err_pct": 2.613,
+        "l4_dyn_closure_com_corr_z": 0.934,
+        "l4_dyn_com_valid_samples": 663,
+        "l4_dyn_com_valid_pct": 59.62,
+        "l4_shared_plate_ratio_pct": 0.0,
+        "l4_friction_util_p99": 0.375,
+        "l4_slip_non_pivot_mps": 0.00493,
+        "l4_penetration_mean_mm": 0.0,
+        "l4_penetration_p99_mm": 1.626,
+        "l4_model_mpmpe_mm": 8.177,
+        "l4_model_flex_ext_diff_mm": 2.04,
+        "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 0.0,
+        "l4_smpl_stance_sole_z_med_mm": -0.32,
+        "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.113,
+        "l4_sparc_com_5s_p5": -2.157,
+        "l4_sparc_swing_count": 4,
+        "l4_sparc_swing_med": -1.597,
+        "l4_sparc_swing_p5": -1.655,
+        "l4_l2_cmd_vx_corr": 1.0,
+        "l4_c3d_ok": true,
+        "l4_video_ok": true,
+        "l4_video_face_blurred": true,
+        "l4_zero_pkl_ok": true
+      },
+      "window5s_grade_counts": {
+        "S": 2,
+        "A": 1
+      },
+      "subtasks": []
+    },
+    {
+      "qc_schema_version": "SPEC-HMB-DQ-v1.0",
+      "episode_index": 1,
+      "episode_name": "P001_C4_M_Walk-slow_EXP007_RUN003_0kg_20261230",
+      "source_run_id": "EXP-007_RUN-003",
+      "action_label": "walk_slow",
+      "duration_s": 10.82,
+      "frames_100hz": 1082,
+      "l4_qc_grade_episode": "A",
+      "l4_train_eligible_full": true,
+      "l4_qc_reasons": "硬件同步[A]: lag=10.0ms, ratio_ok=True",
+      "l4_clean_subtask_ratio_pct": null,
+      "l4_clean_window5s_ratio_pct": 92.42,
+      "gate_grades": {
+        "1_engineering_redlines": "S",
+        "2_hardware_sync": "A",
+        "3_force_health": "S",
+        "4_optical_visibility_gaps": "S",
+        "5_quaternion_norm": "S",
+        "6_dynamics_closure": "S",
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
+      },
+      "gate_details": {
+        "1_engineering_redlines": {
+          "scope": "episode_required_modalities",
+          "executed": true,
+          "result": "S",
+          "reason": "passed"
+        },
+        "2_hardware_sync": {
+          "scope": "episode",
+          "executed": true,
+          "result": "A",
+          "reason": "lag=10.0ms (integer-frame step 10.0ms), ratio_ok=True"
+        },
+        "3_force_health": {
+          "scope": "episode_force_plates",
+          "executed": true,
+          "result": "S",
+          "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
+        },
+        "4_optical_visibility_gaps": {
+          "scope": "episode_rigid_observability_and_sta",
+          "executed": true,
+          "result": "S",
+          "reason": "drop=0.1294%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.136mm, sta_pelvis=3.028mm, sta_limb=4.032mm"
+        },
+        "5_quaternion_norm": {
+          "scope": "episode_skeleton",
+          "executed": true,
+          "result": "S",
+          "reason": "max_norm_err=5.96e-08, flips=0"
+        },
+        "6_dynamics_closure": {
+          "scope": "episode_stance_fz_gt_350n",
+          "executed": true,
+          "result": "S",
+          "reason": "com_field_m [primary] steady=2.663% all=2.728% (n=629); root_proxy steady=2.71% all=2.75%"
+        },
+        "7_foot_slip_non_pivot": {
+          "scope": "episode_non_pivot_mid_stance",
+          "executed": true,
+          "result": "S",
+          "reason": "mean_slip=0.00528m/s"
+        },
+        "8_ground_penetration": {
+          "scope": "episode_feet_3d_plate_surfaces",
+          "executed": true,
+          "result": "S",
+          "reason": "mean=0.000mm, p99=0.277mm (vs 3D plate surfaces + prep floor)"
+        },
+        "9_smpl_conversion": {
+          "scope": "required_modality:smpl",
+          "executed": true,
+          "result": "S",
+          "reason": "mpmpe=8.41mm, flex_diff=2.39mm, betas_frozen=True"
+        },
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
+          "executed": true,
+          "result": "S",
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.598 (n=4), sparc_com_5s=-2.109"
+        }
+      },
+      "metrics": {
+        "l4_strict_rate_ratio_ok": true,
+        "l4_sync_lag_ms": 10.0,
+        "l4_sync_lag_resolution_ms": 10.0,
+        "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
+        "l4_sync_corr_xyz": [
+          0.906,
+          0.932,
+          0.931
+        ],
+        "l4_force_noise_med_n": 0.0996,
+        "l4_force_noise_max_n": 0.1042,
+        "l4_force_drift_max_n": null,
+        "l4_force_drift_assessment": "not_independently_measured",
+        "l4_force_health_source": "lrdt_quality.json capture.boards",
+        "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
+        "l4_lrdt_quality_sha256": "6d4f3938358705cde41e8064c91e0dc4fc62b7de8ffd375fa2f7a3a300856387",
+        "l4_lrdt_quality_group_counts": {
+          "unknown": 12
+        },
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 546,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.4771870436566132,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
+        "l4_force_saturation_count": 0,
+        "l4_marker_dropout_pct": 0.1294,
+        "l4_rigid_observable_pct": 100.0,
+        "l4_rigid_underdet_core_s": 0.0,
+        "l4_rigid_underdet_aux_s": 0.0,
+        "l4_rigid_worst_segment": "none",
+        "l4_marker_swap_spike_count": 0,
+        "l4_seg_std_foot_mm": 1.18,
+        "l4_seg_std_pelvis_mm": 2.79,
+        "l4_sta_rigid_max_mm": 1.136,
+        "l4_sta_pelvis_med_mm": 3.028,
+        "l4_sta_pelvis_max_mm": 8.43,
+        "l4_sta_thorax_med_mm": 2.103,
+        "l4_sta_limb_max_mm": 4.032,
+        "l4_sta_worst_pair": "WaistLBack-WaistCBack",
+        "l4_sta_worst_pair_sd_mm": 8.43,
+        "l4_quat_max_norm_err": 6e-08,
+        "l4_quat_sign_flips": 0,
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
+        "l4_dyn_closure_steady_err_pct": 2.713,
+        "l4_dyn_closure_all_err_pct": 2.753,
+        "l4_dyn_root_valid_samples": 629,
+        "l4_dyn_root_steady_samples": 397,
+        "l4_dyn_root_valid_pct": 58.13,
+        "l4_dyn_closure_com_steady_err_pct": 2.663,
+        "l4_dyn_closure_com_all_err_pct": 2.728,
+        "l4_dyn_closure_com_corr_z": 0.953,
+        "l4_dyn_com_valid_samples": 629,
+        "l4_dyn_com_valid_pct": 58.13,
+        "l4_shared_plate_ratio_pct": 0.0,
+        "l4_friction_util_p99": 0.378,
+        "l4_slip_non_pivot_mps": 0.00528,
+        "l4_penetration_mean_mm": 0.0,
+        "l4_penetration_p99_mm": 0.277,
+        "l4_model_mpmpe_mm": 8.409,
+        "l4_model_flex_ext_diff_mm": 2.392,
+        "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 0.0,
+        "l4_smpl_stance_sole_z_med_mm": 1.86,
+        "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.109,
+        "l4_sparc_com_5s_p5": -2.27,
+        "l4_sparc_swing_count": 4,
+        "l4_sparc_swing_med": -1.598,
+        "l4_sparc_swing_p5": -1.656,
+        "l4_l2_cmd_vx_corr": 1.0,
+        "l4_c3d_ok": true,
+        "l4_video_ok": true,
+        "l4_video_face_blurred": true,
+        "l4_zero_pkl_ok": true
+      },
+      "window5s_grade_counts": {
+        "S": 1,
+        "A": 1
+      },
+      "subtasks": []
+    },
+    {
+      "qc_schema_version": "SPEC-HMB-DQ-v1.0",
+      "episode_index": 2,
+      "episode_name": "P001_C4_M_Walk-slow_EXP007_RUN006_0kg_20261230",
+      "source_run_id": "EXP-007_RUN-006",
+      "action_label": "walk_slow",
+      "duration_s": 10.4,
+      "frames_100hz": 1040,
+      "l4_qc_grade_episode": "A",
+      "l4_train_eligible_full": true,
+      "l4_qc_reasons": "硬件同步[A]: lag=10.0ms, ratio_ok=True | 光学刚体可观测性与STA[A]: drop=0.256%, rigid_obs=100.00%, rigid_core=0.00s(none), rigid_aux=0.00s, spikes=0, sta_rigid=1.0mm, sta_pelvis=2.723mm, sta_limb=4.255mm | 动力学闭合[A](lrdt.com_pos): com_steady=3.219%, com_all=2.862%, root_steady=3.31%, rz=0.961",
+      "l4_clean_subtask_ratio_pct": null,
+      "l4_clean_window5s_ratio_pct": 96.15,
+      "gate_grades": {
+        "1_engineering_redlines": "S",
+        "2_hardware_sync": "A",
+        "3_force_health": "S",
+        "4_optical_visibility_gaps": "A",
+        "5_quaternion_norm": "S",
+        "6_dynamics_closure": "A",
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
+      },
+      "gate_details": {
+        "1_engineering_redlines": {
+          "scope": "episode_required_modalities",
+          "executed": true,
+          "result": "S",
+          "reason": "passed"
+        },
+        "2_hardware_sync": {
+          "scope": "episode",
+          "executed": true,
+          "result": "A",
+          "reason": "lag=10.0ms (integer-frame step 10.0ms), ratio_ok=True"
+        },
+        "3_force_health": {
+          "scope": "episode_force_plates",
+          "executed": true,
+          "result": "S",
+          "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
+        },
+        "4_optical_visibility_gaps": {
+          "scope": "episode_rigid_observability_and_sta",
+          "executed": true,
+          "result": "A",
+          "reason": "drop=0.2558%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.0mm, sta_pelvis=2.723mm, sta_limb=4.255mm"
+        },
+        "5_quaternion_norm": {
+          "scope": "episode_skeleton",
+          "executed": true,
+          "result": "S",
+          "reason": "max_norm_err=5.96e-08, flips=0"
+        },
+        "6_dynamics_closure": {
+          "scope": "episode_stance_fz_gt_350n",
+          "executed": true,
+          "result": "A",
+          "reason": "com_field_m [primary] steady=3.219% all=2.862% (n=579); root_proxy steady=3.31% all=3.05%"
+        },
+        "7_foot_slip_non_pivot": {
+          "scope": "episode_non_pivot_mid_stance",
+          "executed": true,
+          "result": "S",
+          "reason": "mean_slip=0.00700m/s"
+        },
+        "8_ground_penetration": {
+          "scope": "episode_feet_3d_plate_surfaces",
+          "executed": true,
+          "result": "S",
+          "reason": "mean=0.000mm, p99=0.553mm (vs 3D plate surfaces + prep floor)"
+        },
+        "9_smpl_conversion": {
+          "scope": "required_modality:smpl",
+          "executed": true,
+          "result": "S",
+          "reason": "mpmpe=8.73mm, flex_diff=2.48mm, betas_frozen=True"
+        },
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
+          "executed": true,
+          "result": "S",
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.633 (n=4), sparc_com_5s=-2.072"
+        }
+      },
+      "metrics": {
+        "l4_strict_rate_ratio_ok": true,
+        "l4_sync_lag_ms": 10.0,
+        "l4_sync_lag_resolution_ms": 10.0,
+        "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
+        "l4_sync_corr_xyz": [
+          0.87,
+          0.928,
+          0.93
+        ],
+        "l4_force_noise_med_n": 0.1,
+        "l4_force_noise_max_n": 0.1038,
+        "l4_force_drift_max_n": null,
+        "l4_force_drift_assessment": "not_independently_measured",
+        "l4_force_health_source": "lrdt_quality.json capture.boards",
+        "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
+        "l4_lrdt_quality_sha256": "7a9988a07b5c0c8827b1a8bfe1f3827c26dc03bb71063c026a0365ab5e546ba8",
+        "l4_lrdt_quality_group_counts": {
+          "unknown": 12
+        },
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 496,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.6398050009201106,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
+        "l4_force_saturation_count": 0,
+        "l4_marker_dropout_pct": 0.2558,
+        "l4_rigid_observable_pct": 100.0,
+        "l4_rigid_underdet_core_s": 0.0,
+        "l4_rigid_underdet_aux_s": 0.0,
+        "l4_rigid_worst_segment": "none",
+        "l4_marker_swap_spike_count": 0,
+        "l4_seg_std_foot_mm": 1.1,
+        "l4_seg_std_pelvis_mm": 1.99,
+        "l4_sta_rigid_max_mm": 1.0,
+        "l4_sta_pelvis_med_mm": 2.723,
+        "l4_sta_pelvis_max_mm": 8.263,
+        "l4_sta_thorax_med_mm": 1.681,
+        "l4_sta_limb_max_mm": 4.255,
+        "l4_sta_worst_pair": "WaistLBack-WaistCBack",
+        "l4_sta_worst_pair_sd_mm": 8.263,
+        "l4_quat_max_norm_err": 6e-08,
+        "l4_quat_sign_flips": 0,
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
+        "l4_dyn_closure_steady_err_pct": 3.315,
+        "l4_dyn_closure_all_err_pct": 3.054,
+        "l4_dyn_root_valid_samples": 579,
+        "l4_dyn_root_steady_samples": 327,
+        "l4_dyn_root_valid_pct": 55.67,
+        "l4_dyn_closure_com_steady_err_pct": 3.219,
+        "l4_dyn_closure_com_all_err_pct": 2.862,
+        "l4_dyn_closure_com_corr_z": 0.961,
+        "l4_dyn_com_valid_samples": 579,
+        "l4_dyn_com_valid_pct": 55.67,
+        "l4_shared_plate_ratio_pct": 0.0,
+        "l4_friction_util_p99": 0.39,
+        "l4_slip_non_pivot_mps": 0.007,
+        "l4_penetration_mean_mm": 0.0,
+        "l4_penetration_p99_mm": 0.553,
+        "l4_model_mpmpe_mm": 8.726,
+        "l4_model_flex_ext_diff_mm": 2.483,
+        "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 0.0,
+        "l4_smpl_stance_sole_z_med_mm": -0.34,
+        "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.072,
+        "l4_sparc_com_5s_p5": -2.124,
+        "l4_sparc_swing_count": 4,
+        "l4_sparc_swing_med": -1.633,
+        "l4_sparc_swing_p5": -1.711,
+        "l4_l2_cmd_vx_corr": 1.0,
+        "l4_c3d_ok": true,
+        "l4_video_ok": true,
+        "l4_video_face_blurred": true,
+        "l4_zero_pkl_ok": true
+      },
+      "window5s_grade_counts": {
+        "A": 2
+      },
+      "subtasks": []
+    },
+    {
+      "qc_schema_version": "SPEC-HMB-DQ-v1.0",
+      "episode_index": 3,
+      "episode_name": "P001_C4_M_Walk-slow_EXP007_RUN007_0kg_20261230",
+      "source_run_id": "EXP-007_RUN-007",
+      "action_label": "walk_slow",
+      "duration_s": 10.12,
+      "frames_100hz": 1012,
+      "l4_qc_grade_episode": "A",
+      "l4_train_eligible_full": true,
+      "l4_qc_reasons": "光学刚体可观测性与STA[A]: drop=0.338%, rigid_obs=100.00%, rigid_core=0.00s(none), rigid_aux=0.00s, spikes=0, sta_rigid=0.902mm, sta_pelvis=2.635mm, sta_limb=4.6mm",
+      "l4_clean_subtask_ratio_pct": null,
+      "l4_clean_window5s_ratio_pct": 98.81,
+      "gate_grades": {
+        "1_engineering_redlines": "S",
+        "2_hardware_sync": "S",
+        "3_force_health": "S",
+        "4_optical_visibility_gaps": "A",
+        "5_quaternion_norm": "S",
+        "6_dynamics_closure": "S",
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
+      },
+      "gate_details": {
+        "1_engineering_redlines": {
+          "scope": "episode_required_modalities",
+          "executed": true,
+          "result": "S",
+          "reason": "passed"
+        },
+        "2_hardware_sync": {
+          "scope": "episode",
+          "executed": true,
+          "result": "S",
+          "reason": "lag=0.0ms (integer-frame step 10.0ms), ratio_ok=True"
+        },
+        "3_force_health": {
+          "scope": "episode_force_plates",
+          "executed": true,
+          "result": "S",
+          "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
+        },
+        "4_optical_visibility_gaps": {
+          "scope": "episode_rigid_observability_and_sta",
+          "executed": true,
+          "result": "A",
+          "reason": "drop=0.3379%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=0.902mm, sta_pelvis=2.635mm, sta_limb=4.6mm"
+        },
+        "5_quaternion_norm": {
+          "scope": "episode_skeleton",
+          "executed": true,
+          "result": "S",
+          "reason": "max_norm_err=5.96e-08, flips=0"
+        },
+        "6_dynamics_closure": {
+          "scope": "episode_stance_fz_gt_350n",
+          "executed": true,
+          "result": "S",
+          "reason": "com_field_m [primary] steady=2.757% all=2.749% (n=561); root_proxy steady=2.79% all=2.90%"
+        },
+        "7_foot_slip_non_pivot": {
+          "scope": "episode_non_pivot_mid_stance",
+          "executed": true,
+          "result": "S",
+          "reason": "mean_slip=0.00483m/s"
+        },
+        "8_ground_penetration": {
+          "scope": "episode_feet_3d_plate_surfaces",
+          "executed": true,
+          "result": "S",
+          "reason": "mean=0.000mm, p99=0.000mm (vs 3D plate surfaces + prep floor)"
+        },
+        "9_smpl_conversion": {
+          "scope": "required_modality:smpl",
+          "executed": true,
+          "result": "S",
+          "reason": "mpmpe=8.73mm, flex_diff=1.96mm, betas_frozen=True"
+        },
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
+          "executed": true,
+          "result": "S",
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.622 (n=4), sparc_com_5s=-2.044"
+        }
+      },
+      "metrics": {
+        "l4_strict_rate_ratio_ok": true,
+        "l4_sync_lag_ms": 0.0,
+        "l4_sync_lag_resolution_ms": 10.0,
+        "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
+        "l4_sync_corr_xyz": [
+          0.831,
+          0.919,
+          0.956
+        ],
+        "l4_force_noise_med_n": 0.1001,
+        "l4_force_noise_max_n": 0.1073,
+        "l4_force_drift_max_n": null,
+        "l4_force_drift_assessment": "not_independently_measured",
+        "l4_force_health_source": "lrdt_quality.json capture.boards",
+        "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
+        "l4_lrdt_quality_sha256": "ebd736c466b689f0d18b6f4b3dee4366ef675dd9535d6575dd3d67c87f32a0d1",
+        "l4_lrdt_quality_group_counts": {},
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 479,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 2.494173274627879,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
+        "l4_force_saturation_count": 0,
+        "l4_marker_dropout_pct": 0.3379,
+        "l4_rigid_observable_pct": 100.0,
+        "l4_rigid_underdet_core_s": 0.0,
+        "l4_rigid_underdet_aux_s": 0.0,
+        "l4_rigid_worst_segment": "none",
+        "l4_marker_swap_spike_count": 0,
+        "l4_seg_std_foot_mm": 1.34,
+        "l4_seg_std_pelvis_mm": 1.67,
+        "l4_sta_rigid_max_mm": 0.902,
+        "l4_sta_pelvis_med_mm": 2.635,
+        "l4_sta_pelvis_max_mm": 8.308,
+        "l4_sta_thorax_med_mm": 1.575,
+        "l4_sta_limb_max_mm": 4.6,
+        "l4_sta_worst_pair": "WaistLBack-WaistCBack",
+        "l4_sta_worst_pair_sd_mm": 8.308,
+        "l4_quat_max_norm_err": 6e-08,
+        "l4_quat_sign_flips": 0,
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
+        "l4_dyn_closure_steady_err_pct": 2.792,
+        "l4_dyn_closure_all_err_pct": 2.902,
+        "l4_dyn_root_valid_samples": 561,
+        "l4_dyn_root_steady_samples": 323,
+        "l4_dyn_root_valid_pct": 55.43,
+        "l4_dyn_closure_com_steady_err_pct": 2.757,
+        "l4_dyn_closure_com_all_err_pct": 2.749,
+        "l4_dyn_closure_com_corr_z": 0.984,
+        "l4_dyn_com_valid_samples": 561,
+        "l4_dyn_com_valid_pct": 55.43,
+        "l4_shared_plate_ratio_pct": 0.0,
+        "l4_friction_util_p99": 0.397,
+        "l4_slip_non_pivot_mps": 0.00483,
+        "l4_penetration_mean_mm": 0.0,
+        "l4_penetration_p99_mm": 0.0,
+        "l4_model_mpmpe_mm": 8.733,
+        "l4_model_flex_ext_diff_mm": 1.963,
+        "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 0.0,
+        "l4_smpl_stance_sole_z_med_mm": 2.78,
+        "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.044,
+        "l4_sparc_com_5s_p5": -2.192,
+        "l4_sparc_swing_count": 4,
+        "l4_sparc_swing_med": -1.622,
+        "l4_sparc_swing_p5": -1.682,
+        "l4_l2_cmd_vx_corr": 1.0,
+        "l4_c3d_ok": true,
+        "l4_video_ok": true,
+        "l4_video_face_blurred": true,
+        "l4_zero_pkl_ok": true
+      },
+      "window5s_grade_counts": {
+        "A": 2
+      },
+      "subtasks": []
+    },
+    {
+      "qc_schema_version": "SPEC-HMB-DQ-v1.0",
+      "episode_index": 4,
+      "episode_name": "P001_C4_M_Walk-slow_EXP007_RUN008_0kg_20261230",
+      "source_run_id": "EXP-007_RUN-008",
+      "action_label": "walk_slow",
+      "duration_s": 10.62,
+      "frames_100hz": 1062,
+      "l4_qc_grade_episode": "A",
+      "l4_train_eligible_full": true,
+      "l4_qc_reasons": "硬件同步[A]: lag=10.0ms, ratio_ok=True | 动力学闭合[A](lrdt.com_pos): com_steady=4.084%, com_all=3.958%, root_steady=4.15%, rz=0.967",
+      "l4_clean_subtask_ratio_pct": null,
+      "l4_clean_window5s_ratio_pct": 94.16,
+      "gate_grades": {
+        "1_engineering_redlines": "S",
+        "2_hardware_sync": "A",
+        "3_force_health": "S",
+        "4_optical_visibility_gaps": "S",
+        "5_quaternion_norm": "S",
+        "6_dynamics_closure": "A",
+        "7_foot_slip_non_pivot": "S",
+        "8_ground_penetration": "S",
+        "9_smpl_conversion": "S",
+        "10_joint_limits_smooth": "S"
+      },
+      "gate_details": {
+        "1_engineering_redlines": {
+          "scope": "episode_required_modalities",
+          "executed": true,
+          "result": "S",
+          "reason": "passed"
+        },
+        "2_hardware_sync": {
+          "scope": "episode",
+          "executed": true,
+          "result": "A",
+          "reason": "lag=10.0ms (integer-frame step 10.0ms), ratio_ok=True"
+        },
+        "3_force_health": {
+          "scope": "episode_force_plates",
+          "executed": true,
+          "result": "S",
+          "reason": "source=lrdt_quality.json capture.boards, drift=not_independently_measured, sat=0, dead=0"
+        },
+        "4_optical_visibility_gaps": {
+          "scope": "episode_rigid_observability_and_sta",
+          "executed": true,
+          "result": "S",
+          "reason": "drop=0.1507%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.106mm, sta_pelvis=3.351mm, sta_limb=4.059mm"
+        },
+        "5_quaternion_norm": {
+          "scope": "episode_skeleton",
+          "executed": true,
+          "result": "S",
+          "reason": "max_norm_err=5.96e-08, flips=0"
+        },
+        "6_dynamics_closure": {
+          "scope": "episode_stance_fz_gt_350n",
+          "executed": true,
+          "result": "A",
+          "reason": "com_field_m [primary] steady=4.084% all=3.958% (n=612); root_proxy steady=4.15% all=3.96%"
+        },
+        "7_foot_slip_non_pivot": {
+          "scope": "episode_non_pivot_mid_stance",
+          "executed": true,
+          "result": "S",
+          "reason": "mean_slip=0.00500m/s"
+        },
+        "8_ground_penetration": {
+          "scope": "episode_feet_3d_plate_surfaces",
+          "executed": true,
+          "result": "S",
+          "reason": "mean=0.000mm, p99=1.304mm (vs 3D plate surfaces + prep floor)"
+        },
+        "9_smpl_conversion": {
+          "scope": "required_modality:smpl",
+          "executed": true,
+          "result": "S",
+          "reason": "mpmpe=8.97mm, flex_diff=1.81mm, betas_frozen=True"
+        },
+        "10_joint_limits_smooth": {
+          "scope": "episode_sparc_and_smpl_joints22",
+          "executed": true,
+          "result": "S",
+          "reason": "knee_limit_viol=0.000%, sparc_swing=-1.64 (n=4), sparc_com_5s=-2.017"
+        }
+      },
+      "metrics": {
+        "l4_strict_rate_ratio_ok": true,
+        "l4_sync_lag_ms": 10.0,
+        "l4_sync_lag_resolution_ms": 10.0,
+        "l4_sync_lag_method": "integer_frame_cross_correlation_no_subframe_interpolation",
+        "l4_sync_corr_xyz": [
+          0.861,
+          0.935,
+          0.934
+        ],
+        "l4_force_noise_med_n": 0.0997,
+        "l4_force_noise_max_n": 0.1061,
+        "l4_force_drift_max_n": null,
+        "l4_force_drift_assessment": "not_independently_measured",
+        "l4_force_health_source": "lrdt_quality.json capture.boards",
+        "l4_force_drift_note": "LRDT freezes and subtracts pre-trial baseline mean; no independent post-tare residual drift measurement is available, so drift is recorded as null and excluded from grading.",
+        "l4_lrdt_quality_sha256": "7aeeda8e6ee145706622f31643a384010269d4965d5d13b8e1c888bb12aebce6",
+        "l4_lrdt_quality_group_counts": {
+          "unknown": 12
+        },
+        "l4_lrdt_vertical_force": {
+          "assessed_ticks": 530,
+          "event_count": 0,
+          "flagged_ticks": 0,
+          "mean_abs_pct_bw": 3.777105604320282,
+          "status": "measured"
+        },
+        "l4_force_input_mode": "processed_plus_lrtsfp2",
+        "l4_c3d_declared_missing_analog_channels": 0,
+        "l4_force_saturation_count": 0,
+        "l4_marker_dropout_pct": 0.1507,
+        "l4_rigid_observable_pct": 100.0,
+        "l4_rigid_underdet_core_s": 0.0,
+        "l4_rigid_underdet_aux_s": 0.0,
+        "l4_rigid_worst_segment": "none",
+        "l4_marker_swap_spike_count": 0,
+        "l4_seg_std_foot_mm": 1.31,
+        "l4_seg_std_pelvis_mm": 3.42,
+        "l4_sta_rigid_max_mm": 1.106,
+        "l4_sta_pelvis_med_mm": 3.351,
+        "l4_sta_pelvis_max_mm": 8.081,
+        "l4_sta_thorax_med_mm": 2.43,
+        "l4_sta_limb_max_mm": 4.059,
+        "l4_sta_worst_pair": "WaistLBack-WaistCBack",
+        "l4_sta_worst_pair_sd_mm": 8.081,
+        "l4_quat_max_norm_err": 6e-08,
+        "l4_quat_sign_flips": 0,
+        "l4_dyn_closure_method": "whole_body_com_6hz_butterworth_fz_gt_350n_abs_az_lt_15",
+        "l4_dyn_closure_primary_source": "lrdt.com_pos",
+        "l4_dyn_closure_steady_err_pct": 4.154,
+        "l4_dyn_closure_all_err_pct": 3.962,
+        "l4_dyn_root_valid_samples": 612,
+        "l4_dyn_root_steady_samples": 421,
+        "l4_dyn_root_valid_pct": 57.63,
+        "l4_dyn_closure_com_steady_err_pct": 4.084,
+        "l4_dyn_closure_com_all_err_pct": 3.958,
+        "l4_dyn_closure_com_corr_z": 0.967,
+        "l4_dyn_com_valid_samples": 612,
+        "l4_dyn_com_valid_pct": 57.63,
+        "l4_shared_plate_ratio_pct": 0.0,
+        "l4_friction_util_p99": 0.349,
+        "l4_slip_non_pivot_mps": 0.005,
+        "l4_penetration_mean_mm": 0.0,
+        "l4_penetration_p99_mm": 1.304,
+        "l4_model_mpmpe_mm": 8.974,
+        "l4_model_flex_ext_diff_mm": 1.814,
+        "l4_model_betas_frozen": true,
+        "l4_smpl_shoe_sole_offset_mm": 0.0,
+        "l4_smpl_stance_sole_z_med_mm": -0.42,
+        "l4_joint_limit_violation_pct": 0.0,
+        "l4_sparc_com_5s_med": -2.017,
+        "l4_sparc_com_5s_p5": -2.194,
+        "l4_sparc_swing_count": 4,
+        "l4_sparc_swing_med": -1.64,
+        "l4_sparc_swing_p5": -1.711,
+        "l4_l2_cmd_vx_corr": 1.0,
+        "l4_c3d_ok": true,
+        "l4_video_ok": true,
+        "l4_video_face_blurred": true,
+        "l4_zero_pkl_ok": true
+      },
+      "window5s_grade_counts": {
+        "A": 2
+      },
+      "subtasks": []
+    }
+  ],
+  "marker_despike": {
+    "schema": "marker-despike-v1",
+    "method": "adaptive per-marker speed ghost detection; exact relabel for simultaneous swaps; reject unpaired ghost samples",
+    "marker_count": 50,
+    "frames": 1062,
+    "sampling_hz": 100.0,
+    "parameters": {
+      "speed_floor_mps": 3.0,
+      "p99_5_multiplier": 2.0,
+      "speed_threshold_rule": "max(speed_floor_mps, p99_5_multiplier * per-marker p99.5 consecutive-valid speed)",
+      "swap_cross_displacement_max_m": 0.02,
+      "swap_interval_rule": "two markers have a simultaneous threshold event and mutual cross-displacement <= max; swapped frames run from the next frame through the next threshold event of either marker",
+      "non_simultaneous_event_rule": "paired enter/return events reject the intervening samples; a lone event is resolved from the recent pre-event trajectory",
+      "missing_policy": "rejected samples become markers_valid=false; no interpolation or synthetic positions",
+      "frame_index_convention": "dataset_frame_* are 0-based frames in the cropped action dataset; aligned_frame_* = dataset frame + frame_offset; source_frame_ids are original mocap frame_ids"
+    },
+    "frame_offset": 631,
+    "events_detected": 0,
+    "label_swap_events": [],
+    "ghost_reject_events": [],
+    "counts": {
+      "pre_clean_threshold_events": 0,
+      "pre_clean_valid_marker_samples": 53020,
+      "post_clean_valid_marker_samples": 53020,
+      "invalidated_marker_samples": 0,
+      "recovered_marker_samples": 0,
+      "ghost_rejected_marker_samples": 0,
+      "changed_marker_samples": 0,
+      "relabelled_marker_samples": 0,
+      "post_clean_threshold_events": 0,
+      "pre_clean_max_speed_mps": 2.8039,
+      "post_clean_max_speed_mps": 2.8039
+    },
+    "post_clean_verified": true,
+    "thresholds_mps": {
+      "LKneeOut": {
+        "p99_5_speed_mps": 1.6058,
+        "threshold_mps": 3.2115,
+        "events": 0
+      },
+      "RToeIn": {
+        "p99_5_speed_mps": 2.5434,
+        "threshold_mps": 5.0869,
+        "events": 0
+      },
+      "LWristOut": {
+        "p99_5_speed_mps": 1.4357,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LToeIn": {
+        "p99_5_speed_mps": 2.0757,
+        "threshold_mps": 4.1513,
+        "events": 0
+      },
+      "LUArmHigh": {
+        "p99_5_speed_mps": 0.9267,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LWristIn": {
+        "p99_5_speed_mps": 1.4137,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LShin": {
+        "p99_5_speed_mps": 1.4601,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LAnkleOut": {
+        "p99_5_speed_mps": 1.9281,
+        "threshold_mps": 3.8562,
+        "events": 0
+      },
+      "LElbowOut": {
+        "p99_5_speed_mps": 0.9663,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LToeOut": {
+        "p99_5_speed_mps": 2.1363,
+        "threshold_mps": 4.2727,
+        "events": 0
+      },
+      "LToeTip": {
+        "p99_5_speed_mps": 2.1805,
+        "threshold_mps": 4.361,
+        "events": 0
+      },
+      "LHandIn": {
+        "p99_5_speed_mps": 1.5889,
+        "threshold_mps": 3.1779,
+        "events": 0
+      },
+      "LShoulderBack": {
+        "p99_5_speed_mps": 0.9083,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "HeadLeft": {
+        "p99_5_speed_mps": 0.8883,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LHeel": {
+        "p99_5_speed_mps": 2.1034,
+        "threshold_mps": 4.2068,
+        "events": 0
+      },
+      "LShoulderTop": {
+        "p99_5_speed_mps": 0.9081,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "HeadTop": {
+        "p99_5_speed_mps": 0.8763,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "WaistLBack": {
+        "p99_5_speed_mps": 0.9376,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LFArm": {
+        "p99_5_speed_mps": 1.1536,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LHandOut": {
+        "p99_5_speed_mps": 1.6637,
+        "threshold_mps": 3.3274,
+        "events": 0
+      },
+      "BackLeft": {
+        "p99_5_speed_mps": 0.9237,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "BackTop": {
+        "p99_5_speed_mps": 0.9063,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "WaistCBack": {
+        "p99_5_speed_mps": 0.9557,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "BackRight": {
+        "p99_5_speed_mps": 0.9098,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RShoulderBack": {
+        "p99_5_speed_mps": 0.9479,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RUArmHigh": {
+        "p99_5_speed_mps": 1.0038,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "WaistRBack": {
+        "p99_5_speed_mps": 0.9452,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RHeel": {
+        "p99_5_speed_mps": 2.7439,
+        "threshold_mps": 5.4878,
+        "events": 0
+      },
+      "RElbowOut": {
+        "p99_5_speed_mps": 1.0754,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LThighFront": {
+        "p99_5_speed_mps": 1.3704,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RShoulderTop": {
+        "p99_5_speed_mps": 0.9374,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RHandOut": {
+        "p99_5_speed_mps": 1.2833,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RWristOut": {
+        "p99_5_speed_mps": 1.1949,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "HeadFront": {
+        "p99_5_speed_mps": 0.8491,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RFArm": {
+        "p99_5_speed_mps": 1.0879,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "HeadRight": {
+        "p99_5_speed_mps": 0.8639,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RWristIn": {
+        "p99_5_speed_mps": 1.1713,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "WaistLFront": {
+        "p99_5_speed_mps": 0.8959,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RKneeOut": {
+        "p99_5_speed_mps": 1.4,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RAnkleOut": {
+        "p99_5_speed_mps": 2.4608,
+        "threshold_mps": 4.9216,
+        "events": 0
+      },
+      "RShin": {
+        "p99_5_speed_mps": 1.5716,
+        "threshold_mps": 3.1433,
+        "events": 0
+      },
+      "ChestTop": {
+        "p99_5_speed_mps": 0.8913,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RToeOut": {
+        "p99_5_speed_mps": 2.567,
+        "threshold_mps": 5.1339,
+        "events": 0
+      },
+      "RThighSide": {
+        "p99_5_speed_mps": 0.9319,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RThighFront": {
+        "p99_5_speed_mps": 1.0037,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RHandIn": {
+        "p99_5_speed_mps": 1.2887,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "WaistRFront": {
+        "p99_5_speed_mps": 0.9462,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "RToeTip": {
+        "p99_5_speed_mps": 2.6009,
+        "threshold_mps": 5.2018,
+        "events": 0
+      },
+      "ChestLow": {
+        "p99_5_speed_mps": 0.8859,
+        "threshold_mps": 3.0,
+        "events": 0
+      },
+      "LThighSide": {
+        "p99_5_speed_mps": 0.9129,
+        "threshold_mps": 3.0,
+        "events": 0
+      }
+    },
+    "input_file": "mocap_100hz.npz",
+    "input_sha256": "a5a75b7a099398e668aea3a91f83c22b07834eab5f560259c4f3e1781edfd27b",
+    "output_file": "mocap_100hz_clean.npz",
+    "crop_aligned_start": 631,
+    "crop_aligned_end_exclusive": 1693,
+    "source": "aligned mocap markers (LRDT-derived in this release)",
+    "applied_before": "step2 raw_50pt packaging, SMPL fit, C3D marker export, and QC Gate4"
+  }
+}

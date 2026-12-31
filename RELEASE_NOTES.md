@@ -1,3 +1,27 @@
+## 2026-12-31 (v1.5) — 3D Complex Terrains (`C4_terrain`: M / V / A), Flat Locomotion Expansion (`+52` Grade-B+ Episodes) & 6-DOF Rigid-Body Observability QC
+
+- **Expanded to 15 Action Groups / 58 Episodes (`218,748` frames @100 Hz, `36.46 min`, `100%` Grade B or above):**
+  - Added **9 new `C4_terrain/` groups (39 Grade-B+ episodes)** covering 3D tilted force-plate arrays: **M-profile** (14 eps: `M_Walk-slow` 5A, `M_Walk-normal` 5A, `M_Walk-fast` 4B; 18 active plates), **V-profile** (14 eps: `V_Walk-slow` 4A, `V_Walk-normal` 5A/1B, `V_Walk-fast` 4B; 17 active plates), and **A-profile** (11 eps: `A_Walk-slow` 1B, `A_Walk-normal` 5B, `A_Walk-fast` 5B; 17 active plates, strictly cropped to on-plate `Fz >= 20 N, pad=0.0 s`).
+  - Appended **13 new `2026-12-30` flat-ground (`F`) Grade-B+ episodes** into `C1_locomotion/P001_F_Walk-{slow,normal,fast}` (now 6 / 5 / 5 episodes respectively) alongside all 6 preserved `2026-12-16` 5-minute runs (19 total `C1_locomotion` episodes), using per-session skin-marker offset calibration with locked `P001` `betas` (`same_subject_betas_frozen = true` across all 15 groups).
+  - Strictly excluded all Grade `C` and `Reject` runs (11 excluded trials + `EXP-016/RUN-002`).
+- **3D Tilted-Plate Geometry & Terrain-Aware SMPL / QC (`lrdt-layout-v2`):**
+  - Preserved per-plate 3D poses (`local_to_world_plates`, `plate_size_m`) and `preparation_areas_flu_m` in `meta/info.json`; upgraded SMPL anti-penetration/contact fitting, G8 ground-penetration checks, and 3D visual verification previews to true tilted plate surfaces.
+  - Upgraded G2/G6 vertical dynamics closure and sync evaluation to operate on full-body on-plate support spans (`Fz >= 0.80 mg`).
+- **Gate 4 Upgraded to 6-DOF Rigid-Body Observability (Non-Interpolated Mocap Standard):**
+  - Replaced single-marker spline-gap heuristics (`l4_max_gap_*`) with 11-cluster anatomical 6-DOF rigid-body observability (`l4_rigid_observable_pct`, `l4_rigid_underdet_core_s`, `l4_rigid_underdet_aux_s`, `l4_rigid_worst_segment`) across all 15 groups.
+- **Full Verification:** All **15/15 groups** pass `verify_dataset.py`, `audit_lrdt_dataset.py`, and `same_subject_betas_frozen = true` (QC distribution: **S=5, A=27, B=26, C=0, Reject=0**; zero `.pkl` weights; root `meta/kineforce_metadata.parquet`, `meta/lrdt_provenance.json`, `meta/lrdt_semantic_audit.json`, and `RELEASE_MANIFEST.json` regenerated).
+
+## 2026-12-31 — Semantic Subtask & Transition-State Labels Disabled
+
+- **Semantic Segmentation & Transition Labels Shielded:** Disabled Stage 2b fine-grained motion semantic segmentation and transition-state labeling (`gait_initiation`, `gait_termination`, `walk_transition_off_plate`, directional turn splits) by default (`l2_num_subtasks = 0`, `l2_labeling_method = "disabled"`, empty 0-row `meta/subtasks.parquet` placeholder). Physical body-frame `l2.cmd_root_vel` and episode-level action labels are preserved.
+- **Verification:** All 6 groups in `BSR-KINEFORCE/C1_locomotion/` refreshed and verified (`verify_dataset.py` + `audit_lrdt_dataset.py` 6/6 PASS).
+
+## 2026-12-30 — Pure LRDT v1.4 FLU Frame & `<SubjectID>_<Terrain>_<Action>` Directory Upgrade
+
+- **Global Coordinate Frame Upgraded to Pure LRDT v1.4 FLU (`+X` forward, `+Y` left, `+Z` up):** Rebuilt all 6 episodes from `lrdt-processed-v1.4` native FLU outputs (markers, 60-bone skeleton, 1000 Hz 40-plate/per-foot 6D wrenches, ground-aligned SMPL, Type-2 C3D, and 3D preview assets).
+- **Subject & Terrain Directory Schema (`P001_<Terrain>_<Action>`):** Migrated subject numbering from `S01` to `P001+` and added terrain code prefix (`F=flat`, `A`, `V`, `M`, `SL=slope`, `ST=stairs`, `U=uneven`) across all sub-action directories, C3D/AMASS filenames, `meta/kineforce_metadata.parquet`, `meta/lrdt_provenance.json`, `README.md`, `README-zh.md`, and `RELEASE_MANIFEST.json`.
+- **Verification:** 6/6 groups pass `verify_dataset.py` and `audit_lrdt_dataset.py` (5 A / 1 B / 0 Reject; zero `.pkl` weights).
+
 ## 2026-12-25 — Unified Native LRDT RFU Coordinate Frame
 
 - **Global Coordinate Frame Unified to RFU (`+X` right, `+Y` forward, `+Z` up):** Removed secondary `RFU -> FLU` rotation in downstream packaging. All LRDT field quantities (total & per-foot 1000 Hz 6D wrenches, CoP, midfoot, whole-body CoM, CoM velocity `lrdt.com_vel_rfu`, and `meta/foot_steps.parquet`) are now preserved verbatim in LRDT's native RFU frame; optical markers, 60-bone skeleton, ground-aligned SMPL, 40-plate Type-2 C3D, and 3D preview assets are co-registered in RFU.

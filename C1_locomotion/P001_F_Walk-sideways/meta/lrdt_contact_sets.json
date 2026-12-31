@@ -1,0 +1,1326 @@
+{
+  "version": "98a10c87c4f7cf319f34881163c14471248853f9baf0b412f440951899d03a35",
+  "format": "lrdt-processed-v1.4",
+  "axes": "FLU",
+  "region_min_normal_n": 15.0,
+  "support_geometry": {
+    "algorithm": "layout-surfaces-v1",
+    "axes": "FLU",
+    "missing_plates": [],
+    "neighbors": [
+      {
+        "a": "192.168.1.11",
+        "angle_deg": 0.0,
+        "b": "192.168.1.12",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.11",
+        "angle_deg": 0.0,
+        "b": "192.168.1.21",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.12",
+        "angle_deg": 0.0,
+        "b": "192.168.1.13",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.12",
+        "angle_deg": 0.0,
+        "b": "192.168.1.22",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.13",
+        "angle_deg": 0.0,
+        "b": "192.168.1.14",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.13",
+        "angle_deg": 0.0,
+        "b": "192.168.1.23",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.14",
+        "angle_deg": 0.0,
+        "b": "192.168.1.24",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.15",
+        "angle_deg": 0.0,
+        "b": "192.168.1.25",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.15",
+        "angle_deg": 0.0,
+        "b": "192.168.1.35",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.21",
+        "angle_deg": 0.0,
+        "b": "192.168.1.22",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.21",
+        "angle_deg": 0.0,
+        "b": "192.168.1.31",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.22",
+        "angle_deg": 0.0,
+        "b": "192.168.1.23",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.22",
+        "angle_deg": 0.0,
+        "b": "192.168.1.32",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.23",
+        "angle_deg": 0.0,
+        "b": "192.168.1.24",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.23",
+        "angle_deg": 0.0,
+        "b": "192.168.1.33",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.24",
+        "angle_deg": 0.0,
+        "b": "192.168.1.34",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.25",
+        "angle_deg": 0.0,
+        "b": "192.168.1.45",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.31",
+        "angle_deg": 0.0,
+        "b": "192.168.1.32",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.31",
+        "angle_deg": 0.0,
+        "b": "192.168.1.41",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.32",
+        "angle_deg": 0.0,
+        "b": "192.168.1.33",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.32",
+        "angle_deg": 0.0,
+        "b": "192.168.1.42",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.33",
+        "angle_deg": 0.0,
+        "b": "192.168.1.34",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.33",
+        "angle_deg": 0.0,
+        "b": "192.168.1.43",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.34",
+        "angle_deg": 0.0,
+        "b": "192.168.1.44",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.35",
+        "angle_deg": 0.0,
+        "b": "192.168.1.41",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.35",
+        "angle_deg": 0.0,
+        "b": "192.168.1.45",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 399.9999999999999,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.41",
+        "angle_deg": 0.0,
+        "b": "192.168.1.42",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.41",
+        "angle_deg": 0.0,
+        "b": "192.168.1.51",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.42",
+        "angle_deg": 0.0,
+        "b": "192.168.1.43",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.42",
+        "angle_deg": 0.0,
+        "b": "192.168.1.52",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.43",
+        "angle_deg": 0.0,
+        "b": "192.168.1.44",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.43",
+        "angle_deg": 0.0,
+        "b": "192.168.1.53",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.44",
+        "angle_deg": 0.0,
+        "b": "192.168.1.54",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.44",
+        "angle_deg": 0.0,
+        "b": "192.168.1.55",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.45",
+        "angle_deg": 0.0,
+        "b": "192.168.1.51",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.51",
+        "angle_deg": 0.0,
+        "b": "192.168.1.52",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.51",
+        "angle_deg": 0.0,
+        "b": "192.168.1.61",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.52",
+        "angle_deg": 0.0,
+        "b": "192.168.1.53",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.52",
+        "angle_deg": 0.0,
+        "b": "192.168.1.62",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.53",
+        "angle_deg": 0.0,
+        "b": "192.168.1.54",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.53",
+        "angle_deg": 0.0,
+        "b": "192.168.1.63",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.54",
+        "angle_deg": 0.0,
+        "b": "192.168.1.64",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.54",
+        "angle_deg": 0.0,
+        "b": "192.168.1.65",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.55",
+        "angle_deg": 0.0,
+        "b": "192.168.1.65",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.55",
+        "angle_deg": 0.0,
+        "b": "192.168.1.75",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.61",
+        "angle_deg": 0.0,
+        "b": "192.168.1.62",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.61",
+        "angle_deg": 0.0,
+        "b": "192.168.1.71",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.62",
+        "angle_deg": 0.0,
+        "b": "192.168.1.63",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.62",
+        "angle_deg": 0.0,
+        "b": "192.168.1.72",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.63",
+        "angle_deg": 0.0,
+        "b": "192.168.1.64",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.63",
+        "angle_deg": 0.0,
+        "b": "192.168.1.73",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.64",
+        "angle_deg": 0.0,
+        "b": "192.168.1.74",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000114,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000114
+      },
+      {
+        "a": "192.168.1.65",
+        "angle_deg": 0.0,
+        "b": "192.168.1.85",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.71",
+        "angle_deg": 0.0,
+        "b": "192.168.1.72",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 399.9999999999999,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.71",
+        "angle_deg": 0.0,
+        "b": "192.168.1.81",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.72",
+        "angle_deg": 0.0,
+        "b": "192.168.1.73",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 399.9999999999999,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.72",
+        "angle_deg": 0.0,
+        "b": "192.168.1.82",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.73",
+        "angle_deg": 0.0,
+        "b": "192.168.1.74",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 399.9999999999999,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.73",
+        "angle_deg": 0.0,
+        "b": "192.168.1.83",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.74",
+        "angle_deg": 0.0,
+        "b": "192.168.1.84",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      },
+      {
+        "a": "192.168.1.75",
+        "angle_deg": 0.0,
+        "b": "192.168.1.85",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 1,
+        "edge_b": 3,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.81",
+        "angle_deg": 0.0,
+        "b": "192.168.1.82",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 4.999999999999943,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 4.999999999999943
+      },
+      {
+        "a": "192.168.1.82",
+        "angle_deg": 0.0,
+        "b": "192.168.1.83",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.000000000000057,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.000000000000057
+      },
+      {
+        "a": "192.168.1.83",
+        "angle_deg": 0.0,
+        "b": "192.168.1.84",
+        "coplanar": true,
+        "corner_distance_mm": 0.0,
+        "edge_a": 0,
+        "edge_b": 2,
+        "gap_mm": 5.0,
+        "overlap_mm": 400.0,
+        "plane_distance_mm": 0.0,
+        "rise_mm": 0.0,
+        "signed_gap_mm": 5.0
+      }
+    ],
+    "preview_only": false,
+    "tolerances": {
+      "max_angle_deg": 0.5,
+      "max_corner_distance_mm": 3.0,
+      "max_edge_angle_deg": 1.0,
+      "max_gap_mm": 25.0,
+      "max_plane_distance_mm": 2.0,
+      "max_step_overhang_ratio": 0.4,
+      "max_step_rise_mm": 300.0,
+      "min_overlap_mm": 30.0,
+      "min_step_overlap_ratio": 0.5
+    },
+    "warnings": []
+  },
+  "support_surfaces": {
+    "S1": {
+      "max_angle_deg": 0.0,
+      "max_corner_distance_mm": 0.0,
+      "max_plane_distance_mm": 0.0,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "plates": [
+        "192.168.1.11",
+        "192.168.1.12",
+        "192.168.1.13",
+        "192.168.1.14",
+        "192.168.1.15",
+        "192.168.1.21",
+        "192.168.1.22",
+        "192.168.1.23",
+        "192.168.1.24",
+        "192.168.1.25",
+        "192.168.1.31",
+        "192.168.1.32",
+        "192.168.1.33",
+        "192.168.1.34",
+        "192.168.1.35",
+        "192.168.1.41",
+        "192.168.1.42",
+        "192.168.1.43",
+        "192.168.1.44",
+        "192.168.1.45",
+        "192.168.1.51",
+        "192.168.1.52",
+        "192.168.1.53",
+        "192.168.1.54",
+        "192.168.1.55",
+        "192.168.1.61",
+        "192.168.1.62",
+        "192.168.1.63",
+        "192.168.1.64",
+        "192.168.1.65",
+        "192.168.1.71",
+        "192.168.1.72",
+        "192.168.1.73",
+        "192.168.1.74",
+        "192.168.1.75",
+        "192.168.1.81",
+        "192.168.1.82",
+        "192.168.1.83",
+        "192.168.1.84",
+        "192.168.1.85"
+      ],
+      "point_m": [
+        -1.415,
+        0.61,
+        0.0
+      ],
+      "reference_ip": "192.168.1.11"
+    }
+  },
+  "contact_sets": {
+    "1": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.21"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "10": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.62"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "11": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.52"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "12": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.42"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "13": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.32"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "14": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.22"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "15": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.12"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "16": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.13"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "17": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.23"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "18": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.33"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "19": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.43"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "2": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.31"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "20": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.53"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "21": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.63"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "22": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.73"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "23": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.83"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "24": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.84"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "25": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.74"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "26": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.64"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "27": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.54"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "28": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.44"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "29": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.34"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "3": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.41"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "30": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.24"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "31": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.14"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "32": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.11"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "33": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.13",
+            "192.168.1.14"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "34": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.23",
+            "192.168.1.24"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "4": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.51"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "5": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.61"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "6": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.71"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "7": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.81"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "8": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.82"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    },
+    "9": {
+      "regions": [
+        {
+          "plates": [
+            "192.168.1.72"
+          ],
+          "surface_id": "S1"
+        }
+      ]
+    }
+  }
+}

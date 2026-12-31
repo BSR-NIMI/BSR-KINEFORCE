@@ -1,599 +1,2500 @@
 {
   "dataset_name": "BSR-KINEFORCE",
-  "coordinate_system": "RFU (+X right, +Y forward, +Z up; LRDT native field frame)",
-  "generated_at_utc": "2026-12-25T02:49:34.047060+00:00",
-  "total_files": 118,
-  "total_bytes": 2767836593,
+  "coordinate_system": "FLU",
+  "lrdt_format": "lrdt-processed-v1.4",
+  "generated_at_utc": "2026-12-31T10:41:02Z",
+  "total_files": 498,
+  "total_bytes": 3283747316,
   "files": [
     {
-      "path": "assets/bsr-logo.png",
-      "bytes": 624891,
-      "sha256": "67558bad5a52b6b0659b2716de4537ec086d34f18dd54f6127f48c1b5a4bb7ed"
+      "path": "C1_locomotion/P001_F_Turn-in-place/QC_REPORT-zh.md",
+      "size_bytes": 10051,
+      "sha256": "6a13963b47dd2ac9b5dc19848b9c3cadf70f0cb7aba687d64c2da17ab05f959a"
     },
     {
-      "path": "assets/C1_walk_normal_smpl_50pt_grf_preview.gif",
-      "bytes": 11604715,
-      "sha256": "dbdc295540d36cc0ce5ab8423e95ccb4cd008b15efbb206106954d026291f2f8"
+      "path": "C1_locomotion/P001_F_Turn-in-place/QC_REPORT.md",
+      "size_bytes": 10033,
+      "sha256": "2f7d61e4687a140dec1b36beffbce7d6cced753718e2bde13060fd22e0bac0c1"
     },
     {
-      "path": "assets/C1_walk_normal_verification_keyframes.png",
-      "bytes": 512624,
-      "sha256": "ee0b2d515df1e8337094f7291d694ecb681f52640ce2d481355a85442f2a32d4"
+      "path": "C1_locomotion/P001_F_Turn-in-place/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11710087,
+      "sha256": "5c6ca4b3302248250a097ffd78cfb9f2d4958e849e980104e47bec9fcdcc00d8"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11257205,
-      "sha256": "10a33c43b86cbd0eee4aec21b404dab925e1f515a1d9a543085e7b0ae43aa26b"
+      "path": "C1_locomotion/P001_F_Turn-in-place/assets/verification_keyframes.png",
+      "size_bytes": 515254,
+      "sha256": "9530acc90d7e5812e25c564f042e34498cd690c1f22eb69bbdf8471bc6098a22"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/assets/verification_keyframes.png",
-      "bytes": 514939,
-      "sha256": "c03ad7e08deb6584c6b9272cc89cce23292564bdcf66910dea3ef42cb96a86ef"
+      "path": "C1_locomotion/P001_F_Turn-in-place/data_c3d/P001_C1_F_Turn-in-place_RUN006_0kg_20261216.c3d",
+      "size_bytes": 312728064,
+      "sha256": "c2d2b30a8bfdf8a0869ec9a4a041740a3a33beafdb0ae3723c3b31ccf36d63f2"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/data_c3d/S01_C1_turn_in_place_RUN006_0kg_20261216.c3d",
-      "bytes": 312728064,
-      "sha256": "03f944e9d71a5f1a8a6b59408f3ab8db9dc508d559805a0f809cc00ebf5f80b7"
+      "path": "C1_locomotion/P001_F_Turn-in-place/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 73613256,
+      "sha256": "b781e8595a7cd88fba52339f62776dfa4c1ac6c8fb658015262d9a56c722ed0e"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 74447810,
-      "sha256": "95e9570fc711976ab844f86d23326bdb2d615b83fe20c35c70dd4e5dba37f4c0"
+      "path": "C1_locomotion/P001_F_Turn-in-place/data_smpl/amass_npz/P001_C1_F_Turn-in-place_RUN006_0kg_20261216.npz",
+      "size_bytes": 4523786,
+      "sha256": "d31191933485f27b275a3e204eee8282169bedc2c3e5492f97e58b0a49ba69b1"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/data_smpl/amass_npz/S01_C1_turn_in_place_RUN006_0kg_20261216.npz",
-      "bytes": 4530563,
-      "sha256": "86b2d547509d57ef0bab9a7c580a77962072bcbd5d76c62f4d9d2b95ce975540"
+      "path": "C1_locomotion/P001_F_Turn-in-place/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14397338,
+      "sha256": "a44930a63c7f329977c0da6480456628695d75839c58861a4f72ab77feb95490"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14425919,
-      "sha256": "f51bfd1fa0e89fd7667b4cbd6e213b9c7656d93437db393d8807d6f8f9e11137"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/episodes.parquet",
+      "size_bytes": 32548,
+      "sha256": "a0dd0f121a9859d09db1e0ce03386b253f7430dc320a056d2446c0edf437846f"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/episodes.parquet",
-      "bytes": 32522,
-      "sha256": "51c386768a3aa032995a29bb25b3bc4dbc1f7cd42cae2ed7a18f054d93344e3b"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/foot_steps.parquet",
+      "size_bytes": 43786,
+      "sha256": "c306abd010f319a770479d1c113883f0b259899ece89f1dfd3b629e7587f2f9b"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/foot_steps.parquet",
-      "bytes": 43891,
-      "sha256": "0ee614d26e5163bc41dd42fda67f98055d4899cf46faa568344dc84881b12dc3"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/info.json",
+      "size_bytes": 58998,
+      "sha256": "01264c258f1fa2f469df998b5f32bc93b3c93173df6efb60fb2e5e6de269c322"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/info.json",
-      "bytes": 55368,
-      "sha256": "027873843b133188dda28dd2e80ca873298bec10cc48acc0547385f89d4a0a9b"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 7581,
+      "sha256": "bca1b90980b106e552cbf04f15a54de8c186540c29f7b987a43b6a63df9dda2c"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/lrdt_auto_labels.parquet",
-      "bytes": 7585,
-      "sha256": "bda8101ef286924ed0e8699702e40b2e2adaad02894a9cc72bd02686d5817b4e"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/lrdt_contact_sets.json",
+      "size_bytes": 26657,
+      "sha256": "bf24081abe2aa56496b615bb1b0bad2dd3109aa7d46b8a412ac59ba587644fbb"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/marker_despike.json",
-      "bytes": 7374,
-      "sha256": "204719c08bc2a4b347f77d863350ca2476a4c8540737a8989e9e79f2625d512a"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/marker_despike.json",
+      "size_bytes": 7374,
+      "sha256": "c9c4556b8f9f5dd0597424a08f1e162b9bf1a24d31eae3f1cb516119b8453e82"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/qc_report.json",
-      "bytes": 105236,
-      "sha256": "23124bff3c12b1068c7e89837118bc36beee870cb787f2630f268c81330038a7"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/qc_report.json",
+      "size_bytes": 15475,
+      "sha256": "a7e23940e4512cfb317465a59e7f388be8468de4214ba0bf9fa03abe45165cf1"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/stats.json",
-      "bytes": 10000,
-      "sha256": "abb339fa672d38396bdcb297c0b00a394b7526f2d0af9296a3b8feeeea005a8e"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/stats.json",
+      "size_bytes": 10003,
+      "sha256": "bb3d1e95677ada2f0ae3233004a96c251137e4d90fafe709c91417c6715d2a5f"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/subtasks.parquet",
-      "bytes": 10571,
-      "sha256": "460c57e7ef03f08519ca7b69723ec917f591065910bc66b3448bb05c67645d30"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/meta/tasks.parquet",
-      "bytes": 1930,
-      "sha256": "0b9eaf277b0e5b36c0356c7d454f9106c2d6867f2c4d3798bef18f0f8d1a318a"
+      "path": "C1_locomotion/P001_F_Turn-in-place/meta/tasks.parquet",
+      "size_bytes": 1686,
+      "sha256": "4e13849fcb4dc80d34925f26e8f945888e2cff22a6f91085641d8d484168f944"
     },
     {
-      "path": "C1_locomotion/S01_turn_in_place/QC_REPORT-zh.md",
-      "bytes": 9983,
-      "sha256": "9b2f113020922758b20189544c743a28ac6f8ce5826698b42d37fa10f5337aab"
-    },
-    {
-      "path": "C1_locomotion/S01_turn_in_place/QC_REPORT.md",
-      "bytes": 10023,
-      "sha256": "dae8c5e970ebdb2a3b31d12aaaf10114f0ddc605b87e80e88f8167781516e8e7"
-    },
-    {
-      "path": "C1_locomotion/S01_turn_in_place/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 38351513,
+      "path": "C1_locomotion/P001_F_Turn-in-place/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 38351513,
       "sha256": "1b5ea50986aa9e3f210cba268aeda0b409183831ec2c2a02ba44f85765f8cb21"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11717915,
-      "sha256": "b1ace4d75f4e971ee7acffe5a90ef8f3b3eb2f7fdefbe2d68a13a19e699a1b59"
+      "path": "C1_locomotion/P001_F_Walk-backward/QC_REPORT-zh.md",
+      "size_bytes": 10052,
+      "sha256": "2dfc39aa0210c39681efd64dba37a37bb5f5cc676b30ac719a5775c315ba3cde"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/assets/verification_keyframes.png",
-      "bytes": 524312,
-      "sha256": "be68d52cda787e8b9c7cb3bd885900f7673f5b81483ac2efd1a75f5a0ff5f0e3"
+      "path": "C1_locomotion/P001_F_Walk-backward/QC_REPORT.md",
+      "size_bytes": 10034,
+      "sha256": "db9c0393c815719acd2c14c22bf3c002b54daa5275b2da64ca119caf79c8f6ae"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/data_c3d/S01_C1_walk_backward_RUN004_0kg_20261216.c3d",
-      "bytes": 317106688,
-      "sha256": "519f06b7f51241beb1b7ad335c84e709a4a3dd9d2be15c51aeb346c944394376"
+      "path": "C1_locomotion/P001_F_Walk-backward/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11759756,
+      "sha256": "8c617c79be14f27b3f39c397fca19a624cb420862884ae10ea44cbdee0ba6e56"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 73049722,
-      "sha256": "789994e4f30e33fb97ac1aa9e5f4709094f903dcc3b237b8df5fe0045f1acb72"
+      "path": "C1_locomotion/P001_F_Walk-backward/assets/verification_keyframes.png",
+      "size_bytes": 532973,
+      "sha256": "9dd6eb3985ed7342fd86217e6bc69f222610c2f4205692c679d9e0116c09eb2a"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/data_smpl/amass_npz/S01_C1_walk_backward_RUN004_0kg_20261216.npz",
-      "bytes": 4487096,
-      "sha256": "23be4a33bd9b59ed23eb9d368394fd96b1d5e67af9d2e1e65688e38f36d48ab2"
+      "path": "C1_locomotion/P001_F_Walk-backward/data_c3d/P001_C1_F_Walk-backward_RUN004_0kg_20261216.c3d",
+      "size_bytes": 317106688,
+      "sha256": "55b882d4480b6077e06d943a1d83a881e7575e6054b17b8153bb7704be450431"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14401932,
-      "sha256": "50fe482f672b71de023de31a9a57567a4a53fdd84c547f178b41046bb4835204"
+      "path": "C1_locomotion/P001_F_Walk-backward/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 72195156,
+      "sha256": "01024c878084c57b99fa5453dd1411c72276c5cc8a9c5fd6bfee704031d55f1e"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/episodes.parquet",
-      "bytes": 32526,
-      "sha256": "e2430adfa4d6583e46fd616deb91762f6a636d1f94ba9022d57650c0ff34a5a1"
+      "path": "C1_locomotion/P001_F_Walk-backward/data_smpl/amass_npz/P001_C1_F_Walk-backward_RUN004_0kg_20261216.npz",
+      "size_bytes": 4484227,
+      "sha256": "1b56fd4ff8be7e8ef45e85cfb7e0140094a377f20825262932eb374072044211"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/foot_steps.parquet",
-      "bytes": 99159,
-      "sha256": "b419140a571cc68ce97210d264cf975ee432d3c838a42401f1a16ebbda4cf4f2"
+      "path": "C1_locomotion/P001_F_Walk-backward/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14388095,
+      "sha256": "f0744a6f5f17290dfbb93690feadd17a97c0a84f6417e7e093f587f8b5dcd63f"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/info.json",
-      "bytes": 55370,
-      "sha256": "f3e1a655e4df4b8ec0487b3b3cf2b19b94cfac4ca416f6d12d90219c3399aff7"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/episodes.parquet",
+      "size_bytes": 32548,
+      "sha256": "f33b6f57a514f32fc2aa01ddb3ce0953ab9198ea96ed6843d192fb076464b81b"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/lrdt_auto_labels.parquet",
-      "bytes": 7892,
-      "sha256": "f89abc8bd049eb05e158d50697440a80b25646a317927f267c1e60f5e0bba4e4"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/foot_steps.parquet",
+      "size_bytes": 98309,
+      "sha256": "2c225e65445992c81dd73f013994c0657e63823e38af80224a7086d32888e3e1"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/marker_despike.json",
-      "bytes": 7432,
-      "sha256": "92ea8fac5deb91196b087f08be475458f3009da36a96104e71a35e4ee3e99828"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/info.json",
+      "size_bytes": 59000,
+      "sha256": "7ba9b78401b4c471573c6fb0b71750684fced6b5a462733519e48b559b9ebfa6"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/qc_report.json",
-      "bytes": 110342,
-      "sha256": "faaa180d947758ba331736c8b5dcde515df056845b90666827f8cbd91419f66a"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 7894,
+      "sha256": "f36be47ff285f2058d3e6603fef271c5ac20d5504766c8a9342dbb4a9f9d7491"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/stats.json",
-      "bytes": 10005,
-      "sha256": "5325e837f42eb7f65aa3e71c6dc8c4ff2a56eb3b015a3e56a64e8974f62dcd15"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/lrdt_contact_sets.json",
+      "size_bytes": 36188,
+      "sha256": "266b5b3fb2f74efcec7dd23fe66d16c929925d88adff3ff20320f7ed683f7948"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/subtasks.parquet",
-      "bytes": 11789,
-      "sha256": "ba6b4067ea92fafe37c864793c9461ade6dd31da586413f0ece4a8331e27e33e"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/marker_despike.json",
+      "size_bytes": 7432,
+      "sha256": "347bf25546c0081596240b5e577ca7d6844343fa498e0557468790dac4290309"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/meta/tasks.parquet",
-      "bytes": 1900,
-      "sha256": "adfacf22150940c1d8f02229c7403c6a76163a05d6d56701f708b359529df293"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/qc_report.json",
+      "size_bytes": 15605,
+      "sha256": "dac84167d24a0796302524fe53d844d9e879f7bf9ddb054b24fc7ca85f91fc28"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/QC_REPORT-zh.md",
-      "bytes": 9980,
-      "sha256": "9604a9d3cd2b5f4f667826612b144298d5e22dcdab294d90938bfad26f77eedd"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/stats.json",
+      "size_bytes": 10005,
+      "sha256": "c1916bb7056bed7d581af5c66370a4ee166ad67aa48bafeca8c19d8ac91efd2c"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/QC_REPORT.md",
-      "bytes": 10020,
-      "sha256": "758526974125687627659da32d18f7e70f567bf5ef98bc400c64798423135e71"
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
     },
     {
-      "path": "C1_locomotion/S01_walk_backward/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 42345341,
+      "path": "C1_locomotion/P001_F_Walk-backward/meta/tasks.parquet",
+      "size_bytes": 1701,
+      "sha256": "d66d6b5b8243ba30c238a067d2b24085cb18a88d515976e4a2385705c56e0c83"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-backward/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 42345341,
       "sha256": "46137340adfcad4eb08daa60116f0c00474b8d76a48122964eb7c6ad38e91832"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11634541,
-      "sha256": "9bf73432bdeb70ac13a5203161cc7a65addd1b679aedf84d937e878dc5b75625"
+      "path": "C1_locomotion/P001_F_Walk-fast/QC_REPORT-zh.md",
+      "size_bytes": 18684,
+      "sha256": "804b05f34ff5b72bfbb420bec0977fa6d9207228344366486531d990514ae0f2"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/assets/verification_keyframes.png",
-      "bytes": 524418,
-      "sha256": "0946d6d43d2565f6eee6f25608d66390abd8d049648938623a380626c66de1ba"
+      "path": "C1_locomotion/P001_F_Walk-fast/QC_REPORT.md",
+      "size_bytes": 18765,
+      "sha256": "b9800624ce3f6dbe75d4dc000b85809874b5229111ef6105a0b360c78927cca1"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/data_c3d/S01_C1_walk_fast_RUN003_0kg_20261216.c3d",
-      "bytes": 321497600,
-      "sha256": "09289bda1f37a1a3419720c4e3045fdf645ecd36657ad4391b3500e0b4cab289"
+      "path": "C1_locomotion/P001_F_Walk-fast/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11488838,
+      "sha256": "7f7a49188fe966e93e84b7fd45de00a9913994d279b785dbc46bb7a232c0958b"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 74015546,
-      "sha256": "8a9c7e8f2c3536f9420e36209549f11c9e4a45ba9cb20cb748cc6ec175c12f47"
+      "path": "C1_locomotion/P001_F_Walk-fast/assets/verification_keyframes.png",
+      "size_bytes": 534223,
+      "sha256": "796bdb8d94772e7b6693ff5d489822b96bdb7f70a06e23919972e8fac2da71a2"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/data_smpl/amass_npz/S01_C1_walk_fast_RUN003_0kg_20261216.npz",
-      "bytes": 4535708,
-      "sha256": "74a9cf1b9bfa932466d8b631833c06cb18ba4f8609c8d13bbcc6b2bd494fe582"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_c3d/P001_C1_F_Walk-fast_EXP019_RUN001_0kg_20261230.c3d",
+      "size_bytes": 5861888,
+      "sha256": "ebf6aaba003cb63551402eb0996521de678d62fc442950fc1937936c16fc5091"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14563576,
-      "sha256": "49a079e81337d826fac2d310f3611233adabb559198e83c084bffd69cfc00b7e"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_c3d/P001_C1_F_Walk-fast_EXP019_RUN003_0kg_20261230.c3d",
+      "size_bytes": 5881856,
+      "sha256": "eac0dd3f6c5638f48b6eda6cd78db083fc8a2904ce5ae14447f563af35b7327c"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/episodes.parquet",
-      "bytes": 32479,
-      "sha256": "5afe2013cef0208ec18964f3baf3d0f6014488676f2e214d1cd8b7fcf412b936"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_c3d/P001_C1_F_Walk-fast_EXP019_RUN004_0kg_20261230.c3d",
+      "size_bytes": 5942784,
+      "sha256": "847ffc7033f42e57a65c896b0ec806cd4616a926f07317dfb665da1843ba4d79"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/foot_steps.parquet",
-      "bytes": 106121,
-      "sha256": "8cfd24574e0cf68dff48aa3ad47c0f716b8a322c427e97d23165d83015775197"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_c3d/P001_C1_F_Walk-fast_EXP019_RUN005_0kg_20261230.c3d",
+      "size_bytes": 5922816,
+      "sha256": "027e9df0922f98f258d9fe70677823643b4755d53c45f735f19658816a34ea23"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/info.json",
-      "bytes": 55356,
-      "sha256": "84bd6c96a84e278d3bb7511db1ffbb0e37c6192e75bec229488cd07552a2c01f"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_c3d/P001_C1_F_Walk-fast_RUN003_0kg_20261216.c3d",
+      "size_bytes": 321497600,
+      "sha256": "c74a0dc3359bc0ee6ca7a3ef691cd72838149eb40922461cf5d9174b9ef78fe3"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/lrdt_auto_labels.parquet",
-      "bytes": 9099,
-      "sha256": "54398c4e2ff9046cb8d15883ef3c44ea4c4bc5fc38702bc95e73b4e4f763235a"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 72974640,
+      "sha256": "7ccaebd19b9fdcc2cf53645c8d3f8dc84435e24ba74fc5bd6a71bed560934f1e"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/marker_despike.json",
-      "bytes": 7442,
-      "sha256": "1e3f3e5528318a1f5681d8ebd50c65a1919010417b14e45c2307987904db516c"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 1723968,
+      "sha256": "8b7ab387229cb71c3815cb016dd7483a79b56b55847d78ea4e477f330c785593"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/qc_report.json",
-      "bytes": 136473,
-      "sha256": "a2240900aa9a91931862d05fc5486fd8529e7a7ce45e42b297709def69eac743"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 1733826,
+      "sha256": "0d47a42ed22e87d228c77ec1d69c1c979fab2a85337efe11e41def0f7e9d78ce"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/stats.json",
-      "bytes": 10024,
-      "sha256": "9069dddf42c1c150d7292a6e00066d72be9d253c0fa419c6b31947f98264d9ef"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 1748293,
+      "sha256": "bfaf51444017bdb389b5b41b3cd1c5a5ea91065b7f4173a38569993d2686ac23"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/subtasks.parquet",
-      "bytes": 13168,
-      "sha256": "fadb5f84f8fe5bf31c5e91495e1f1de74d695cceca947ea18553d78dadbd79e7"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 1737632,
+      "sha256": "e28f67de07cf9a4628746a2bf1a119479d0ff4985a95d4e0579bf90d8807b68f"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/meta/tasks.parquet",
-      "bytes": 1860,
-      "sha256": "1899efc052359110d929390e26147e0680390f3378a01bb40b57c623753fa30d"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/amass_npz/P001_C1_F_Walk-fast_EXP019_RUN001_0kg_20261230.npz",
+      "size_bytes": 86692,
+      "sha256": "b79254396f026c1455a26c74b98718caa4820af8fb3163ce0c4344c9bf1e72ea"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/QC_REPORT-zh.md",
-      "bytes": 9964,
-      "sha256": "801fb4dbaf26dd3161d7fbd0cd32c671bd74cd28ed4165ac5982b91c763a5932"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/amass_npz/P001_C1_F_Walk-fast_EXP019_RUN003_0kg_20261230.npz",
+      "size_bytes": 86979,
+      "sha256": "eeb39c4c33194e472f5ccad45e2059ba89e58530db8e5e803cf58dd725edba1c"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/QC_REPORT.md",
-      "bytes": 10004,
-      "sha256": "cda1c870f8f88fbc59ee19439781b2a17e9e7b698fff2a2472190d7fa3fc31a3"
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/amass_npz/P001_C1_F_Walk-fast_EXP019_RUN004_0kg_20261230.npz",
+      "size_bytes": 87808,
+      "sha256": "b69fdfa236f7bef5f86f514e526dd7ceb1bf946b1057f41aed975a8e5af55785"
     },
     {
-      "path": "C1_locomotion/S01_walk_fast/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 43028907,
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/amass_npz/P001_C1_F_Walk-fast_EXP019_RUN005_0kg_20261230.npz",
+      "size_bytes": 87423,
+      "sha256": "60c14fc1ed8748e21669bc50334876364a1978056710938689533b3732270622"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/amass_npz/P001_C1_F_Walk-fast_RUN003_0kg_20261216.npz",
+      "size_bytes": 4532905,
+      "sha256": "285e254ae516f05256eed81da90d3ccd24459b1c2fa8831b8b516150bcb828be"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14546318,
+      "sha256": "fc15384320a6b5aef2f1e6a5b94737047e52ab37678ab0ee3b895a72610cacc6"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 343536,
+      "sha256": "431c44dc1fa663649118a10e8239edd9188cf38316e8e5572ad54c85cf09ee7b"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 345170,
+      "sha256": "41818fe11b0c3f2fe9a8719aeb8032a753b58da212702fe267ef735b8c35fbb9"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 348425,
+      "sha256": "a5444a7bf47d000ddc7848726ac5ae68a637129f83cebfee2b42c54bdc081f49"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 346923,
+      "sha256": "00c9050da161ac9f4bb90951a272fc428efb678689f3c1b7d0b5a8c84ccc1771"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/episodes.parquet",
+      "size_bytes": 35638,
+      "sha256": "d7db2c0f1086a24e99db69ed58ee865aa5f023dcdc48b80a1d939597d5182694"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/foot_steps.parquet",
+      "size_bytes": 108157,
+      "sha256": "ef4928a11887c53a52cb57e6219ad55c8bf4b6a90a62148b558304fc2f438886"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/info.json",
+      "size_bytes": 62441,
+      "sha256": "81d6b286af7857eb6bbdc3ade475d09f3fd3f6ca987b9d1897bdf4e33c20f3ae"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 10278,
+      "sha256": "e2f29c89710aea9c9238e2a5356730580c6784ffcbcf467cc1659d8cf3ce06b3"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/marker_despike.json",
+      "size_bytes": 7442,
+      "sha256": "e397b3f9dad43bee7d6bdf90c634eb0f26634f6acc52b64873dd93af0f87518a"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/qc_report.json",
+      "size_bytes": 42789,
+      "sha256": "86b61cee46dcd72512a0dca76a599b3282cd2b8ffc68cdb060a327bfbd906ce4"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/stats.json",
+      "size_bytes": 10006,
+      "sha256": "c2168814abe56b5a315c5e812858ba8ab005cdfed76f05c81f7fdeefe482fdef"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/meta/tasks.parquet",
+      "size_bytes": 1661,
+      "sha256": "f985ea1650004940c8e0e806198656c5cbcfe6aea887f06cf757bf9916de2444"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 43028907,
       "sha256": "51e98e62da0ebc4a7615542dc6c1eb788110c473ee9eca2b13d6bded40d0f7df"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11604715,
-      "sha256": "dbdc295540d36cc0ce5ab8423e95ccb4cd008b15efbb206106954d026291f2f8"
+      "path": "C1_locomotion/P001_F_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 873384,
+      "sha256": "88d931b54a38eb8feeaeff679a69339f2aa7f6eb5f90bcf8cab7dd8ba217506c"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/assets/verification_keyframes.png",
-      "bytes": 512624,
-      "sha256": "ee0b2d515df1e8337094f7291d694ecb681f52640ce2d481355a85442f2a32d4"
+      "path": "C1_locomotion/P001_F_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 884428,
+      "sha256": "bdf4a5d990157e3673acf91eeb921fd1322da4243fb6a43e31adbad54ad6d156"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/data_c3d/S01_C1_walk_normal_RUN002_0kg_20261216.c3d",
-      "bytes": 310802432,
-      "sha256": "90ab7536ed8a1b3783ba360759cc4bcd2c68d02b77ca87adb85c144455456310"
+      "path": "C1_locomotion/P001_F_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 869658,
+      "sha256": "a695f19c2cb30561d498fddda88605944f4505c303e8ac3cc5c9984a4507a093"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 71985640,
-      "sha256": "11b75fcb1aa3979c3c4d1133297d97db735f0984952483d097100c71d5bfacc3"
+      "path": "C1_locomotion/P001_F_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 861503,
+      "sha256": "cc8544b8210fab62c3abf954d7cbbec14295881c34d4b8a9a5422dbec778dd6e"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/data_smpl/amass_npz/S01_C1_walk_normal_RUN002_0kg_20261216.npz",
-      "bytes": 4402939,
-      "sha256": "307ebf1b076dfdffe7f495c38e957d894df75d58fe30e7e071f35e1352e70d09"
+      "path": "C1_locomotion/P001_F_Walk-normal/QC_REPORT-zh.md",
+      "size_bytes": 19418,
+      "sha256": "8fbe2a2804c7e05d0938a8b516cd35ec0fcf2d9964f5db28ff39476bafebd3cf"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14167901,
-      "sha256": "3986d2a9853dacf4a836f90adb378263757d2de2d31a38d1168254f4196074aa"
+      "path": "C1_locomotion/P001_F_Walk-normal/QC_REPORT.md",
+      "size_bytes": 19498,
+      "sha256": "945acd045556ce2a23db180bc3085ee524b9247cea8c894f35d1fa8dcb9aee8c"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/episodes.parquet",
-      "bytes": 32506,
-      "sha256": "977e5d5e174885ef147221d298cead4677bd25e486525ed1f6f6db70475818c8"
+      "path": "C1_locomotion/P001_F_Walk-normal/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11383697,
+      "sha256": "88d9691bcb97269c739721ba0a4898ac79c2b70e61ba1025570c3190518377e4"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/foot_steps.parquet",
-      "bytes": 91258,
-      "sha256": "ea8241ed8c62fd87d724fba3892a2a559701623ca3448f92ee5b9774df94045c"
+      "path": "C1_locomotion/P001_F_Walk-normal/assets/verification_keyframes.png",
+      "size_bytes": 529666,
+      "sha256": "3117ebd856d2288f3347e87f7486a175a52077f4c6c39aa6c3b06335c6c3eaa1"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/info.json",
-      "bytes": 55366,
-      "sha256": "abdc9eabc78b575a78a241673e982afe4431141aa4f17c41f9b3f31745c8679d"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_c3d/P001_C1_F_Walk-normal_EXP018_RUN002_0kg_20261230.c3d",
+      "size_bytes": 7954432,
+      "sha256": "670ebc7ff86fde43e65209ac55de3eebe4870a139df63f8bac8b153301839447"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/lrdt_auto_labels.parquet",
-      "bytes": 7604,
-      "sha256": "9340d06e60514c335ed379653a5f18a1ad24610bd109556a7e0de774b5722d93"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_c3d/P001_C1_F_Walk-normal_EXP018_RUN003_0kg_20261230.c3d",
+      "size_bytes": 7832576,
+      "sha256": "88fd468d626923464a96bc03c9c92fc894272c7f6fa8ae726887374f2dd94424"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/marker_despike.json",
-      "bytes": 8017,
-      "sha256": "9891bc5bf17d40e874d344abe78b12261a253a3e95189e33b77847a12e146823"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_c3d/P001_C1_F_Walk-normal_EXP018_RUN005_0kg_20261230.c3d",
+      "size_bytes": 7995392,
+      "sha256": "c53d70d1ff0349f3bf60c80a35ed62a82e915af194f8531c3a977c68b94632ec"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/qc_report.json",
-      "bytes": 108982,
-      "sha256": "8b18472ee36fa427f97ea2d67aad152b80ab5795fd91a79ffd1d2e98fec328c6"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_c3d/P001_C1_F_Walk-normal_EXP018_RUN007_0kg_20261230.c3d",
+      "size_bytes": 7954432,
+      "sha256": "8af0db0aa11c8ed3d47ced7721733c5eb89f4ad3e0bb72050889f1c733220820"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/stats.json",
-      "bytes": 10019,
-      "sha256": "acea8c7373e8cc37b4080b050c7b88506439f195f793076ffbaf9d2124483896"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_c3d/P001_C1_F_Walk-normal_RUN002_0kg_20261216.c3d",
+      "size_bytes": 310802432,
+      "sha256": "4370d3c4d480cccbbe6a0a1ff98872b53e8160496a2abb069dce70aed3967205"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/subtasks.parquet",
-      "bytes": 11360,
-      "sha256": "9501658fa28c7ce0aa60ef544c2d621370c135dd44ea1376c30de857a24ac26f"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 70996942,
+      "sha256": "5e10756aa0bbdc221f9fed1ca39219926cdd4e2eee4d54dce823eb1858abaf0d"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/meta/tasks.parquet",
-      "bytes": 1910,
-      "sha256": "c36e303e96100d53140c39c58996f7dad512cada6d847ce574f9d5df429cafec"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 2442041,
+      "sha256": "5c2ec822934ace7de282dc7e230b442eaa58b6cd942c7b2454bb3a0230778788"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/QC_REPORT-zh.md",
-      "bytes": 10236,
-      "sha256": "5cd78e5a5ce15e1cfddd01edb3e8a6f539ff5b5ccfca2dcdcba5aeac2211cf9b"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 2406647,
+      "sha256": "563515a9db03a55393c3bd770c8d2c2e99e0872552f688437020e2c245c60036"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/QC_REPORT.md",
-      "bytes": 10278,
-      "sha256": "ac17092b67e06eeead578e43fdbbbb0b2553f997a2d04ae2d6fcf6e1cb3201ea"
+      "path": "C1_locomotion/P001_F_Walk-normal/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 2453700,
+      "sha256": "29eb7541cd3dbe55ca3cae9d634b44e5ed78d120f240e5be36fe5f2eb80bd6d2"
     },
     {
-      "path": "C1_locomotion/S01_walk_normal/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 40738368,
+      "path": "C1_locomotion/P001_F_Walk-normal/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 2443802,
+      "sha256": "76a1c589bb156b8426ff142e5511c8a15c4a661cba9d002f813b0fe6dc3ebea5"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/amass_npz/P001_C1_F_Walk-normal_EXP018_RUN002_0kg_20261230.npz",
+      "size_bytes": 116831,
+      "sha256": "0f9109e639887ebb526a8e038532d1f09a81fe7333abd23204c8dcfd9b8554fa"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/amass_npz/P001_C1_F_Walk-normal_EXP018_RUN003_0kg_20261230.npz",
+      "size_bytes": 115229,
+      "sha256": "4fee54c67ca0b822614f2c943018452b4a2d7e9ad907a2d4abf236e24b086f65"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/amass_npz/P001_C1_F_Walk-normal_EXP018_RUN005_0kg_20261230.npz",
+      "size_bytes": 117461,
+      "sha256": "1bd7a3bf92ff19a24df297ec2d3044cfe42c7c639c93d0a04dac5fcfe9c8485c"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/amass_npz/P001_C1_F_Walk-normal_EXP018_RUN007_0kg_20261230.npz",
+      "size_bytes": 116935,
+      "sha256": "88a1592dddf0c7353a194045a8190b9fe7d59c843e9901d66f7d7c54c1048949"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/amass_npz/P001_C1_F_Walk-normal_RUN002_0kg_20261216.npz",
+      "size_bytes": 4399142,
+      "sha256": "fef02c8e6fd737a7c74365501e128679d312cef707d717bb2232d61b812030bb"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14157011,
+      "sha256": "175d2ae76ec8c73feedd50c0e8411494c4bc19d42bf3b421be1a4680496fc27f"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 465225,
+      "sha256": "639544cec67573e12984c411a2cc6c7ef0f40e702ea6ae94278fdf1240ace08d"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 458181,
+      "sha256": "d0a8ab864e0615c7caea1274be8a4d0cd85e2505ad1272591e9e66794b09dcf1"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 467601,
+      "sha256": "37464340da5f8e9df5a1c6eb54884d491c613e2c5ea814e254503bb5ea4f7769"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 466050,
+      "sha256": "828ab22832e4b3d3793e56c3cf6d089673bfbccadd4d1b5ed1a602348b7cda95"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/episodes.parquet",
+      "size_bytes": 36086,
+      "sha256": "0c6bfc270c0755fe738f9a79631e26df82fd0cf3f4ed8a143bbf5413bddf33f6"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/foot_steps.parquet",
+      "size_bytes": 94416,
+      "sha256": "c141251e1b17b2215135207c6908f616331274b01ce6f68cb82441d1138dfa57"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/info.json",
+      "size_bytes": 62446,
+      "sha256": "9caaa80b2e08e89bb3648d4eab8645d4c41009436c710d3923758ba673936125"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 9018,
+      "sha256": "89dc1e1a7c1a7e336b3adc1809f3dcf0e730f5fd0315fa8ab8cbf24c3a8e8499"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/marker_despike.json",
+      "size_bytes": 8017,
+      "sha256": "3fcf5a79fe4f924fa91e9da77240982ee9a83ae6b01dac5590c9322d8d028b61"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/qc_report.json",
+      "size_bytes": 44017,
+      "sha256": "1696a7f57d1e7db7831a744bd607a42275ad0e4088f5945aecdbd19ed4b625e8"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/stats.json",
+      "size_bytes": 10024,
+      "sha256": "9294a2e459a6aaf2da3d589f601c07cd6ce03de237838eb0db51823bcbffcfba"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/meta/tasks.parquet",
+      "size_bytes": 1681,
+      "sha256": "f5677c08e0bf340d8013b39f8a55b6ddec81cec310fe1afc41b4b15bba2a19c8"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 40738368,
       "sha256": "b9f26e32924f9be37e62cbffc6e2c9eaf5ed6a763c16fdd5aca67c87f9f02c2d"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11718517,
-      "sha256": "8be07b60624d1217686d11bd9fa9d33fa8a5693d4d1ddc60ca5dfd6e9bd89d46"
+      "path": "C1_locomotion/P001_F_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1166416,
+      "sha256": "f77ce6b4d2ee09ef1a0531983ef04ab548ef932d25c39b69fb36c626fe14d381"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/assets/verification_keyframes.png",
-      "bytes": 530419,
-      "sha256": "4479eaabbbd7ec8a05da13a31a12a380a8735e5daf3229ef5e5ec5cf428d93a3"
+      "path": "C1_locomotion/P001_F_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1156696,
+      "sha256": "6a45c0b4a052aef6fd7d1c57edf584b2a9ee85796e29ca83d0f65a8128f4b106"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/data_c3d/S01_C1_walk_sideways_RUN005_0kg_20261216.c3d",
-      "bytes": 312115712,
-      "sha256": "63e362498af51a1b9379940ef9e56e85767ca3e2b9162a3838ff1c07c3421b61"
+      "path": "C1_locomotion/P001_F_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1167830,
+      "sha256": "1be2420b90e3bc3fb5a7045c5b48b48015dd34df0f38daf92dcd5f6ccfa9f44e"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 72510686,
-      "sha256": "951015127d17c774f050144b8b11a9243ce729a5d9cb2d2c8c3d7600ae8f8570"
+      "path": "C1_locomotion/P001_F_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 1167530,
+      "sha256": "cddd238014178992319f800de3d473b39d914e14429b3b9b0794ed27bbaf6a36"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/data_smpl/amass_npz/S01_C1_walk_sideways_RUN005_0kg_20261216.npz",
-      "bytes": 4446765,
-      "sha256": "6fb336d1996cb4292c5f7b7214a97b998afcc0cc2444bab729573d04c52b37e3"
+      "path": "C1_locomotion/P001_F_Walk-sideways/QC_REPORT-zh.md",
+      "size_bytes": 10547,
+      "sha256": "b4ea43c000394a8f92d0e93c7584283d4e4198cfd8f52239415b4cf8661515e8"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14191699,
-      "sha256": "c5c01c202eba99d38650882bf6bfd213ca400b007f6c438e8e6cf86dde9ee79d"
+      "path": "C1_locomotion/P001_F_Walk-sideways/QC_REPORT.md",
+      "size_bytes": 10510,
+      "sha256": "ddf5b9fa7fd895cb491eec358222d361fd86b59a4a5a9589fbecb862bc8d83ed"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/episodes.parquet",
-      "bytes": 32526,
-      "sha256": "f8972b3bbaa57dbad00f8a7030b977e9206bb06f553a935bcd3dc8ab1b36a93c"
+      "path": "C1_locomotion/P001_F_Walk-sideways/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 10882941,
+      "sha256": "0007deaf4483fedecce8b208c279194a359706e9cfc281501895ad6c278c15cf"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/foot_steps.parquet",
-      "bytes": 102508,
-      "sha256": "648792b1be2e81b3a198ccaa9806ca2b15b8fe640e92b13c03c257cb00fd5811"
+      "path": "C1_locomotion/P001_F_Walk-sideways/assets/verification_keyframes.png",
+      "size_bytes": 546416,
+      "sha256": "f6789e47baa6421353e84f86b1e9bb484090e869a695ba9aa85fdbab2cb6c9a8"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/info.json",
-      "bytes": 55365,
-      "sha256": "a1c69ac4ccf1f93993da0c0cecec85d6a25d067c3d65bf1ff902b012372daa04"
+      "path": "C1_locomotion/P001_F_Walk-sideways/data_c3d/P001_C1_F_Walk-sideways_RUN005_0kg_20261216.c3d",
+      "size_bytes": 312115712,
+      "sha256": "653e3437b26c6ff9d5ef63fb16b94cbff3a53851aaab80bb14a0598f3371b85d"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/lrdt_auto_labels.parquet",
-      "bytes": 7851,
-      "sha256": "945057bcf477f12843101f81b019ac5a3353c06b87ff72a928a807250a2ee694"
+      "path": "C1_locomotion/P001_F_Walk-sideways/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 71974618,
+      "sha256": "9b211053c36707798ea72d9ab70d15e655aa4755a43678060fdd7dee61c619fe"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/marker_despike.json",
-      "bytes": 8649,
-      "sha256": "eccb6ccd77fd21f2a60133c287ec6e2c58643893d3b6b1381139f8395e89fa1d"
+      "path": "C1_locomotion/P001_F_Walk-sideways/data_smpl/amass_npz/P001_C1_F_Walk-sideways_RUN005_0kg_20261216.npz",
+      "size_bytes": 4444452,
+      "sha256": "c037c1e9e2d61a8e661c6a0c9cd8b412c94bda29498f3d2e289196d7f0ea44cd"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/qc_report.json",
-      "bytes": 18083,
-      "sha256": "ca4e7667485bb9d884bd76270bb44df03c6b995db055d676d92b21d5e8551399"
+      "path": "C1_locomotion/P001_F_Walk-sideways/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14205938,
+      "sha256": "6c490a53616c97097d8288520b244646f9e6b2f61a3450cc89e501ab7b36a082"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/stats.json",
-      "bytes": 9996,
-      "sha256": "2aac96227ee33e45f48dd1fe0a2ad5319bea00f7fefb56e31dde2116d80aa12b"
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/episodes.parquet",
+      "size_bytes": 32548,
+      "sha256": "56d9cc51bef897501c5b4579ac245d02afdf6cd3759fff24164ce2f0bdb7d6fa"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/subtasks.parquet",
-      "bytes": 5352,
-      "sha256": "9a7a015512372544875f25cff4eb7b1fab5b1c2cf6e2b3779fbcf7e986695d31"
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/foot_steps.parquet",
+      "size_bytes": 101678,
+      "sha256": "499d8d427b0146a0126adb0d1f0d1ede8f31cd51e3ffc262f36d0d3ed6d1d114"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/meta/tasks.parquet",
-      "bytes": 1900,
-      "sha256": "b0fbbbc394436d6da9ab2dfcf2bb9375f4de04cb5e072ed4e4fe1e5641baa0de"
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/info.json",
+      "size_bytes": 58995,
+      "sha256": "da9abd54c2bef5ad2a62f6cf0d7e9c253501a3e0c0ee2b778216aeecda3e705d"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/QC_REPORT-zh.md",
-      "bytes": 10477,
-      "sha256": "1ee4c7faf28944282a91af2f2982e7e52e8c59e23a255823b0e404fb29a69a45"
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 7840,
+      "sha256": "45d891382f89c6c06bfdf9f49c6ea72863a9ba68eb61f1dceed667e62ab5064c"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/QC_REPORT.md",
-      "bytes": 10498,
-      "sha256": "aa69674a50e4eef3a41239f1a445083e790c26bc39b4b757134282552bf20f56"
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/lrdt_contact_sets.json",
+      "size_bytes": 30341,
+      "sha256": "e4c93a34d846c5dee53c7ceda6e818e2db7ba9ceaac2612c28faa92f7a349856"
     },
     {
-      "path": "C1_locomotion/S01_walk_sideways/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 36745153,
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/marker_despike.json",
+      "size_bytes": 8649,
+      "sha256": "cc168d3c88c6febcc3b15c193ddf4671854b84806b3ca7910b5d94ba82616ee6"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/qc_report.json",
+      "size_bytes": 16702,
+      "sha256": "4608986245b16871eba52cd1d0c51e41519cfeb8c639062d70161fc7386df4eb"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/stats.json",
+      "size_bytes": 9975,
+      "sha256": "a838a6378fa6bc49bec7313ded153e55a2edf71e3d69f23e32cc6e0cc9b066e1"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-sideways/meta/tasks.parquet",
+      "size_bytes": 1721,
+      "sha256": "1c22a9b221b45afb4d8af5e9dbf810bf2b85fc312120f4fe478b3fb1ab84ad7e"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-sideways/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 36745153,
       "sha256": "c627fd27241031647ea3e8ae4058bc4356dcb33259cadf775a5bc0f2a0da4159"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/assets/smpl_50pt_grf_preview.gif",
-      "bytes": 11224105,
-      "sha256": "cf68524a7e36abaf583a86eb7e2bc7d2584b5a16d86da1f838024e0f64e6aceb"
+      "path": "C1_locomotion/P001_F_Walk-slow/QC_REPORT-zh.md",
+      "size_bytes": 20864,
+      "sha256": "33bb4466c3121cbc579957b6f118241c57320f9a33b6380451870e75ca74af1b"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/assets/verification_keyframes.png",
-      "bytes": 506354,
-      "sha256": "0890df1b82a64a6e223524a170a83035e11f3e8aa9eb33b5f1da240c0ed7c28c"
+      "path": "C1_locomotion/P001_F_Walk-slow/QC_REPORT.md",
+      "size_bytes": 20972,
+      "sha256": "8df7b366d137eb324f89bf0042f90195a9f3967016b233a47354409532ec08a2"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/data_c3d/S01_C1_walk_slow_RUN001_0kg_20261216.c3d",
-      "bytes": 311589376,
-      "sha256": "c415ef03e9214c5022b148565cae1517c184fbb028d45a5fb35a5045425dec3f"
+      "path": "C1_locomotion/P001_F_Walk-slow/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11439810,
+      "sha256": "dcba77879c7d1e7bc592acbd2020b0e8848594191472346e307133e33a63ed1f"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/data_raw_50pt/chunk-000/file-000.parquet",
-      "bytes": 72236838,
-      "sha256": "919e644021a5ded57801da48c939bef0855ba538fc834fd0e70c29d4114088bd"
+      "path": "C1_locomotion/P001_F_Walk-slow/assets/verification_keyframes.png",
+      "size_bytes": 513500,
+      "sha256": "ac5490c527bdc5ec3e8dbf6e5089a8561d98964e1dd6f64e5db9f36ce0f3b1e2"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/data_smpl/amass_npz/S01_C1_walk_slow_RUN001_0kg_20261216.npz",
-      "bytes": 4426193,
-      "sha256": "e8620aac485addb6f3064b01a2cad3597ad7c347684af9ac12defbbabe3d3251"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_EXP017_RUN010_0kg_20261230.c3d",
+      "size_bytes": 11734016,
+      "sha256": "fa9440bfee17f6528e0cdd11c7ca1bc516213c1c5511a2933943de41ec94a66d"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/data_smpl/chunk-000/file-000.parquet",
-      "bytes": 14200243,
-      "sha256": "ca80d4702de2510c9a61b7404871d276a082c805d181e2dc0324de039d4c8646"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_EXP017_RUN011_0kg_20261230.c3d",
+      "size_bytes": 11714048,
+      "sha256": "fb4ece7f4480608317816f0e80706aa1279dafed5945cf15df79d7e87c6a9541"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/episodes.parquet",
-      "bytes": 32732,
-      "sha256": "cd1b3f70e763d890090d4d932e0424d3036fd8366ee87bc34326cd7fe433d07e"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_EXP017_RUN012_0kg_20261230.c3d",
+      "size_bytes": 11937280,
+      "sha256": "5e718d4717bea97006deecb88115192a6160e2fc313988c420ba0c6b2af7348c"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/foot_steps.parquet",
-      "bytes": 78540,
-      "sha256": "0be81301c46a82927145ef2f26ad21a350bed68f825339ae8286de7b6a5adcc8"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_EXP017_RUN013_0kg_20261230.c3d",
+      "size_bytes": 12404736,
+      "sha256": "5141020b0ca1e4bda6a10532a2e4918fa1bde466800c37abdd65958ce74c363c"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/info.json",
-      "bytes": 55362,
-      "sha256": "3108edeefb09ffa065edf746d12fa3efa8d697e6f53ce35fa235800f98b366f5"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_EXP017_RUN014_0kg_20261230.c3d",
+      "size_bytes": 12262400,
+      "sha256": "607eeb8ecde74dafb7c96df1b7d506ff01300441f56cf88e774d2c6bf1d4a59a"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/lrdt_auto_labels.parquet",
-      "bytes": 6606,
-      "sha256": "7049ecd30ccbc2c806d0300064a8e3ef65dd0cdbc0a9891b8363f839698945b5"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_c3d/P001_C1_F_Walk-slow_RUN001_0kg_20261216.c3d",
+      "size_bytes": 311589376,
+      "sha256": "57a5ab82b5d45b5eef0a0d58f5f1d7b3615d8a20df6c178d14537a7462fbb0aa"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/marker_despike.json",
-      "bytes": 7387,
-      "sha256": "b4446e4a1ca8f1bf28aa849dae8ea1e14c4e0b985f8e7bdc2118b77098d7332c"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 71325407,
+      "sha256": "dd3f7945df4e8ad1122643f07045108ec3b9604743512b5c1295bd89db6ce7a4"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/qc_report.json",
-      "bytes": 79756,
-      "sha256": "bbfe6b97d5e842c9734bdc46166bf45bb53b400c990beff4039bc86d9aa04549"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 3741175,
+      "sha256": "5d8f57bf66936882c894de99b516809c0ed9cd93301e7de2b0ae2319ab1c7955"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/stats.json",
-      "bytes": 10000,
-      "sha256": "bbd22116150034e31835c04a3539949e2903cc1b0fede8d586bacc4a6ecc28b5"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 3736019,
+      "sha256": "1b34d002d096b4712bd1c1620a722dff639db433914c63193ffea7099e020e2b"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/subtasks.parquet",
-      "bytes": 9563,
-      "sha256": "5dc0de0dd6222cc00bc84ddd3302398ccca6e1e0871e53d45ce5b3b5dab6a97a"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 3820435,
+      "sha256": "bd3f556aba4e2caf2cab7ebcf9f8a6d447264ac525946a676ff54868b40c0d6c"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/meta/tasks.parquet",
-      "bytes": 1860,
-      "sha256": "66c15450e507ea1243143fc301903204f608c52cf4a9a5a97f4c4011e464c220"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 3976869,
+      "sha256": "5b4b6d050b291e8f1de60a6ce133390d750287ddb39c33fb4c0d07ba29fc5de8"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/QC_REPORT-zh.md",
-      "bytes": 10052,
-      "sha256": "7f6e7ca98382d71f12764a440321a1fa47b6bcb433e24b26b1727b7fa81cd909"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_raw_50pt/chunk-000/file-005.parquet",
+      "size_bytes": 3915709,
+      "sha256": "c891ff6001f151cced55bebf0afc59e54878dfa56a05a4ff261ecfc9b32b9e76"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/QC_REPORT.md",
-      "bytes": 10093,
-      "sha256": "cd3d652bb13e0d1a90162c87388539cd59d7228049dfc977a62ffdfe48ec77da"
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_EXP017_RUN010_0kg_20261230.npz",
+      "size_bytes": 172183,
+      "sha256": "abe61c5c532b9abd235c7bad6156d2c3d8d6f979d21bf950129e84fc0ec0f999"
     },
     {
-      "path": "C1_locomotion/S01_walk_slow/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
-      "bytes": 42672846,
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_EXP017_RUN011_0kg_20261230.npz",
+      "size_bytes": 172077,
+      "sha256": "58c345899ddbc6dd2dbf66c789e80203941efcdcc7c6939ae699f9653d0bfedf"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_EXP017_RUN012_0kg_20261230.npz",
+      "size_bytes": 175302,
+      "sha256": "ba91a1c817f3cd969646378d22f8a51030c4a2189d1ff9744c489e5395f8f9b8"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_EXP017_RUN013_0kg_20261230.npz",
+      "size_bytes": 182006,
+      "sha256": "4d72352a898137b159e58f804b2faac024c4c89887ccb33ea70d6b99a4931153"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_EXP017_RUN014_0kg_20261230.npz",
+      "size_bytes": 179611,
+      "sha256": "122b7ff3ac83e48adc4f6e43e6843b19f38fb6f19d0d1dd4c15cbdf04008e488"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/amass_npz/P001_C1_F_Walk-slow_RUN001_0kg_20261216.npz",
+      "size_bytes": 4424977,
+      "sha256": "cb35861c3d097f46c7e3c8afe344f06f4dd1dbe985bf01d7905f32ff43ebfd23"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 14192196,
+      "sha256": "ecf0eab14db10c0bba01939270e317f444ba65e393a9747475e445d20eaedccc"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 701069,
+      "sha256": "009392fd37bb31e0a74dec0e3154663d367bfc689e58d5d2bc3c5829aefc3e00"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 700476,
+      "sha256": "e4767e71f91e2a434bbec41704bcce236824de548ccec1632c534e70c6565f8e"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 713512,
+      "sha256": "2c53e5f49f53c388aa23f6889837e04bf02740f1974dc88fbcbb55d7584c3a55"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 740855,
+      "sha256": "47e546298a47979b625ac6e01151f066cbc1b5a41bcc7fe1f0c10a490b569f4f"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/data_smpl/chunk-000/file-005.parquet",
+      "size_bytes": 731958,
+      "sha256": "0f2dfacf3e529c38108f6f58d6fd7b4aef73d49e4e2352923661132cacae9ac0"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/episodes.parquet",
+      "size_bytes": 36325,
+      "sha256": "5b949fb807e39bbb52b30d2cecf00b15568c3da3bd8bb88e21e47bd5b58f7aa4"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/foot_steps.parquet",
+      "size_bytes": 84566,
+      "sha256": "4e666f7326a6617056b865ad5bd1eff3182713bb840216f0dc1cbde7fc2a4054"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/info.json",
+      "size_bytes": 63321,
+      "sha256": "77dc6a310a8ef14a6cc8a3b4ffe7b1f69c8bedf0e2fe5fbd29ebfb182e2ac734"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 8256,
+      "sha256": "871f3e956f5878609ff50519d9125cc27e4b56e0a2271b1d9d31cd947ef07d89"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/marker_despike.json",
+      "size_bytes": 7387,
+      "sha256": "e460037c4d60d6548b63c1736738b18a8a6d39817f15acb08234a1d93d089410"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/qc_report.json",
+      "size_bytes": 49788,
+      "sha256": "7246b89803e72001250961b8ea6a42a9fe90a480a4045d3d25a24391e9f86729"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/stats.json",
+      "size_bytes": 10008,
+      "sha256": "dcfcd749b5876724b451937e754d3f4bbb4c11200ee4b2a0ae1385bcfdf98c87"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/meta/tasks.parquet",
+      "size_bytes": 1661,
+      "sha256": "dfd03dcbf1cba41dc637d423a6f8629d30b33ca5a5a544fb2ccce7a97bf8434f"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 42672846,
       "sha256": "dee743262789dfc596a24d26af5c1abb58817feda54c281e8f19225c57af6104"
     },
     {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1604196,
+      "sha256": "7362a26d8bebef65b59deb5c28f57e6b6ae50c689033f145b293bdffaa2753c6"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1692629,
+      "sha256": "57e1f1b8a44d102515a8b6299b88450353a507b70ee3d8b7ca749c7bc31b080a"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1741321,
+      "sha256": "1576c1b1ed16ec0c046d40db9f292d426f431fb814f75c8b03f65c018efa9020"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 1769593,
+      "sha256": "f9762ba1df6732ca7d0ab0313aebd8065b110dd3a5ce7ccf562ba0f3e8e0c461"
+    },
+    {
+      "path": "C1_locomotion/P001_F_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-005.mp4",
+      "size_bytes": 1756882,
+      "sha256": "d413ac46117b05cf392738bc8913daf9359ed434f440751d631e66da2080fda3"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/QC_REPORT-zh.md",
+      "size_bytes": 20487,
+      "sha256": "d81cf2a9ac7ff00fc14f6bef6704f1e8c37d06069d9d0d14d5268b229337d2cc"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/QC_REPORT.md",
+      "size_bytes": 20582,
+      "sha256": "9dff4d09747a882849900ef7cfa55707f522725f18544aac7c15b7e9b73a8447"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 4175279,
+      "sha256": "98fa7baabf56816245a51cdb8494d629b09ee279121ca16d8276ebcdafe38a3c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/assets/verification_keyframes.png",
+      "size_bytes": 484713,
+      "sha256": "ae7eed21431c7f7d1a3a3721db2c29c6e4f0c1fa0ae0e00546f18a76d37d0efa"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN001_0kg_20261230.c3d",
+      "size_bytes": 1079296,
+      "sha256": "c2d6e4b72e83d84d1448300a9d1cd3e202aa882230ce690bbbe3145c07c0b22c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN003_0kg_20261230.c3d",
+      "size_bytes": 864768,
+      "sha256": "6e70e0a24a3669fb9fc2a81377a3d365ef6df09d29a6cd0d2e6024815a097638"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN004_0kg_20261230.c3d",
+      "size_bytes": 932864,
+      "sha256": "0a19abc4f55f4b62e4007252720d1584ee3e981c9b09fa740b6d4c176255818f"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN005_0kg_20261230.c3d",
+      "size_bytes": 932864,
+      "sha256": "d33cce970fd77739c65ea73d6f85bf567fb06666d2f5ea11a56993666adb60d0"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN006_0kg_20261230.c3d",
+      "size_bytes": 972288,
+      "sha256": "323ab356eeb3c4640fb2a1fc4ac96da2e01a60235a49cd89d2fcbea1ff5251f4"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 735773,
+      "sha256": "055687242bf67645466d9df1c20a6106ef83b74785009e750c3524defd32a3e5"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 591699,
+      "sha256": "76ca1068228377ad7c35f28d7cfe80397ad3007c0f0eefc4854cf27cb8a6eb17"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 636855,
+      "sha256": "d154cf869a79d13dbdc5865c605aefb0b7542f3658c9c9d6b9e5a2c6804993bb"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 636490,
+      "sha256": "9002949d28636a1db326321affac0eb679f7a5a5bf1af3c3142fdae18665e39e"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 663894,
+      "sha256": "b6bf135663ec070521213339533a9060616f052eeefd4f7c2452b9d6d4753f51"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN001_0kg_20261230.npz",
+      "size_bytes": 40317,
+      "sha256": "a87e0baa0bae7e26756a3b878dabfe318fe88c73ea33783867e556f59c6dd2fd"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN003_0kg_20261230.npz",
+      "size_bytes": 33814,
+      "sha256": "4c1bf4bd5e737c43db79a6849a7e8b482c87c98217e9c0a9bde05c98de76d16d"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN004_0kg_20261230.npz",
+      "size_bytes": 35835,
+      "sha256": "55da9bad0be80b6035d2bf145d4d682032358e04f1f3122caa467c15db52da14"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN005_0kg_20261230.npz",
+      "size_bytes": 35885,
+      "sha256": "df6127f3a97af15279b988f8171b4fabdd1831f845173656031f75f147c6d1cc"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN006_0kg_20261230.npz",
+      "size_bytes": 36946,
+      "sha256": "33590dc0032c5416158451f2c9fd9e32520eb87726f94b53b50162d7fb74b271"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 136936,
+      "sha256": "24f1c311e2388f238d62839a408eee8f9e09ad5e416cc26e84c57a93ce70aabc"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 112014,
+      "sha256": "b7a443280c356f0300210822974dc631ffacc000d7f8d7bbfbdbd2258d6be2d6"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 119856,
+      "sha256": "39083fde900e591a24addbec04832286c1af93d686fa824242acbc3565e49453"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 119778,
+      "sha256": "6563b0649f205ab04c6d18152c3becf21d31a8a8f29db3f9bc3e020454450186"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 124170,
+      "sha256": "8ca58ddd22ea6db364aae0d8fb6dac95f8bf3eedf5ca5414d3ee10a58b5bdaa5"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/episodes.parquet",
+      "size_bytes": 37011,
+      "sha256": "aa774713969eb83f54160fd8c6f78d9d5c5719752715332196cc01ef2397517c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/foot_steps.parquet",
+      "size_bytes": 16001,
+      "sha256": "1f4bb1cbfa70d652f8a267bc48c1b4d94bdd3b17d9cebc6ca9eda984d65dbb8e"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/info.json",
+      "size_bytes": 68335,
+      "sha256": "a5adf7926ad8c2a61b43604f65a1219c6a46197f57e8a76023d9285ddaa798ee"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5345,
+      "sha256": "88929061b07a8cab12a95917157b66fff25a4a45b85d8ab77214146f9375985c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/marker_despike.json",
+      "size_bytes": 7486,
+      "sha256": "9db8427204b32efc074fd21de002f7851a26bf56e81f27423e06053c212ff1fb"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/qc_report.json",
+      "size_bytes": 44198,
+      "sha256": "c3bc812558441b1d092d84b792e1b6aa9488e4600440fd95aba55069d94fea6b"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/stats.json",
+      "size_bytes": 9987,
+      "sha256": "5df3576041d5596aa4b5cf19839c41f40e4377613387180780543c7d051c334b"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "784a4d1401706f8cd266d5409b0527a981cf2d2f072092f9709ac95b885eb33e"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 371710,
+      "sha256": "3737269424754c75149f9e2626cddf31560c6d3b7a8059ddb69186f42eab10dc"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 283350,
+      "sha256": "94b67012edead04a9635ccc41f3e5ad2582db8c08b9f50bad27f613e4c611752"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 288816,
+      "sha256": "076980eeae50153b70f4eade1b43b887104567fd49ca597fd7e68f4f8d10e6c3"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 290878,
+      "sha256": "e131eeea181c7d6da8fb2a5f0c4874d0aac24ed614ce7eb25e205c97d0891622"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 293766,
+      "sha256": "ca43b3497d87b28cd98fd3e8c457c78fe48d9d2962d64d8032f6e281998a6f01"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/QC_REPORT-zh.md",
+      "size_bytes": 20276,
+      "sha256": "06b9cacf1aeef3f27bc3c0b2066ea774611067275b87b8a2c75045cff6b254d8"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/QC_REPORT.md",
+      "size_bytes": 20391,
+      "sha256": "005dd2ba4a3e9172e8959caa04aa148546ff020aebea2a8cfa8a96dec0ad1d19"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 6670301,
+      "sha256": "656f6a3c8e11dd33fe5bb042f450b75916425316153e135257bd24150572d406"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/assets/verification_keyframes.png",
+      "size_bytes": 491530,
+      "sha256": "7cbff6c0dd77b17d38ff59b928e2b4d590333aac587ec6d042bdf192285a3b6b"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN002_0kg_20261230.c3d",
+      "size_bytes": 1762816,
+      "sha256": "c98d4ad15626877f15cc9047af3dd7b672c93d9583fc7ed2d1c0508e7214bd11"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN003_0kg_20261230.c3d",
+      "size_bytes": 1713664,
+      "sha256": "d4ff166500024b2bde24287fc139965f1ed4b4ed75554ede9a2919e4ac4736c3"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN005_0kg_20261230.c3d",
+      "size_bytes": 1743360,
+      "sha256": "77964768d9ee5c4e05787a0f4def8e6bffabc82c26a49762c0e4993e9c4aa3b8"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN006_0kg_20261230.c3d",
+      "size_bytes": 1762816,
+      "sha256": "ad6e7186409804897c8749d9a5497c126acfc18fe24f04957a9df496aecbf819"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN007_0kg_20261230.c3d",
+      "size_bytes": 1743360,
+      "sha256": "2de31db6aaca57399cb5e87fabb2f40e5e43844bd02fc290d153561f50e13108"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 1196974,
+      "sha256": "ae11755328766b3d47d1b480f015cc98d5a0d9bf4ef5a9b9c45d17644e2fe0b8"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 1166602,
+      "sha256": "4ced7e21d60660a341a30545c7a643ddecba25eda816ff1b846647fb9f43c89d"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 1189100,
+      "sha256": "300bfe16cb77341f848ebbea60ce1089dddcd1418747f0db47f9cf8cbd99c561"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 1194870,
+      "sha256": "322cf5a5be1a3218137420ae1d3e4ed1acf1e46dbae482a67e6a851ac2612f10"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 1186299,
+      "sha256": "b7be611903f86fb55280e961c30489e9f72fa7dee59f1e2ad86f6681c9961ea7"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN002_0kg_20261230.npz",
+      "size_bytes": 60722,
+      "sha256": "ca77db88c85c95144979d1f233b787617be5401a93e66015d1ccdf3b9d2a6c30"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN003_0kg_20261230.npz",
+      "size_bytes": 59334,
+      "sha256": "73d3649fc0a2be64f7b419065b83c9dae12132c8f8c1a9e6befbbf5ee1647b59"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN005_0kg_20261230.npz",
+      "size_bytes": 60285,
+      "sha256": "2fc3adc7afcec79d34faf054dbcaefe18e86999c81e4b34c8d60bd0b314a83df"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN006_0kg_20261230.npz",
+      "size_bytes": 60890,
+      "sha256": "b6ba19fd1331ff0e4efea82c3400b7d98852b15d7924664309be9a1efd1cfffa"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN007_0kg_20261230.npz",
+      "size_bytes": 60210,
+      "sha256": "7839c1b0cac315f98a32daa6b0a569159923e5fbfa16b9eba6e338a84ec452ac"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 219528,
+      "sha256": "977c3c73da9d23496400a30366d265b229b17c92c735bf297f9aba6093ccbfeb"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 213838,
+      "sha256": "08da775c099236bba120691566e94e4eacd6dedd1c7d3076ea457e9b5368c904"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 217427,
+      "sha256": "4ea0b774bc4230960da247d872c21356f42e57f94bb1009327c668f29dfaa697"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 219688,
+      "sha256": "1710fb9d1ba124c054e7efbdfb9fe5d59e39ca1d0cab0420b42e826b6c57fb57"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 217309,
+      "sha256": "f68d6d10f102a1fb613032f4ed72937a0508d5dbf9d305610d71e96290279c69"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/episodes.parquet",
+      "size_bytes": 36860,
+      "sha256": "0a60bd90fb4ee1380d1f8a68de6648c34d41cfd9220421d40e4048aa16ea363b"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/foot_steps.parquet",
+      "size_bytes": 17836,
+      "sha256": "8c79f3740a8a445cd147cef4c5696984a0ac3723d8143ada64a39e19db95bdd4"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/info.json",
+      "size_bytes": 68342,
+      "sha256": "383816916b3aa609422867d604f1efe0e45114a6a2477fb630ed6c4e69c5d9cf"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5419,
+      "sha256": "4335193b93867dc1252d79966be7b3eedf1b5a0c59e2da17d60d1a3fc9ea0bee"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/marker_despike.json",
+      "size_bytes": 7435,
+      "sha256": "338d079f77913b72fc4c90cfec9988658be8c6790e52440f227ad88c81f8ab43"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/qc_report.json",
+      "size_bytes": 44212,
+      "sha256": "e793d913f902b419f66e9c364d695bbb13482724782b1e69e784d8bbb1c71c1e"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/stats.json",
+      "size_bytes": 9993,
+      "sha256": "84364346d275123c30756ded6ace628663c470104e9f4ce9c551a86716b93bae"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/meta/tasks.parquet",
+      "size_bytes": 1731,
+      "sha256": "9303ed32ffe0bd38eaed4552cb7f34a9b21e7d00f3094642b1f5f16281802ca3"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 513876,
+      "sha256": "57b7a94a40a342020b204b789a63841d2e8af397cf7dc809b2adfa399d8a62ed"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 552201,
+      "sha256": "18e66e1c2f3909830e6d48766fc09c9bd77a9a6d8659520f2b40b2d4e5c1358f"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 564500,
+      "sha256": "e8868c8d20ac541a1f189cf32062cc77ed8f584fc0b8a884ee3a5f75c446b530"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 562385,
+      "sha256": "1b209fd7957c9c300b74f5a6d5f973697d052ac245014b49d8427fb4954c5c27"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 469409,
+      "sha256": "ac13dea48db722aa36a08b57b1aa028272eef80bef48b120ca10aeb8a13e9de3"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/QC_REPORT-zh.md",
+      "size_bytes": 10872,
+      "sha256": "7b9efc351886fc666bac9770fed6122f528f20cdab082d7aea09c4bb6f12567f"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/QC_REPORT.md",
+      "size_bytes": 10870,
+      "sha256": "558b79611bfe40e3e551bfb3e1d8623cdcdce95f85706edb085acff35b24cec9"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 11528585,
+      "sha256": "a997e3b086c5fc0434f427f5e19d453e91e6a2fb7dba423769b566d8e076b9fe"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/assets/verification_keyframes.png",
+      "size_bytes": 494584,
+      "sha256": "3408c047457d2a8cea42e0696a2884faecb995a466ffb297b0a3e1e4c3e6ab51"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/data_c3d/P001_C4_A_Walk-slow_EXP014_RUN003_0kg_20261230.c3d",
+      "size_bytes": 2933760,
+      "sha256": "ccdbc594e90685af39fdabc7e5b9b628475cace9ad5758bb6abce8f8cc72284c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 2027134,
+      "sha256": "fe17065cf9f8539daadedd6e1e3aa4e13a20de736e5bee828b4df680bec5a175"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/data_smpl/amass_npz/P001_C4_A_Walk-slow_EXP014_RUN003_0kg_20261230.npz",
+      "size_bytes": 96250,
+      "sha256": "82d6dadad6996747b90a08b9779645c2d360d0225a2e71e9b896854c4bd99869"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 366162,
+      "sha256": "566ccf65a524c76a3971e216fee489ba0313edd88e682754e34efae36b77432d"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/episodes.parquet",
+      "size_bytes": 34393,
+      "sha256": "c794387b09a28808063d3365fc2c78b40e0760085252233d5f75faeb664e9590"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/foot_steps.parquet",
+      "size_bytes": 13761,
+      "sha256": "8db71c7054d4e2afc2f01b745598107ba684fe8151da41b8a65556ddd49f0837"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/info.json",
+      "size_bytes": 64892,
+      "sha256": "0c1f6d0099cf30fd063776264b6f430faed4a83c260c681efe45a94557dcea43"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 4116,
+      "sha256": "1550e2047a79116061da6da41f44c621d9d83c7491fd322b5f7c4be2019a558a"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/marker_despike.json",
+      "size_bytes": 7998,
+      "sha256": "4a307846f9717ecad4795c82e04da6cd5f43a1db73bd597b89d5f5f584fb427c"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/qc_report.json",
+      "size_bytes": 16434,
+      "sha256": "cf69f9cf9a22ddfc32761a4d922632630ae41cc2d9a30ca35c0ee123418ec1f2"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/stats.json",
+      "size_bytes": 9963,
+      "sha256": "8fd88637a02c8a3377a2b311ef27a8c926327d2895fb67766d5c7be093d2df39"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "43e70906cd99878c243c1cf07b58873e0a2ecccdfe2f0632f027b80a62bf0ba1"
+    },
+    {
+      "path": "C4_terrain/P001_A_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 904645,
+      "sha256": "a35acdc4dbb9136bbf5e4cd94c12d1a4046793640f15e6dc03548f6d32e0a0b7"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/QC_REPORT-zh.md",
+      "size_bytes": 17411,
+      "sha256": "248c0b9a1fa18d15bfb3c04063579b6787cd856f7482fb65a49b2269fe457e92"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/QC_REPORT.md",
+      "size_bytes": 17498,
+      "sha256": "f8902d2b870f7f7c60a1af9917b821a2b1ba3a9f8397ed2b361dc3eb673f23c5"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 9561496,
+      "sha256": "52db0dceb7a1282fe0f4d2102a7d2bb3c956a0b74f57d73d694fe7d45f2cea99"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/assets/verification_keyframes.png",
+      "size_bytes": 475631,
+      "sha256": "dc67228e14bc839c2f8a9409f7d9d1c8c2e414fd84efefabd395acd4eebffda9"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_c3d/P001_C4_M_Walk-fast_EXP009_RUN003_0kg_20261230.c3d",
+      "size_bytes": 2337792,
+      "sha256": "1cf4d6218e98303794c440c05789cb571a0378bfaa199e2a0f6f0c0c957b18e4"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_c3d/P001_C4_M_Walk-fast_EXP009_RUN004_0kg_20261230.c3d",
+      "size_bytes": 2315776,
+      "sha256": "15a515a6e437a16b00baeb758fa91204139c6eee48453ef0e10e0ea5139f750e"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_c3d/P001_C4_M_Walk-fast_EXP009_RUN005_0kg_20261230.c3d",
+      "size_bytes": 2330624,
+      "sha256": "eca2bbed754152e59ca308ca4ce53df97b79140f8b772f6bfd588b298b7ef936"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_c3d/P001_C4_M_Walk-fast_EXP009_RUN008_0kg_20261230.c3d",
+      "size_bytes": 2360320,
+      "sha256": "9e5d5c48db083b7b8a52f7cbb95845ac5fc26b80c676935bb94cb9f0e3bb2809"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 1940012,
+      "sha256": "d21bdc8528a46796cf225fba8bc12d9b6979537f3d470748fcc2e86a0ada2b25"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 1913908,
+      "sha256": "d59eeebfcd12cb06c200af9ec0c74eff023649cc18710f7e5ad76ca663678ce3"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 1928399,
+      "sha256": "8d332e513bd1874cca847831c79b034a54dcd457828914eb49d67c0a148a4b37"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 1960033,
+      "sha256": "952eb6a57825f72780e13c8b5753a9296d9674c049f20cf0a18978fdef89de0d"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN003_0kg_20261230.npz",
+      "size_bytes": 95467,
+      "sha256": "8076ddfee33d0a578e55c0ad27f63cfe7ab8054ea91fca6b66b49f243192d810"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN004_0kg_20261230.npz",
+      "size_bytes": 94483,
+      "sha256": "cacedaa77bb05f66c36687fe8c63f78dbd11a604b27e8a8677d6807a2c58b463"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN005_0kg_20261230.npz",
+      "size_bytes": 94981,
+      "sha256": "b1ba8dabb847306331a7fea9d588225b4d48cb0bd7d251eea123be7f6d7568f1"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN008_0kg_20261230.npz",
+      "size_bytes": 96393,
+      "sha256": "7c10c9cd899ff06bc922099aef3ecb9e0e38a4c698727105332e14be58ca1368"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 378963,
+      "sha256": "6fcdb359e7193b7aed9a8d2ce4f949882ff94b1f86df8ed2e7bba9a8f9fdf16e"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 375149,
+      "sha256": "72bf03e658887af2c1bd676a274b14c62121a97003abe9b538c2f396b095dbcf"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 377477,
+      "sha256": "7956b4053debab852758899e7ec98592fbf925a86895eeecbc9e7743e4cfaa52"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 382727,
+      "sha256": "3ff984bf0cc252d5f2be30e4c28b11e63b097e96be7678c565e12385a59ab5ba"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/episodes.parquet",
+      "size_bytes": 36014,
+      "sha256": "487a0003fd2aef1c40b71ba3d1464bab6f7a88b759b4cdef422573e37f0ed6eb"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/foot_steps.parquet",
+      "size_bytes": 17439,
+      "sha256": "eab5402ef0ca06e5a5fc88d310708e2883ad1fb5c4bc10af7b204cc2df12adb9"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/info.json",
+      "size_bytes": 61942,
+      "sha256": "13dbc9c638fcfacf53506ab38b9be9fdb9d50a418c3b2fea37873dfe3de13e89"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5055,
+      "sha256": "0a13dde89907f3ab61e2eb385f473fea185b455b94f1514457e38ae9b589d5ef"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/marker_despike.json",
+      "size_bytes": 7480,
+      "sha256": "81b9d0b14d5070d4d6c8b3b8d245a0fe3ab848e7d8d992ef32bb4bfc895df72e"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/qc_report.json",
+      "size_bytes": 36648,
+      "sha256": "1a50802e8f9bd8770749ae4207bd4fcd353ecbeaabefddccaa1c6d011dad862f"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/stats.json",
+      "size_bytes": 9980,
+      "sha256": "58fba1b95e9f7d239d524426b6b3d6a136fd4e0a7bae23afa7f84fe4cc445c7e"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "226e29d5ada6247e0b353f4c2afd90ee1b4955997c170b74ca9ef29fd15a46ea"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 1048007,
+      "sha256": "424fbf39736220f1aaf7f072a1fb7bd0647ff7e4d6f276f48edb61e49f7cf7db"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1056600,
+      "sha256": "597574c0891ac655bf0a4ba41cea3711e0f31371ab78470846999a013188848d"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1098437,
+      "sha256": "1038afc38d73ab9c7382af87606fdfa7d25a33a21ca75b5d376f321fe5556f3a"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1058683,
+      "sha256": "174e1e59dfeda84b60de9925dd6105d0bc547b4846a7d5332f13ffad4395f3af"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/QC_REPORT-zh.md",
+      "size_bytes": 19852,
+      "sha256": "5df0fa1a3de7b4084c6ff436a10dab61640bc3a6f59fbe02b3309cc2f8e78382"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/QC_REPORT.md",
+      "size_bytes": 19937,
+      "sha256": "ad9264d9d7d3d3bc7b02e6ad3c6eabd8a53706e6395f16b88c48c5c7ed302b12"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 10583702,
+      "sha256": "b9e56ef4fc7aeee5431af19d36d04d1a7733ee4760c3e838ad7d5607258e52ec"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/assets/verification_keyframes.png",
+      "size_bytes": 491320,
+      "sha256": "25425525969a8105abee6919ca9922cc708222318627d5d52d58472733bc0423"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN001_0kg_20261230.c3d",
+      "size_bytes": 2845696,
+      "sha256": "61d22ef19c23af087e85c292289063255b2cbb006818ba136b7100b6a3e668b7"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN009_0kg_20261230.c3d",
+      "size_bytes": 3052032,
+      "sha256": "e87b669f1a0eebbf311fd215604b176d591cfd479d133d74163eb9bd5b7246a9"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN010_0kg_20261230.c3d",
+      "size_bytes": 3110912,
+      "sha256": "40cecbf31fd4e650e7301a308c3434e1b0bad82e616ec2a25445d6690a98ef74"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN011_0kg_20261230.c3d",
+      "size_bytes": 3037184,
+      "sha256": "8081bcceebc279c05234af48063e8bcd01b1d63d137f8ad1a9dbe1d6d6de75ab"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN012_0kg_20261230.c3d",
+      "size_bytes": 3044352,
+      "sha256": "dfffc57b32b3f01f25dc8872959dfb89687d9452cea23ce64d0968af967c0da6"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 2423924,
+      "sha256": "fca0e51210cc560b93c4b06f488082de60c8f53b3e28153328fc1b7ee493c8ab"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 2605082,
+      "sha256": "20f51db1622c462dd1f2050e09e7a843b16b1093223aa56fcf82835c716327ca"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 2662642,
+      "sha256": "8fdc1d9cf2d5bc0b054958db3eab92e56f9d1f163ae17344f9c9eb40567efda8"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 2590847,
+      "sha256": "c7896507f4ee8b668526aa7af6acc1fa2efc5cedfe794fdf0dcfe8721069db66"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 2596853,
+      "sha256": "b92aec0aa14a60f87b92077a9e56c5d9879b88ccbcc8e18d6e4558b374950712"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN001_0kg_20261230.npz",
+      "size_bytes": 115836,
+      "sha256": "00ef4407b104df7b63cda44a5f1ddba8082189d4bc8a4fb3f8a0c1d6c73a9253"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN009_0kg_20261230.npz",
+      "size_bytes": 123923,
+      "sha256": "fc1ffa509f33c58ac1bdf8c67bdb704456f18ce8eac1182c1b3062531e3e33d2"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN010_0kg_20261230.npz",
+      "size_bytes": 126139,
+      "sha256": "dfcf0f63b222204d39e97be8fedda701fbc53ca2e66e975509577d25da763ddc"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN011_0kg_20261230.npz",
+      "size_bytes": 123360,
+      "sha256": "a7b4595f98da1acffab95da7e8762f9dc4ed122627baa5c9485b18ea80fd0780"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN012_0kg_20261230.npz",
+      "size_bytes": 123648,
+      "sha256": "c3b41e8a33ed70ad23f71fbe61654f79dbaa2c0d5b9fb37cf0986c9169f11b89"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 461031,
+      "sha256": "3a30f5ee3830369715c0a4a94c3093a841e27c425be08fd888a91656812354b7"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 493459,
+      "sha256": "a9d244bbe69272df41d3ebb05fbd231954e7731f4e64e71b30467ceb62edafc7"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 502600,
+      "sha256": "74376e7af42a6d520ac198f5b1700fcfe5f6a66604ada5316af7d91ad71d5492"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 492065,
+      "sha256": "4d3530b99d887f765233e4641b8b7f64acc47eed5115f7b0b3c17a9e46518a9e"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 493159,
+      "sha256": "9c7f38a99ee174708837b38de6d952a462095faa270da2aad0519e3c8a21286d"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/episodes.parquet",
+      "size_bytes": 36522,
+      "sha256": "e8cca7490e150bd8db8311fde80f0491b2b76c95e2377b335d3b09634eaaf68c"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/foot_steps.parquet",
+      "size_bytes": 18611,
+      "sha256": "84755885207e9e42e0fda61be62caa73776dab8b0cecb7ae2d55082fb2fcf855"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/info.json",
+      "size_bytes": 62803,
+      "sha256": "47260cacd5b5d2989d780c77174b6a2138f9e408d79c88816d1c28eed6fb99b5"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5343,
+      "sha256": "f50d9fc83f0862ecd108444cfc96b9df4083ae69c318234543bd17246fe7dfe5"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/marker_despike.json",
+      "size_bytes": 7396,
+      "sha256": "4bc0ebff2aca9080593b0c46a27bd3363b9c9a5c07be12c0636b043d77dcb5fb"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/qc_report.json",
+      "size_bytes": 43632,
+      "sha256": "e88906c7744a66aaf847ae3a1a25d87767a2918842e2ed18e7f5a8082f93f7a2"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/stats.json",
+      "size_bytes": 9977,
+      "sha256": "ad977e8332cb2caaa90986a2218934bc05d54d919a35e8b6d1b529cbc9b9e42f"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/meta/tasks.parquet",
+      "size_bytes": 1731,
+      "sha256": "cccd15a95190bba2a28a4684be6bd3d10fa26649133a629af4746b2a49d54683"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 1283920,
+      "sha256": "c26d96c7931e40249c382620cc88c0166322709aa7f0c0ada88a0baa56653e60"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1350020,
+      "sha256": "c8905a4d4518011cb7d7a324b69406c2ce3991d3540364471c4282f75429482a"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1383762,
+      "sha256": "68a48a244df42df04e2bc3017f48ad3f0558810f5c9de3bfaac1c31a286c8d2b"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1343645,
+      "sha256": "1e250d10f9844ad5d6ee67fee5b1fd9a0ba11edb2aef23cc868319a4440a4b61"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 1358373,
+      "sha256": "5f0b3251188f8c97a461068564a7151f79bdcb86a006e48eb63c5f495bf0cd91"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/QC_REPORT-zh.md",
+      "size_bytes": 18744,
+      "sha256": "ac97c61fd342d97828dbb3e7bc50f2c2b419d9435d728303f37ce201412dccc4"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/QC_REPORT.md",
+      "size_bytes": 18834,
+      "sha256": "f01250f33bbf4c57ec5b004518649d0b1f810475d851b6434c109bb094095ccd"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 10839190,
+      "sha256": "ce0f792d8327a8ab0a565ba21c1228f127ba4cac79b10c535b5b5f4086705fb2"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/assets/verification_keyframes.png",
+      "size_bytes": 477427,
+      "sha256": "fa2f4a8fdf09e82b77580444dd958f479f37a444f3dfe1513e02b5c12ce426f3"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN002_0kg_20261230.c3d",
+      "size_bytes": 4097024,
+      "sha256": "4628df9d1f7ab0bc55e0d8a4ac734072fbe2b7a358059e136be07b0e1800869d"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN003_0kg_20261230.c3d",
+      "size_bytes": 3986432,
+      "sha256": "98b8164cca3e1e33b23f8632f61cda77f5dacbf255b0d92dec009c76800958e1"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN006_0kg_20261230.c3d",
+      "size_bytes": 3832320,
+      "sha256": "e519bc0360362d88e4922911edf136d145c82c3c38d902cd2c4a08767f216e89"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN007_0kg_20261230.c3d",
+      "size_bytes": 3728896,
+      "sha256": "a3b29fb63db1ac24fb685c1e5aa72f169b823a963ba6772d3df11a4eb1d69cfb"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN008_0kg_20261230.c3d",
+      "size_bytes": 3913216,
+      "sha256": "79949cfa1230e06ecd5ba2a374e0814636631a225291ec018b853bf6e889392f"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 3585538,
+      "sha256": "8e0d0460fa03fbf5e899e2d8b5f083fb10e42f20ef1759c30575d50e9d8eef63"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 3480426,
+      "sha256": "a237ed3b331d29d58948aca4dcc77ab292edffa9bd3ebc7e28f3dd35544a36b7"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 3336615,
+      "sha256": "125760d4bafa6330f140042ba1706bddd43d32d09eae2537b70dcd519b4f165a"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 3240930,
+      "sha256": "adf9910ef2eb28bff08dab5fb8df79d04073e19904e489b4cb585d6407f455e2"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 3414309,
+      "sha256": "46f53aa4daaa66f1431d9ee04d10962245b65310da0149aec69ae918bde9c492"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN002_0kg_20261230.npz",
+      "size_bytes": 165571,
+      "sha256": "680b7c9b3e9dae6d8a5ba9379550a3a38d591d80fb16baf17258c8697c2dd8ed"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN003_0kg_20261230.npz",
+      "size_bytes": 161100,
+      "sha256": "f249708b61ae05f206103fc188ac0456eb77fdaa75c65f53480313675c78b3cb"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN006_0kg_20261230.npz",
+      "size_bytes": 154932,
+      "sha256": "98b5f40d91f76ff948c922ded4780b361cee0b7600878da420a792d069d706aa"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN007_0kg_20261230.npz",
+      "size_bytes": 151113,
+      "sha256": "0eb2b113565ba9ef4f63b86f20d0187a958503a5ff54b0a166cfc9318753f4e6"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN008_0kg_20261230.npz",
+      "size_bytes": 158163,
+      "sha256": "5a0d6f288ee97b29de76b0e38fb62557795e152101772eb519688d860c703576"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 675565,
+      "sha256": "36592d13f110d962951a3625d679d4eb19969dbd5ca4c2ee3e30062be026f766"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 657224,
+      "sha256": "f2a8bf8a019f838be16ec25d43918d88c62cad22d6cb9c84b350019a12a5c654"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 628304,
+      "sha256": "e733aeb11a00ec66973f33bf1960dfefd8a02b2473929470c31758c507806d45"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 611849,
+      "sha256": "f36f3fe0236b430cc6701b9d9e110301965151a0623182e681bdb5ed915c1e9b"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 645159,
+      "sha256": "03d5d07ab33de655e0cc3184bb9cf00cc59c8bc962fac59248a7c087a0b14da0"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/episodes.parquet",
+      "size_bytes": 35669,
+      "sha256": "12f0821cd952a4b494eee65a80b564fe28baadf124a253fc3b1c40a5ea76ce2b"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/foot_steps.parquet",
+      "size_bytes": 18651,
+      "sha256": "861fcd34126bc8f7f23a6f477f2ea4f44271b48320f60861e881ba26d18ea157"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/info.json",
+      "size_bytes": 62821,
+      "sha256": "ab10f3128f18124afba2559a51a30f21a5c3d8478633dc04fe5d5623ab4f0062"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5412,
+      "sha256": "0b641be244b6f4df6cf86bea90a837c1a3ad08e2eedc628f28a9c0a0746c60b5"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/marker_despike.json",
+      "size_bytes": 7378,
+      "sha256": "ef8758d88c1708db42124d0e39d83a7b1517580c96fa97408a13c25591e42fa5"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/qc_report.json",
+      "size_bytes": 42814,
+      "sha256": "a05ba249277e97bc29b9452495a59d2f93e7ad2c3eceefe2f6d3ff1f1b4e4861"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/stats.json",
+      "size_bytes": 9982,
+      "sha256": "bf0abf5bcf2be60272cc1a09b2767f87de466c933e3dd510d339224228819906"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "a465ae67426bfd88e1acc25866c37b0bffae46e8e9a52f0d568a15486cde4736"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 1793261,
+      "sha256": "7cc41026672f1db4d0bf6bfa0c42b7907e6c35910b6f877a7de60f4d92f55e43"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1715011,
+      "sha256": "3cce466357fefcbdb7210ce03a3d3ff6b1b31f504a5f23d2194e67c87d909e40"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1684709,
+      "sha256": "2bb40b52ed80f28e9f938f3bc39d63bf776fef2e9d5533849854e61b28ab7732"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1633035,
+      "sha256": "cae22a71412866a1956d8931b5816fa4e8fa21674d326a4bc4d7d142c9ebb3fc"
+    },
+    {
+      "path": "C4_terrain/P001_M_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 1700956,
+      "sha256": "a3dab4354ae6722d716bca5672c0dacc440fe00514943932fe2187f34a44bbf1"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/QC_REPORT-zh.md",
+      "size_bytes": 18047,
+      "sha256": "52402b79bb60283e786896b04662afa98b21cb80e7ac1d07a408dcffb2d74302"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/QC_REPORT.md",
+      "size_bytes": 18116,
+      "sha256": "1a329e716911a4dfcaa3a7c5e200a41dd79242597203c3b1ece8faa0a143a80a"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 9435906,
+      "sha256": "60553c76909f4f393b978359d85caab4d77c07aa4866c6e705feb65ecb598c7d"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/assets/verification_keyframes.png",
+      "size_bytes": 481077,
+      "sha256": "57ed2d3d02d433ddac9f2608610fb44b36b063975b2f061a324352b960369eb3"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_c3d/P001_C4_V_Walk-fast_EXP013_RUN002_0kg_20261230.c3d",
+      "size_bytes": 3002368,
+      "sha256": "32db73d36a24d509bd2e3f3a8f711a471c174e1444b3ed6444f393c0d6490b3f"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_c3d/P001_C4_V_Walk-fast_EXP013_RUN005_0kg_20261230.c3d",
+      "size_bytes": 2973184,
+      "sha256": "e29d0b83bbfc091de9e972ca921bf8f1f9c85f3fc79c5e8e150bb5ce79e79bc9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_c3d/P001_C4_V_Walk-fast_EXP013_RUN006_0kg_20261230.c3d",
+      "size_bytes": 2982912,
+      "sha256": "bec5f581258180e0a8da15d6b5cda20b873bda0228d37547b85c7dd62b7b8f26"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_c3d/P001_C4_V_Walk-fast_EXP013_RUN007_0kg_20261230.c3d",
+      "size_bytes": 2962944,
+      "sha256": "3f503cf5be1e540a6b9ebc3a21b1c78f9a341c2c3bf86a3b5b4306f3cff4f5b8"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 1859719,
+      "sha256": "678e45c6ba3d980908a34531603357def9ca7adc12568c7e6d63c75ed812f0a9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 1830302,
+      "sha256": "98861c15396a286085a97021aa7e404823c7c06ec76dcceb6ac5cbe0e225f8fb"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 1849005,
+      "sha256": "a2f8e1b8dc353563db3dda3a64b6d7557c782d93adabc59a15ea973422d74d80"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 1823896,
+      "sha256": "2416c4fed5288b5fbf314d32a8c4963f46496c45aaf72a50fc56f70146a40b40"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN002_0kg_20261230.npz",
+      "size_bytes": 92071,
+      "sha256": "1eea23dc61648ee1cb18d1d619313fba94c4d7b4ba707abe29fbf1902d31db4d"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN005_0kg_20261230.npz",
+      "size_bytes": 91217,
+      "sha256": "12ec0a56afcccbef00c77c2d0abf9ad2e1de197c86b48ee20423b7e61a153afd"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN006_0kg_20261230.npz",
+      "size_bytes": 91444,
+      "sha256": "da988186412bb11f823ca070e7524d79fe90fda6033eea2332b9c633bfbe98f3"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN007_0kg_20261230.npz",
+      "size_bytes": 90857,
+      "sha256": "e3f181b43593da35e120e47743cfaec8e7e26dd6d1704fe5662d90d7b26abd5a"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 366803,
+      "sha256": "424f84cd2471c5706519cc2710bacbb90ba13514d09725d5f68309821be2853a"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 362552,
+      "sha256": "e43862f2046cf4bc123b1ca529d41c06954d3f5c115141e455010d3b982570c0"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 363306,
+      "sha256": "bc6b4139832b8ec45144f1f58466b224b17e2c3cea1accd1a8b6fe0c3c2cad11"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 360953,
+      "sha256": "2c357ee6e91476a5abd1dd0dd2ac476d3ffa7f334b307d9c3db1e1d96c3a8344"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/episodes.parquet",
+      "size_bytes": 36590,
+      "sha256": "ee66c97a2716576e6f475700d75ecb9e2cb8cf3cbd6524d5a7e25d41f5a5f157"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/foot_steps.parquet",
+      "size_bytes": 15854,
+      "sha256": "4083d9b2689df4f96ceaf7cb9676257d0d60c37ced9216099969be9c8c07ce22"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/info.json",
+      "size_bytes": 67486,
+      "sha256": "818b3751a450e1212ce522908752c42d1ebb48b5f8935062085eac581f45f81c"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5167,
+      "sha256": "42b0c9828a7e35c48e1295104acd9b4a5702bf9d885f81e0200f59f28134eed3"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/marker_despike.json",
+      "size_bytes": 7483,
+      "sha256": "32d71724c85726db1fdafa049fd6aad2c5b4a7913e31682c96fef5c205c3a16b"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/qc_report.json",
+      "size_bytes": 37257,
+      "sha256": "e3afa3e6250033c6b28250dc2fce1959154b6ac7e10587c347cb45c3cdfc63d8"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/stats.json",
+      "size_bytes": 9985,
+      "sha256": "826f1a7ff050a4ed5f47391827555172ddf9e769b85756dd1789371229a9b2d3"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "fc4a240fb2e376d5e8687a0859c7931e69c70e3ab06de870b3c03884049f8ca4"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 727217,
+      "sha256": "60e9e1dda7ce476e34fe501ed99da61cfc1fceb83d6a0feb99ff5e438b104189"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 760449,
+      "sha256": "3992796e78df1f851d70aa7e18a50d63c1017467a5f7fa9387654840f9d84be9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 749849,
+      "sha256": "3160c18b5ea875a52fb1ab9fd41fabe1c41b3f6da3f765b505449822d198e9f9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-fast/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 764770,
+      "sha256": "e54a03441f6b3ff93d24686a5edefe1d26b6f89608febf4d55e8ce08051d40a6"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/QC_REPORT-zh.md",
+      "size_bytes": 22678,
+      "sha256": "47d656a324bcd27e381bd428cb7f76e740878e5bef869596f8fe837f202dbce3"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/QC_REPORT.md",
+      "size_bytes": 22829,
+      "sha256": "e6506614596cec4d70ce84d4adfa9ccd48af63ceba4d057028f0bc5cbed4a8f7"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 10528867,
+      "sha256": "3a0a76d19fb1de820acfca7a437cd34495a6bc27d5e52f6176967e1dcaf7a9ff"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/assets/verification_keyframes.png",
+      "size_bytes": 478545,
+      "sha256": "f90f20a1f06c13022f50541e4ddb0ab51d1a4214fe6b5029f0a1f8343d7e2596"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN004_0kg_20261230.c3d",
+      "size_bytes": 3627008,
+      "sha256": "5568f1415be585355b79d51cd0b36e5a229932c537fdfaa4ec5ce3ddd6081f92"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN005_0kg_20261230.c3d",
+      "size_bytes": 3597824,
+      "sha256": "aa2cb66f729a01dab47b5db6a09e6a90146711227ae88dc006f7c96f87ce88f6"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN007_0kg_20261230.c3d",
+      "size_bytes": 3656192,
+      "sha256": "c0d2c3ab2ef1228dc3bd270c28f79a984e217b29c11782708cb7773ce713103b"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN009_0kg_20261230.c3d",
+      "size_bytes": 3763712,
+      "sha256": "87666391fe968d5b8daff3069c8b991a7a027216a6186b9c85af54ec950d61b6"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN010_0kg_20261230.c3d",
+      "size_bytes": 3704832,
+      "sha256": "db84edadd30e7f3e5d1cc39a6b6b36dd13d99b35be589a40d4452a1b7d22a3c0"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN011_0kg_20261230.c3d",
+      "size_bytes": 3675648,
+      "sha256": "254ac38951554cbeb0bd875787aeff72a2f458dd57456b5b8ade8353443b32fe"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 2294084,
+      "sha256": "f22941745830138dc02038e51c5b62d891b41539a6189969cf5fc14da054a343"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 2270773,
+      "sha256": "9467d59d979832cacd21067160cb17d0ae9405d609801220a5f41d733b57ccb8"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 2314857,
+      "sha256": "da02ce333448785b93912fcaf1509ae811b70cca06d102a70e64a83c9fab0471"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 2381996,
+      "sha256": "68d12c1e97eb6e224a8b01f64ed79d8e7e6317396acb8d7a6eb498cab8bb2489"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-004.parquet",
+      "size_bytes": 2352022,
+      "sha256": "840de94095577ad461db620d7e72e0eb68e25f0d5408c355a4e4d6ad31b8f177"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_raw_50pt/chunk-000/file-005.parquet",
+      "size_bytes": 2326140,
+      "sha256": "a738c4f482db33bf95530ce9f8b4c39765636112ca0cfc1e2968c53cb4047efe"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN004_0kg_20261230.npz",
+      "size_bytes": 110840,
+      "sha256": "6b061cf169d34fe28765b5a2b90bae757496439d82e4fd2b40985548ccf0e973"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN005_0kg_20261230.npz",
+      "size_bytes": 109902,
+      "sha256": "35262b2404848feafa2257dc5f8c2d2e58679d7e6be6ff2d1828448884dc2ab5"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN007_0kg_20261230.npz",
+      "size_bytes": 111705,
+      "sha256": "ddff97669df68e9b7952ac3ac286c67167b579dcac419ed21371dfee816c984d"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN009_0kg_20261230.npz",
+      "size_bytes": 114757,
+      "sha256": "93786830f6d50b6dc297ef0e1a53b305428a80f9489877e7c32c23066317b3ac"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN010_0kg_20261230.npz",
+      "size_bytes": 113262,
+      "sha256": "ce26c02058a84dfbcab6efb61d27fd4a01a99569f32e8ec6dba8e8fc145613ac"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN011_0kg_20261230.npz",
+      "size_bytes": 112291,
+      "sha256": "ba29295c05ef096c650dc0c2af00860593120c2b986c2db2dfe7b943ef833567"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 441987,
+      "sha256": "c1d4a6bc4ecc9f8f04b3858a7a6340f603fe8b3b4ebd0119a739a205546eba09"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 438625,
+      "sha256": "811a7399b04abbbdd2d193673933ceb6a0831e2b4685e937c97af009a8526948"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 445386,
+      "sha256": "5723bb4ba8fd16d4b2624d1dcdfdb4c4d1893f95d0ca2924beaa1f8b96acc059"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 457338,
+      "sha256": "bb3a9f0231bf5bd0b35c22b8631439948ff1262d3dc49ad01cec48e0ce797f92"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-004.parquet",
+      "size_bytes": 451328,
+      "sha256": "d7fccf61cdcfad7378e3ea40c1ae78d60cb9da7c3a23f4ff85e1dc2620516299"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-005.parquet",
+      "size_bytes": 447674,
+      "sha256": "9c3175758a7c105674dce09f4cbbba55314d737132404cc2d2f7f935e828b046"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/episodes.parquet",
+      "size_bytes": 37506,
+      "sha256": "a6745057c2614a7a1bf129b98a202ab37576eec21185fcde870d7ed9d646be82"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/foot_steps.parquet",
+      "size_bytes": 18715,
+      "sha256": "1b360c7fb977a11cbb4c1ae8faffa5ce7ed2acd93c4249318e4d8de01b583efd"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/info.json",
+      "size_bytes": 69213,
+      "sha256": "2429d829b6a52d416de8ca49162620b22ecc5466976978a56ecf2a5225d4cd79"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5962,
+      "sha256": "a4be071b0d326f34d20867e35a2f739ea1277829babfd56d9fb0850c05d04991"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/marker_despike.json",
+      "size_bytes": 7441,
+      "sha256": "2ca724b8ae3af3c754a92654c490c9d517c3be27406dab0b1f7aabffeb35d354"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/qc_report.json",
+      "size_bytes": 51545,
+      "sha256": "5f16489af8e06b46708172ecbf75aea0dd84dcbbcab4f09430ade1610d4e1f05"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/stats.json",
+      "size_bytes": 9976,
+      "sha256": "c7ca7a3141a7f2513a16497d16b9d226f77819ea7d64e7b3e83c109f77861f0b"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/meta/tasks.parquet",
+      "size_bytes": 1731,
+      "sha256": "029bbd324e25e079fd101bc1b554e92e4c5b94a29459534d1d0f7be8ad2bee17"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 945717,
+      "sha256": "c72cdd0c614b4039ed790cfd5d71281ea754957e6650c8d44dc0150b7b2bb0a8"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 911288,
+      "sha256": "e07bd445e47338d4737966de4b61b06a30a3a6d31a4cc19ad49b22b967976bfb"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 922700,
+      "sha256": "1049b7c1865c366b9a3557730ce42483f9050c3aed51d450dd4b5b70e24b8902"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1149645,
+      "sha256": "785be0ff72579d863d5fb7ab21bbc96745efc7b50f026dce28370090ea08ccc4"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-004.mp4",
+      "size_bytes": 1150021,
+      "sha256": "0c5d223cb666778893852db5d23159361b268333b35f3ede3422315f826ffb02"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-normal/videos/observation.images.ref_cam/chunk-000/file-005.mp4",
+      "size_bytes": 1016582,
+      "sha256": "3c99d067193fbe4bfb5bfe93e72eab5126f850e7a1312761a441e9a4eb33d17e"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/QC_REPORT-zh.md",
+      "size_bytes": 17414,
+      "sha256": "2b67e18ec65f18f4b68ec60dab2c3b81cbc9f80dce22d2291aff358daaa530a1"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/QC_REPORT.md",
+      "size_bytes": 17515,
+      "sha256": "c6b6237c9a3a95779c3cd5fee1014076bc50afba0be867c6b7161f203d730933"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/assets/smpl_50pt_grf_preview.gif",
+      "size_bytes": 10694819,
+      "sha256": "e690ea981835254199fe79bed836f7b073055a4be8819450f1e9319e0a187634"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/assets/verification_keyframes.png",
+      "size_bytes": 467677,
+      "sha256": "00f226dcad5ade373ae93e0cd7ea788e45814f84c32c6ce14aa1086caa372514"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_c3d/P001_C4_V_Walk-slow_EXP010_RUN020_0kg_20261230.c3d",
+      "size_bytes": 4866560,
+      "sha256": "6e76743bc41a48c294776f191dd5d8b197605762c6909d105aa37930a3629364"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_c3d/P001_C4_V_Walk-slow_EXP010_RUN022_0kg_20261230.c3d",
+      "size_bytes": 4651520,
+      "sha256": "19c33736e3aed58654148f52e5c55ca79d60b18d493024ad06975f6e36d7f3ee"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_c3d/P001_C4_V_Walk-slow_EXP010_RUN024_0kg_20261230.c3d",
+      "size_bytes": 4739584,
+      "sha256": "8e5b07cbd0e308500340ecb92ba7f293671a15927e870ce584ce890c9544e32f"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_c3d/P001_C4_V_Walk-slow_EXP012_RUN002_0kg_20261230.c3d",
+      "size_bytes": 4563968,
+      "sha256": "857a38f9c1765b2eb76e25d600fed661539dbb1cb3dbc1af5ef720fe6eb70237"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_raw_50pt/chunk-000/file-000.parquet",
+      "size_bytes": 3190685,
+      "sha256": "498516da467bd57cc8664fde799b558d5012ec2be47afdb44a6117c4635c253d"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_raw_50pt/chunk-000/file-001.parquet",
+      "size_bytes": 3037066,
+      "sha256": "26b8d63c70976129513f7eafca756c47b038365ea2cdae9cffa95254ff6beb1b"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_raw_50pt/chunk-000/file-002.parquet",
+      "size_bytes": 3096275,
+      "sha256": "457cd4fbd6cefc94862d87dea598bbbfe1c1f0ef9c23660184f78569e62dcac9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_raw_50pt/chunk-000/file-003.parquet",
+      "size_bytes": 2971700,
+      "sha256": "3fb56ac846cb1e28b34cdfc6c8b3b17e1e09c3cfe76a8bd3a6e2153f8f2fdf47"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN020_0kg_20261230.npz",
+      "size_bytes": 148537,
+      "sha256": "4908311025c6a1fc0c69908324d436f9e4fd828f0e4323077739ba773d06d53d"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN022_0kg_20261230.npz",
+      "size_bytes": 141663,
+      "sha256": "b6219ad25b6b7af35ae20540d616e7a6036886459553889eaf8fe94d750242f1"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN024_0kg_20261230.npz",
+      "size_bytes": 144436,
+      "sha256": "67c52d80d7f908c1f45066f6c143db79a73e50873f8a3acb758647a12441a289"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP012_RUN002_0kg_20261230.npz",
+      "size_bytes": 139024,
+      "sha256": "e9ab3c223a61eac9a3c726f8d4ce9551583035a85c4604735fec0c6b519b98f9"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-000.parquet",
+      "size_bytes": 600900,
+      "sha256": "1ee4223d8ce0cf860058a54461c90f36a450e7b873e8ed16f88e5ed9e7259394"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-001.parquet",
+      "size_bytes": 565473,
+      "sha256": "e1e04996a68d376515b9a6502c347ac967821b6e0358a5b016249c7bb12a21bd"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-002.parquet",
+      "size_bytes": 576601,
+      "sha256": "969ee3642952b82744798012057cfb952e357feab4eb6830567ea530b34c9025"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-003.parquet",
+      "size_bytes": 554905,
+      "sha256": "ba27955c53cd01c4d8bea1e40860d266f2e692ca891658932237477c19360633"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/episodes.parquet",
+      "size_bytes": 35814,
+      "sha256": "634152ef4716e918461c4d0eff439f4a52dca83682a13ce7f678dfde626e1f70"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/foot_steps.parquet",
+      "size_bytes": 17454,
+      "sha256": "147e60ab121bd34c2663e969468568c9e67e60444c599a01be61821757313a70"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/info.json",
+      "size_bytes": 67489,
+      "sha256": "384efeb40eb74ddba8b856d90712e9642dc2b4ef0a36f16f0112d78139318675"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/lrdt_auto_labels.parquet",
+      "size_bytes": 5160,
+      "sha256": "f141d95af910fdb4662129f42acf7ae0c7cf3b38bae81ac2f4ef7f56cbb0ab75"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/marker_despike.json",
+      "size_bytes": 7389,
+      "sha256": "80fd37b4c243618c25afea4e7ff4f165bc6311defabb9cc2aa66ed16e27aab48"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/qc_report.json",
+      "size_bytes": 36636,
+      "sha256": "8961ea3a9c6b075fd21522a2ec53262ebc960741dbfd7fe116a4ca49ae445101"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/stats.json",
+      "size_bytes": 9965,
+      "sha256": "236310d2a69b6c217b7ca87ed404f72996e7e141a2761567daf2f179fe9dfea7"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/subtasks.parquet",
+      "size_bytes": 2028,
+      "sha256": "bae03c7f6c46545dfadde337dc944c2c683863e4453bfbdf171b5df212a14e72"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/meta/tasks.parquet",
+      "size_bytes": 1711,
+      "sha256": "0a18ed94c32a899659b790cd9600ea123cd822ffc7488ea816b9688917557898"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-000.mp4",
+      "size_bytes": 1514323,
+      "sha256": "a5c1b4c7b460cb51e8b3e7b03008ba6aaf89eaab9495ec1b2813f17711055443"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-001.mp4",
+      "size_bytes": 1380212,
+      "sha256": "bc6ffe9f8843b397d61a3dc8cb57103aa0c1dd0cb6dc472558da8eabc8c764f1"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-002.mp4",
+      "size_bytes": 1482019,
+      "sha256": "9cc04ff4a417cc663554920fec4cfa58294c1c63f6398990ce00bf4d779f8906"
+    },
+    {
+      "path": "C4_terrain/P001_V_Walk-slow/videos/observation.images.ref_cam/chunk-000/file-003.mp4",
+      "size_bytes": 1421003,
+      "sha256": "91e2c4a6197de95bb37ff2f6a197573cf5f52423ec52777a48720acb716c1d98"
+    },
+    {
       "path": "LICENSE",
-      "bytes": 2613,
+      "size_bytes": 2613,
       "sha256": "d46d4e8c4274a724cfda5d167401678aef9f39b8a599642900ffe89cb3419011"
     },
     {
-      "path": "meta/kineforce_metadata.parquet",
-      "bytes": 22376,
-      "sha256": "b7983c1cc40748db5087341cad3f888e7b567fc4707557582f6a2ed0b83e3662"
-    },
-    {
-      "path": "meta/lrdt_provenance.json",
-      "bytes": 11023,
-      "sha256": "79968cf60350435b2e09c199801cf019525e16eda497429956ca92ee8743873f"
-    },
-    {
-      "path": "meta/lrdt_semantic_audit.json",
-      "bytes": 24537,
-      "sha256": "e8a8f526d01630ef9d6d2b2774e7ffd8215a9698a1487c2137a2f8a0073e7e17"
-    },
-    {
       "path": "README-zh.md",
-      "bytes": 22191,
-      "sha256": "90cc911fd4481462c7f8d4b1eb9438cf3c0aa3fbc16aa62d11b53f5f73cabc20"
+      "size_bytes": 22145,
+      "sha256": "e47737ca300b03362eed76885bb0ca0a354e5e91d5fe36cd5c07cf3bf1852480"
     },
     {
       "path": "README.md",
-      "bytes": 23257,
-      "sha256": "d17d52af766dc54e8b0589fdbbb791be791e1400348a0451dd367e5617f2b3d4"
+      "size_bytes": 23344,
+      "sha256": "c27e526d5b9913fa6251f32eea5ff70c8c817569d9f11ce591bfa33533da96a4"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 13946,
-      "sha256": "9a3c328cdb0492b92b154a4b0c636f23c8f79052c8382144f7e1271f2da52379"
+      "size_bytes": 17847,
+      "sha256": "b8888207ca85a9000650bbeb979b650707c39a37c95c2df5e4e09412c44efed2"
+    },
+    {
+      "path": "assets/C1_walk_normal_smpl_50pt_grf_preview.gif",
+      "size_bytes": 11383697,
+      "sha256": "88d9691bcb97269c739721ba0a4898ac79c2b70e61ba1025570c3190518377e4"
+    },
+    {
+      "path": "assets/C1_walk_normal_verification_keyframes.png",
+      "size_bytes": 529666,
+      "sha256": "3117ebd856d2288f3347e87f7486a175a52077f4c6c39aa6c3b06335c6c3eaa1"
+    },
+    {
+      "path": "assets/bsr-logo.png",
+      "size_bytes": 624891,
+      "sha256": "67558bad5a52b6b0659b2716de4537ec086d34f18dd54f6127f48c1b5a4bb7ed"
+    },
+    {
+      "path": "meta/kineforce_metadata.parquet",
+      "size_bytes": 35285,
+      "sha256": "cee1a1bd3773325843134a3de6d848f78d719e1fb5fdf2190c82578e80467464"
+    },
+    {
+      "path": "meta/lrdt_provenance.json",
+      "size_bytes": 62964,
+      "sha256": "b8562a93219852d1c0a749599ade86875d85cba2ef6f746f6c3a4bd2d628dc8e"
+    },
+    {
+      "path": "meta/lrdt_semantic_audit.json",
+      "size_bytes": 237256,
+      "sha256": "5b6f3004289bf14911016ab4f895779bb5e4a4af280103121b61ba3a30ec6f71"
     }
   ]
 }
