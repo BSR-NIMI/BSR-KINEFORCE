@@ -24,14 +24,14 @@
 - **坐标系与采样率**：采用右手 **FLU** 世界坐标系（+X 向前、+Y 向左、+Z 向上，LRDT v1.4 原生场地坐标系），国际单位制（m、N、N·m）。光学动捕与 60 根骨架为 **100 Hz**，地形自适应贴地 SMPL 为 **50 Hz**（严格 2:1 帧对齐），净合力、逐脚六维力/力矩与多板 Type-2 C3D 为 **1000 Hz**（平地 40/39 板、M 地形 18 板、V/A 地形 17 块在位活跃力板），头部脱敏参考 RGB 视频为 **30 fps**。
 - **缺失与质量保障**：动捕遮挡、未知接触状态与极少量 1000 Hz 硬件缺测样本均通过掩码或可空字段如实保留（不补 0、不插值）；多脚共板受力不做人工分摊。每个动作包内随附中英文质量报告（`QC_REPORT.md` / `QC_REPORT-zh.md`）及机读报告（`meta/qc_report.json`），覆盖 10 项定量门禁，含面向非插值数据的 **6-DOF 刚体可观测性（G4）** 与三维倾斜板面真实防穿地检测（G8）。
 
-## 步行示例预览（P001_F_Walk-normal）
+## 多地形三维透视与验真预览（F / M / V / A）
 
 <div align="center">
   <img src="assets/C1_walk_normal_verification_keyframes.png" alt="P001_F_Walk-normal 验真关键帧" width="100%">
-  <br><sub>验真关键帧：50 点 marker、拟合 SMPL、力板阵列布局、足底地反力与同步力/误差曲线。</sub>
+  <br><sub>验真关键帧（P001_F_Walk-normal）：50 点 marker、拟合 SMPL、力板阵列布局、足底地反力与同步力/误差曲线。</sub>
   <br><br>
-  <img src="assets/C1_walk_normal_smpl_50pt_grf_preview.gif" alt="P001_F_Walk-normal 同步 SMPL、marker 与地反力预览" width="100%">
-  <br><sub>同步三维预览：50 点 marker、拟合 SMPL 与多力板 GRF 箭头。</sub>
+  <img src="assets/multi_terrain_perspective_grf_preview.gif" alt="全地形（F/M/V/A）同步三维 Perspective View 与实时地反力预览" width="100%">
+  <br><sub>全地形同步三维 Perspective View（平地 F、M 地形、V 地形、A 地形）：50 点 marker、拟合 SMPL、三维倾斜力板阵列与逐脚实时 GRF 力矢量。</sub>
 </div>
 
 全部 15 个动作组（含 M / V / A 三维倾斜地形阵列）的高分辨率验真关键帧与同步三维动图均保存在各动作组目录的 `assets/` 子目录下。
@@ -52,7 +52,7 @@ BSR-KINEFORCE/
 ├── assets/
 │   ├── bsr-logo.png
 │   ├── C1_walk_normal_verification_keyframes.png
-│   └── C1_walk_normal_smpl_50pt_grf_preview.gif
+│   └── multi_terrain_perspective_grf_preview.gif
 ├── C1_locomotion/                             # 6 组 / 19 条试次（平地 F）
 │   ├── P001_F_Turn-in-place/                  # 1 条
 │   ├── P001_F_Walk-backward/                  # 1 条

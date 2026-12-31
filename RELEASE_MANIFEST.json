@@ -2,9 +2,9 @@
   "dataset_name": "BSR-KINEFORCE",
   "coordinate_system": "FLU",
   "lrdt_format": "lrdt-processed-v1.4",
-  "generated_at_utc": "2026-12-31T10:41:02Z",
+  "generated_at_utc": "2026-12-31T11:01:05Z",
   "total_files": 498,
-  "total_bytes": 3283747316,
+  "total_bytes": 3285695308,
   "files": [
     {
       "path": "C1_locomotion/P001_F_Turn-in-place/QC_REPORT-zh.md",
@@ -2453,23 +2453,18 @@
     },
     {
       "path": "README-zh.md",
-      "size_bytes": 22145,
-      "sha256": "e47737ca300b03362eed76885bb0ca0a354e5e91d5fe36cd5c07cf3bf1852480"
+      "size_bytes": 22301,
+      "sha256": "622b5ea69d26a0ca809649b3e525bdd4e075cdd6fb064e69645736be70d4f03b"
     },
     {
       "path": "README.md",
-      "size_bytes": 23344,
-      "sha256": "c27e526d5b9913fa6251f32eea5ff70c8c817569d9f11ce591bfa33533da96a4"
+      "size_bytes": 23519,
+      "sha256": "52e08b3acc9cc5a7f388e0cbb2181b40182050fd8414d6b1198e9b369d068089"
     },
     {
       "path": "RELEASE_NOTES.md",
       "size_bytes": 17847,
       "sha256": "b8888207ca85a9000650bbeb979b650707c39a37c95c2df5e4e09412c44efed2"
-    },
-    {
-      "path": "assets/C1_walk_normal_smpl_50pt_grf_preview.gif",
-      "size_bytes": 11383697,
-      "sha256": "88d9691bcb97269c739721ba0a4898ac79c2b70e61ba1025570c3190518377e4"
     },
     {
       "path": "assets/C1_walk_normal_verification_keyframes.png",
@@ -2480,6 +2475,11 @@
       "path": "assets/bsr-logo.png",
       "size_bytes": 624891,
       "sha256": "67558bad5a52b6b0659b2716de4537ec086d34f18dd54f6127f48c1b5a4bb7ed"
+    },
+    {
+      "path": "assets/multi_terrain_perspective_grf_preview.gif",
+      "size_bytes": 13331358,
+      "sha256": "f4aded5a5e454dc3598f6b269c946845182c0e27d22a55df9e10b50e44da7e10"
     },
     {
       "path": "meta/kineforce_metadata.parquet",

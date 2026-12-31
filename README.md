@@ -48,14 +48,14 @@ configs:
 - **Coordinate Frame & Sampling:** Right-handed **FLU** world coordinates (+X forward, +Y left, +Z up; LRDT v1.4 native field frame) in SI units (m, N, N·m). Optical mocap and 60-bone skeleton are recorded at **100 Hz**, terrain-aware ground-aligned SMPL at **50 Hz** (exact 2:1 alignment), net & per-foot 6D wrench and multi-plate Type-2 C3D channels at **1000 Hz** (40/39 flat plates, 18 M-terrain plates, 17 V/A-terrain active plates), and head-blurred reference RGB video at **30 fps**.
 - **Missingness & Quality Guarantees:** Missing markers, unknown contact states, and rare missing 1000 Hz hardware samples are preserved explicitly via masks or nullable columns — never filled with synthetic zeros or interpolated. Multi-foot shared force plates are never artificially split across feet. Each action group includes human-readable (`QC_REPORT.md` / `QC_REPORT-zh.md`) and machine-readable (`meta/qc_report.json`) reports covering 10 quantitative gates, including **6-DOF rigid-body observability (G4)** for non-interpolated optical data and true 3D tilted-plate surface anti-penetration (G8).
 
-## Preview — P001_F_Walk-normal (walking)
+## Preview — Multi-Terrain 3D Perspective Views & Verification Keyframes
 
 <div align="center">
   <img src="assets/C1_walk_normal_verification_keyframes.png" alt="P001_F_Walk-normal verification keyframes" width="100%">
-  <br><sub>Verification keyframes: 50-pt markers, fitted SMPL, force-plate array layout, foot GRF and synchronized force/error traces.</sub>
+  <br><sub>Verification keyframes (P001_F_Walk-normal): 50-pt markers, fitted SMPL, force-plate array layout, foot GRF and synchronized force/error traces.</sub>
   <br><br>
-  <img src="assets/C1_walk_normal_smpl_50pt_grf_preview.gif" alt="P001_F_Walk-normal synchronized SMPL, markers and GRF preview" width="100%">
-  <br><sub>Synchronized 3D preview: 50-pt markers, fitted SMPL and multi-plate GRF arrows.</sub>
+  <img src="assets/multi_terrain_perspective_grf_preview.gif" alt="All-terrain synchronized 3D Perspective Views (F, M, V, A) with live GRF vectors" width="100%">
+  <br><sub>Synchronized all-terrain 3D Perspective Views (Flat F, M-profile, V-profile, and A-profile): 50-pt markers, fitted SMPL, 3D tilted force-plate arrays, and live per-foot GRF vectors.</sub>
 </div>
 
 Full-resolution verification keyframes and synchronized 3D preview GIFs for all 15 action groups (including 3D tilted M / V / A terrain arrays) are located inside each group's `assets/` directory.
@@ -76,7 +76,7 @@ BSR-KINEFORCE/
 ├── assets/
 │   ├── bsr-logo.png
 │   ├── C1_walk_normal_verification_keyframes.png
-│   └── C1_walk_normal_smpl_50pt_grf_preview.gif
+│   └── multi_terrain_perspective_grf_preview.gif
 ├── C1_locomotion/                             # 6 groups / 19 episodes (Flat ground, F)
 │   ├── P001_F_Turn-in-place/                  # 1 ep
 │   ├── P001_F_Walk-backward/                  # 1 ep
