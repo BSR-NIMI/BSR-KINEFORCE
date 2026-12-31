@@ -1,3 +1,8 @@
+## 2026-12-31 (v1.5.1) — Terrain-Aware `19.0 mm` Shoe-Sole Ground Alignment for `C4_terrain` SMPL & Multi-Terrain 2×2 Preview
+
+- **`C4_terrain` SMPL Barefoot Sole-to-Plate Alignment (`--shoe-sole-mm 19.0`):** Refitted all 39 `C4_terrain` (`M / V / A`) SMPL episodes using the lab-measured subject shoe-sole thickness (`180.0 cm shod - 178.1 cm barefoot = 19.0 mm`) with terrain-aware `signed_height_above_terrain` anti-penetration and sole-pinning losses. Mid-stance barefoot SMPL soles now hug the 3D tilted plates at **`0.64–0.97 mm`** median clearance across all 39 trials (`M`: `0.80 mm`, `V`: `0.85 mm`, `A`: `0.83 mm`; G8 penetration `P99 = 1.60–3.27 mm`, **58/58 Grade S**).
+- **Updated Previews & Verification:** Refreshed all 9 `C4_terrain/*/assets/` previews, root 2×2 all-terrain Perspective View GIF (`assets/multi_terrain_perspective_grf_preview.gif`), QC reports, root metadata (`S=5, A=25, B=28, C=0, Reject=0`), and `RELEASE_MANIFEST.json` (`15/15` groups pass `verify_dataset.py` + `audit_lrdt_dataset.py`).
+
 ## 2026-12-31 (v1.5) — 3D Complex Terrains (`C4_terrain`: M / V / A), Flat Locomotion Expansion (`+52` Grade-B+ Episodes) & 6-DOF Rigid-Body Observability QC
 
 - **Expanded to 15 Action Groups / 58 Episodes (`218,748` frames @100 Hz, `36.46 min`, `100%` Grade B or above):**

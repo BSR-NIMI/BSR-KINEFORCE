@@ -2,9 +2,9 @@
   "dataset_name": "BSR-KINEFORCE",
   "coordinate_system": "FLU",
   "lrdt_format": "lrdt-processed-v1.4",
-  "generated_at_utc": "2026-12-31T11:01:05Z",
+  "generated_at_utc": "2026-12-31T11:47:00Z",
   "total_files": 498,
-  "total_bytes": 3285695308,
+  "total_bytes": 3285430470,
   "files": [
     {
       "path": "C1_locomotion/P001_F_Turn-in-place/QC_REPORT-zh.md",
@@ -888,23 +888,23 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/QC_REPORT-zh.md",
-      "size_bytes": 20487,
-      "sha256": "d81cf2a9ac7ff00fc14f6bef6704f1e8c37d06069d9d0d14d5268b229337d2cc"
+      "size_bytes": 20488,
+      "sha256": "c613464935bcdca2753892dfc01d756675668a8236776090b6f3c09161c2ea6b"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/QC_REPORT.md",
-      "size_bytes": 20582,
-      "sha256": "9dff4d09747a882849900ef7cfa55707f522725f18544aac7c15b7e9b73a8447"
+      "size_bytes": 20583,
+      "sha256": "d4d4c03e728753ee7cee577aa0978870bbb1a98f6e37e94cac15647c273e0215"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 4175279,
-      "sha256": "98fa7baabf56816245a51cdb8494d629b09ee279121ca16d8276ebcdafe38a3c"
+      "size_bytes": 4167647,
+      "sha256": "d0bad257dc64ee8a7f3292d596012759564ca07ced4fda9af0bd6ee08dee77d6"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/assets/verification_keyframes.png",
-      "size_bytes": 484713,
-      "sha256": "ae7eed21431c7f7d1a3a3721db2c29c6e4f0c1fa0ae0e00546f18a76d37d0efa"
+      "size_bytes": 506931,
+      "sha256": "22b060900de225541af1b664fd111c46d591722fd2c61a65813fa30633c9a633"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_c3d/P001_C4_A_Walk-fast_EXP016_RUN001_0kg_20261230.c3d",
@@ -958,58 +958,58 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN001_0kg_20261230.npz",
-      "size_bytes": 40317,
-      "sha256": "a87e0baa0bae7e26756a3b878dabfe318fe88c73ea33783867e556f59c6dd2fd"
+      "size_bytes": 40310,
+      "sha256": "16b6cc9453b6f3f6c850c3f62f59ecee2040740d998f2b763924dc6b5a8214e2"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN003_0kg_20261230.npz",
-      "size_bytes": 33814,
-      "sha256": "4c1bf4bd5e737c43db79a6849a7e8b482c87c98217e9c0a9bde05c98de76d16d"
+      "size_bytes": 33811,
+      "sha256": "a389e5145ab0ad2d98c189a082154bb9e8b8052efa786075f3711cb45cb4300f"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN004_0kg_20261230.npz",
-      "size_bytes": 35835,
-      "sha256": "55da9bad0be80b6035d2bf145d4d682032358e04f1f3122caa467c15db52da14"
+      "size_bytes": 35811,
+      "sha256": "2a3ff7a9dc8ac00d743627882a41016ca89f5af4c19b91a01d4ba289505309e4"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN005_0kg_20261230.npz",
-      "size_bytes": 35885,
-      "sha256": "df6127f3a97af15279b988f8171b4fabdd1831f845173656031f75f147c6d1cc"
+      "size_bytes": 35873,
+      "sha256": "9b9669a4d9cd3fafdeccb87548611b73656ea11a5abf2bce15c9fc6cc07cac5b"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/amass_npz/P001_C4_A_Walk-fast_EXP016_RUN006_0kg_20261230.npz",
-      "size_bytes": 36946,
-      "sha256": "33590dc0032c5416158451f2c9fd9e32520eb87726f94b53b50162d7fb74b271"
+      "size_bytes": 36959,
+      "sha256": "58e9dc934d6e9e8ac532ec96a5ec34e7e1d356ce683506f963727be06deab98a"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 136936,
-      "sha256": "24f1c311e2388f238d62839a408eee8f9e09ad5e416cc26e84c57a93ce70aabc"
+      "size_bytes": 136704,
+      "sha256": "5a63bed16d3258c912604f61afaafb1b1586ca4c5c073dd286e8d3744c52ca0d"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 112014,
-      "sha256": "b7a443280c356f0300210822974dc631ffacc000d7f8d7bbfbdbd2258d6be2d6"
+      "size_bytes": 112005,
+      "sha256": "4daa03c9494c78a4209a1021ee22d3509643bc63dc5b3c8d13108ca1f9817c20"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 119856,
-      "sha256": "39083fde900e591a24addbec04832286c1af93d686fa824242acbc3565e49453"
+      "size_bytes": 119794,
+      "sha256": "63040cd26bad009e799d3263a5bbd758bf9ebd491d3793bfba542f0ed1782fb3"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 119778,
-      "sha256": "6563b0649f205ab04c6d18152c3becf21d31a8a8f29db3f9bc3e020454450186"
+      "size_bytes": 119816,
+      "sha256": "ca25f1f98e6c1e37d0832e88d4f77e533630b0903207779d34862401f5669ea1"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/data_smpl/chunk-000/file-004.parquet",
-      "size_bytes": 124170,
-      "sha256": "8ca58ddd22ea6db364aae0d8fb6dac95f8bf3eedf5ca5414d3ee10a58b5bdaa5"
+      "size_bytes": 124207,
+      "sha256": "47688e43ff0ae8695ba07d0db19e11a198569ccba4cfa1e54cdd5381ccc70374"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/episodes.parquet",
-      "size_bytes": 37011,
-      "sha256": "aa774713969eb83f54160fd8c6f78d9d5c5719752715332196cc01ef2397517c"
+      "size_bytes": 37039,
+      "sha256": "87d626746e20c5e60879e19ec98bab30979f25aab1c3078ec135a3cb8393d4b1"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/foot_steps.parquet",
@@ -1019,7 +1019,7 @@
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/info.json",
       "size_bytes": 68335,
-      "sha256": "a5adf7926ad8c2a61b43604f65a1219c6a46197f57e8a76023d9285ddaa798ee"
+      "sha256": "2dfa3b47eca003e15ba6a150cf1848e498933e23f840370d539c861af5680eca"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/lrdt_auto_labels.parquet",
@@ -1033,13 +1033,13 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/qc_report.json",
-      "size_bytes": 44198,
-      "sha256": "c3bc812558441b1d092d84b792e1b6aa9488e4600440fd95aba55069d94fea6b"
+      "size_bytes": 44206,
+      "sha256": "55bde3f816ddbfee86bc55b64266e9f82165dcb24225a1401f715c3f3d196216"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/stats.json",
-      "size_bytes": 9987,
-      "sha256": "5df3576041d5596aa4b5cf19839c41f40e4377613387180780543c7d051c334b"
+      "size_bytes": 9981,
+      "sha256": "bf61b4ce158fb406cb4d9578ddfd2f98c7ae3ab53d6a6862c79890f25a398b9c"
     },
     {
       "path": "C4_terrain/P001_A_Walk-fast/meta/subtasks.parquet",
@@ -1079,22 +1079,22 @@
     {
       "path": "C4_terrain/P001_A_Walk-normal/QC_REPORT-zh.md",
       "size_bytes": 20276,
-      "sha256": "06b9cacf1aeef3f27bc3c0b2066ea774611067275b87b8a2c75045cff6b254d8"
+      "sha256": "ce67282a3d8f43f86327f15a180b48292054b65294d33eb0f9431ea2857b5ad5"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/QC_REPORT.md",
       "size_bytes": 20391,
-      "sha256": "005dd2ba4a3e9172e8959caa04aa148546ff020aebea2a8cfa8a96dec0ad1d19"
+      "sha256": "57ced6fc711950d99c5b0f6a8109f673896ed596ab964905437426344b37e862"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 6670301,
-      "sha256": "656f6a3c8e11dd33fe5bb042f450b75916425316153e135257bd24150572d406"
+      "size_bytes": 6677615,
+      "sha256": "423a16456f65c98485d7675084efbab3336d919afb623ec15da18dc66a2c219e"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/assets/verification_keyframes.png",
-      "size_bytes": 491530,
-      "sha256": "7cbff6c0dd77b17d38ff59b928e2b4d590333aac587ec6d042bdf192285a3b6b"
+      "size_bytes": 513669,
+      "sha256": "878137113b491d0c9f86bb485e0e59ca889de7f442e641418bd500d5039d5edb"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_c3d/P001_C4_A_Walk-normal_EXP015_RUN002_0kg_20261230.c3d",
@@ -1148,58 +1148,58 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN002_0kg_20261230.npz",
-      "size_bytes": 60722,
-      "sha256": "ca77db88c85c95144979d1f233b787617be5401a93e66015d1ccdf3b9d2a6c30"
+      "size_bytes": 60734,
+      "sha256": "198b78ef4707923cc02f20f1ca28a19257b408ceff6531730c0c686c6c62e26f"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN003_0kg_20261230.npz",
-      "size_bytes": 59334,
-      "sha256": "73d3649fc0a2be64f7b419065b83c9dae12132c8f8c1a9e6befbbf5ee1647b59"
+      "size_bytes": 59351,
+      "sha256": "a9d2c1a783ea1209648bb293b94ed7f266ed67ac5ab24b6e6fee567766493814"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN005_0kg_20261230.npz",
-      "size_bytes": 60285,
-      "sha256": "2fc3adc7afcec79d34faf054dbcaefe18e86999c81e4b34c8d60bd0b314a83df"
+      "size_bytes": 60320,
+      "sha256": "d69322f4f682d95224f2d1d65413ee8762f363837f799cf85608fa51987804ae"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN006_0kg_20261230.npz",
-      "size_bytes": 60890,
-      "sha256": "b6ba19fd1331ff0e4efea82c3400b7d98852b15d7924664309be9a1efd1cfffa"
+      "size_bytes": 60876,
+      "sha256": "8c910a6d39723f8c072a34c1b49d79dd1ec4d0489e658135ccef19814fe56be3"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/amass_npz/P001_C4_A_Walk-normal_EXP015_RUN007_0kg_20261230.npz",
-      "size_bytes": 60210,
-      "sha256": "7839c1b0cac315f98a32daa6b0a569159923e5fbfa16b9eba6e338a84ec452ac"
+      "size_bytes": 60215,
+      "sha256": "46216f8f4091f410ad75816fc492fe7d82d2bcc7ad8491755ea7203bfd6728b7"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 219528,
-      "sha256": "977c3c73da9d23496400a30366d265b229b17c92c735bf297f9aba6093ccbfeb"
+      "size_bytes": 219464,
+      "sha256": "f7ba4533ce13a71eaa5f7b5c7e4a940695340e6f1ce9c5a29f24cdb7f5ac3397"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 213838,
-      "sha256": "08da775c099236bba120691566e94e4eacd6dedd1c7d3076ea457e9b5368c904"
+      "size_bytes": 213884,
+      "sha256": "1de6751400be8e76a9b48d0da8ea7f2bc96d06832acf867440c8ec05a44e364b"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 217427,
-      "sha256": "4ea0b774bc4230960da247d872c21356f42e57f94bb1009327c668f29dfaa697"
+      "size_bytes": 217847,
+      "sha256": "a4c019b2c3e92b8554bd866b35dc82f885a1fa4b6148cf9ff892e2a8878f0339"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 219688,
-      "sha256": "1710fb9d1ba124c054e7efbdfb9fe5d59e39ca1d0cab0420b42e826b6c57fb57"
+      "size_bytes": 220152,
+      "sha256": "77764442c2c4373484150e8eb2b99f0d27fa6cca563d8ccc5e1406bf43c1f19a"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/data_smpl/chunk-000/file-004.parquet",
-      "size_bytes": 217309,
-      "sha256": "f68d6d10f102a1fb613032f4ed72937a0508d5dbf9d305610d71e96290279c69"
+      "size_bytes": 217702,
+      "sha256": "11872465f6e522420074639e3055a0da3b87cf9498913de9eccacd0d49434308"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/episodes.parquet",
-      "size_bytes": 36860,
-      "sha256": "0a60bd90fb4ee1380d1f8a68de6648c34d41cfd9220421d40e4048aa16ea363b"
+      "size_bytes": 36878,
+      "sha256": "dcea2908141d052bd63705f95f2085760a40038747ed0dbf0224e4232f88e9a7"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/foot_steps.parquet",
@@ -1209,7 +1209,7 @@
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/info.json",
       "size_bytes": 68342,
-      "sha256": "383816916b3aa609422867d604f1efe0e45114a6a2477fb630ed6c4e69c5d9cf"
+      "sha256": "9e482eb479b882516c2c46f20588cad2460634e4183a816e53f98fdc1b6b629d"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/lrdt_auto_labels.parquet",
@@ -1223,13 +1223,13 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/qc_report.json",
-      "size_bytes": 44212,
-      "sha256": "e793d913f902b419f66e9c364d695bbb13482724782b1e69e784d8bbb1c71c1e"
+      "size_bytes": 44221,
+      "sha256": "8fa965b4efe2e6608c932651cddd47041fa1a5ce141ca5a4a7ae134685014227"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/stats.json",
-      "size_bytes": 9993,
-      "sha256": "84364346d275123c30756ded6ace628663c470104e9f4ce9c551a86716b93bae"
+      "size_bytes": 9989,
+      "sha256": "84967cd1bb7c57bd8af87bfe7386cba92b614be3a39e771edd84ef9ad1c9e95c"
     },
     {
       "path": "C4_terrain/P001_A_Walk-normal/meta/subtasks.parquet",
@@ -1269,22 +1269,22 @@
     {
       "path": "C4_terrain/P001_A_Walk-slow/QC_REPORT-zh.md",
       "size_bytes": 10872,
-      "sha256": "7b9efc351886fc666bac9770fed6122f528f20cdab082d7aea09c4bb6f12567f"
+      "sha256": "599823d691fd47fcd13ec0e8133b448212894363d591f6ccb8392cf39e72e6ae"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/QC_REPORT.md",
       "size_bytes": 10870,
-      "sha256": "558b79611bfe40e3e551bfb3e1d8623cdcdce95f85706edb085acff35b24cec9"
+      "sha256": "37622ded49a0d2ffcf8a2e18be99f3d396de444801107f51ba2137a55e2b47cb"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 11528585,
-      "sha256": "a997e3b086c5fc0434f427f5e19d453e91e6a2fb7dba423769b566d8e076b9fe"
+      "size_bytes": 11506986,
+      "sha256": "8bfec3ef7f62295fe5f9531a047c06474ba41f066e2b82985689933229da3e1f"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/assets/verification_keyframes.png",
-      "size_bytes": 494584,
-      "sha256": "3408c047457d2a8cea42e0696a2884faecb995a466ffb297b0a3e1e4c3e6ab51"
+      "size_bytes": 525825,
+      "sha256": "421772a25b55179c5b0cf7a892b31db59ab7611af7593d264cad3f615b1fab5e"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/data_c3d/P001_C4_A_Walk-slow_EXP014_RUN003_0kg_20261230.c3d",
@@ -1298,18 +1298,18 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/data_smpl/amass_npz/P001_C4_A_Walk-slow_EXP014_RUN003_0kg_20261230.npz",
-      "size_bytes": 96250,
-      "sha256": "82d6dadad6996747b90a08b9779645c2d360d0225a2e71e9b896854c4bd99869"
+      "size_bytes": 96269,
+      "sha256": "073c19f0b2fbf0a7afb4ead0f78c1cc80930148e884735a31dc5e79d55168edb"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 366162,
-      "sha256": "566ccf65a524c76a3971e216fee489ba0313edd88e682754e34efae36b77432d"
+      "size_bytes": 365156,
+      "sha256": "632796d46ac159bee5a74621c7ce479af503f985b4e9370f2dea056c912f5f18"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/episodes.parquet",
-      "size_bytes": 34393,
-      "sha256": "c794387b09a28808063d3365fc2c78b40e0760085252233d5f75faeb664e9590"
+      "size_bytes": 34392,
+      "sha256": "9fbe849661d8cb0c77961634cadc0c3480926e8b767efd1901ff188daf1a0416"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/foot_steps.parquet",
@@ -1319,7 +1319,7 @@
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/info.json",
       "size_bytes": 64892,
-      "sha256": "0c1f6d0099cf30fd063776264b6f430faed4a83c260c681efe45a94557dcea43"
+      "sha256": "d05ae34fb0197f7c322660f8169ac5c9e7370610ba61b1a46b6100a6ca85b2b2"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/lrdt_auto_labels.parquet",
@@ -1333,13 +1333,13 @@
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/qc_report.json",
-      "size_bytes": 16434,
-      "sha256": "cf69f9cf9a22ddfc32761a4d922632630ae41cc2d9a30ca35c0ee123418ec1f2"
+      "size_bytes": 16436,
+      "sha256": "c9a14272007b5657adaaaf0be086d2cd294e53af876ed6106099a51fa8726255"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/stats.json",
-      "size_bytes": 9963,
-      "sha256": "8fd88637a02c8a3377a2b311ef27a8c926327d2895fb67766d5c7be093d2df39"
+      "size_bytes": 9966,
+      "sha256": "f9a05f715fc90e66d5011c9dc6d0c086724543e024c105fcdef4e01f4b608982"
     },
     {
       "path": "C4_terrain/P001_A_Walk-slow/meta/subtasks.parquet",
@@ -1358,23 +1358,23 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/QC_REPORT-zh.md",
-      "size_bytes": 17411,
-      "sha256": "248c0b9a1fa18d15bfb3c04063579b6787cd856f7482fb65a49b2269fe457e92"
+      "size_bytes": 17425,
+      "sha256": "62f756841239ee0330d08ad3b4caf8c465adef0aafb4f3ace15deb097e927fe8"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/QC_REPORT.md",
-      "size_bytes": 17498,
-      "sha256": "f8902d2b870f7f7c60a1af9917b821a2b1ba3a9f8397ed2b361dc3eb673f23c5"
+      "size_bytes": 17512,
+      "sha256": "c331a7aa2ba143f885881ba27f77de1dbb3c47ffa066d035bcbbca540ba88039"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 9561496,
-      "sha256": "52db0dceb7a1282fe0f4d2102a7d2bb3c956a0b74f57d73d694fe7d45f2cea99"
+      "size_bytes": 9584216,
+      "sha256": "8ccc9b5b26e82aac5dee09a271913b6953d1d1c8133725290fe4215b53c050f4"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/assets/verification_keyframes.png",
-      "size_bytes": 475631,
-      "sha256": "dc67228e14bc839c2f8a9409f7d9d1c8c2e414fd84efefabd395acd4eebffda9"
+      "size_bytes": 497898,
+      "sha256": "91cf13a3e79d111b2ec6e09b35e73736eb8cab445b4190b70f2a75ded4679f74"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_c3d/P001_C4_M_Walk-fast_EXP009_RUN003_0kg_20261230.c3d",
@@ -1418,48 +1418,48 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN003_0kg_20261230.npz",
-      "size_bytes": 95467,
-      "sha256": "8076ddfee33d0a578e55c0ad27f63cfe7ab8054ea91fca6b66b49f243192d810"
+      "size_bytes": 95425,
+      "sha256": "f842bb801c2dd3efbdb740e38caa9e6c25bb7819fc8df3e5d7b2b9e49daff371"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN004_0kg_20261230.npz",
-      "size_bytes": 94483,
-      "sha256": "cacedaa77bb05f66c36687fe8c63f78dbd11a604b27e8a8677d6807a2c58b463"
+      "size_bytes": 94494,
+      "sha256": "7647cee426c429ba9b076cb5d0476b6e838409b86cd2d7393469f02bcf916c5e"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN005_0kg_20261230.npz",
-      "size_bytes": 94981,
-      "sha256": "b1ba8dabb847306331a7fea9d588225b4d48cb0bd7d251eea123be7f6d7568f1"
+      "size_bytes": 94998,
+      "sha256": "bbb043fd6b7d4021c7c67029dfb77e6b45021100cdfc67a4796a5cd8e23b7822"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/amass_npz/P001_C4_M_Walk-fast_EXP009_RUN008_0kg_20261230.npz",
-      "size_bytes": 96393,
-      "sha256": "7c10c9cd899ff06bc922099aef3ecb9e0e38a4c698727105332e14be58ca1368"
+      "size_bytes": 96385,
+      "sha256": "c517e38d1d3509b8418d320e375368c041d98aec806b7c501fecb8e5bfc7a884"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 378963,
-      "sha256": "6fcdb359e7193b7aed9a8d2ce4f949882ff94b1f86df8ed2e7bba9a8f9fdf16e"
+      "size_bytes": 379664,
+      "sha256": "598aa153783394ce9715d76a7bf0df868d50265d5eda735f0e8d89cdeebf7761"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 375149,
-      "sha256": "72bf03e658887af2c1bd676a274b14c62121a97003abe9b538c2f396b095dbcf"
+      "size_bytes": 376012,
+      "sha256": "4cf0ca7a9b50731aeffda566d0a98d5e592d4b6fc7cb5cc2999b471cedf2577a"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 377477,
-      "sha256": "7956b4053debab852758899e7ec98592fbf925a86895eeecbc9e7743e4cfaa52"
+      "size_bytes": 378089,
+      "sha256": "8a0b1a34a60c40e2cf9aa9b09fae9a79176efb997744d71554f174ad0fde63fb"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 382727,
-      "sha256": "3ff984bf0cc252d5f2be30e4c28b11e63b097e96be7678c565e12385a59ab5ba"
+      "size_bytes": 382383,
+      "sha256": "05768824784d3a7c380bad78f6e39ab07e6371294fbb8ebb9ae65232aa7fad6b"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/episodes.parquet",
-      "size_bytes": 36014,
-      "sha256": "487a0003fd2aef1c40b71ba3d1464bab6f7a88b759b4cdef422573e37f0ed6eb"
+      "size_bytes": 36012,
+      "sha256": "b4214085ed26da64f8727c41b1edc3a30d0ed1b444e5c195a5eae49239b38fe3"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/foot_steps.parquet",
@@ -1469,7 +1469,7 @@
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/info.json",
       "size_bytes": 61942,
-      "sha256": "13dbc9c638fcfacf53506ab38b9be9fdb9d50a418c3b2fea37873dfe3de13e89"
+      "sha256": "c287788a63c90bed8fafdb43eccec745e454a2c8f6d437f3d5f8d78f6d762995"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/lrdt_auto_labels.parquet",
@@ -1483,13 +1483,13 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/qc_report.json",
-      "size_bytes": 36648,
-      "sha256": "1a50802e8f9bd8770749ae4207bd4fcd353ecbeaabefddccaa1c6d011dad862f"
+      "size_bytes": 36665,
+      "sha256": "a5be06456fdb334a86c20a6ef9c4c5af4f09e07e4c26415fd3894a21346e447e"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/stats.json",
-      "size_bytes": 9980,
-      "sha256": "58fba1b95e9f7d239d524426b6b3d6a136fd4e0a7bae23afa7f84fe4cc445c7e"
+      "size_bytes": 9984,
+      "sha256": "9699af03541c734e5c5044352e519ce2e1f2d5d07b0a74d5de1a57996e0cee9c"
     },
     {
       "path": "C4_terrain/P001_M_Walk-fast/meta/subtasks.parquet",
@@ -1523,23 +1523,23 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/QC_REPORT-zh.md",
-      "size_bytes": 19852,
-      "sha256": "5df0fa1a3de7b4084c6ff436a10dab61640bc3a6f59fbe02b3309cc2f8e78382"
+      "size_bytes": 20509,
+      "sha256": "eaf39d4e39764bdb0c45898f956ae520876d64954951b44dd3758af1f42fe793"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/QC_REPORT.md",
-      "size_bytes": 19937,
-      "sha256": "ad9264d9d7d3d3bc7b02e6ad3c6eabd8a53706e6395f16b88c48c5c7ed302b12"
+      "size_bytes": 20638,
+      "sha256": "0bed213a5e140e72c0288786ad4fb8301daac76ea5a48f77eaf65c74a8f9144b"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 10583702,
-      "sha256": "b9e56ef4fc7aeee5431af19d36d04d1a7733ee4760c3e838ad7d5607258e52ec"
+      "size_bytes": 10453965,
+      "sha256": "7c979b018d25647c2edc24f6dc3ed983888c5e2db2b41639a3ca407ab9ee8937"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/assets/verification_keyframes.png",
-      "size_bytes": 491320,
-      "sha256": "25425525969a8105abee6919ca9922cc708222318627d5d52d58472733bc0423"
+      "size_bytes": 512828,
+      "sha256": "0d2e7922a362229a02a21c8d3363ac911118f20f063d225fb6eeebec747e383d"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_c3d/P001_C4_M_Walk-normal_EXP008_RUN001_0kg_20261230.c3d",
@@ -1593,58 +1593,58 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN001_0kg_20261230.npz",
-      "size_bytes": 115836,
-      "sha256": "00ef4407b104df7b63cda44a5f1ddba8082189d4bc8a4fb3f8a0c1d6c73a9253"
+      "size_bytes": 115860,
+      "sha256": "72192223b7c2773fd7151e5ff0f6058c02eac6be6f2950878c01290c904c5f58"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN009_0kg_20261230.npz",
-      "size_bytes": 123923,
-      "sha256": "fc1ffa509f33c58ac1bdf8c67bdb704456f18ce8eac1182c1b3062531e3e33d2"
+      "size_bytes": 123882,
+      "sha256": "b9a5326b414ebe7d97b6d87cf2efcf85d6594ca0a904a699e8c51aca755e968e"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN010_0kg_20261230.npz",
-      "size_bytes": 126139,
-      "sha256": "dfcf0f63b222204d39e97be8fedda701fbc53ca2e66e975509577d25da763ddc"
+      "size_bytes": 126159,
+      "sha256": "82a28d1465b23b35ed04248d2774626091734105f78ae03e581594652fd89864"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN011_0kg_20261230.npz",
-      "size_bytes": 123360,
-      "sha256": "a7b4595f98da1acffab95da7e8762f9dc4ed122627baa5c9485b18ea80fd0780"
+      "size_bytes": 123350,
+      "sha256": "1d81c9c698ab82d86c5f2f7e5a1947f4b6d1352a064b7bd41690112eab17c01d"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/amass_npz/P001_C4_M_Walk-normal_EXP008_RUN012_0kg_20261230.npz",
-      "size_bytes": 123648,
-      "sha256": "c3b41e8a33ed70ad23f71fbe61654f79dbaa2c0d5b9fb37cf0986c9169f11b89"
+      "size_bytes": 123593,
+      "sha256": "f88e7d0f8477f7af8f108c071f4740f97255979866b34f841d25beb87fd1cb35"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 461031,
-      "sha256": "3a30f5ee3830369715c0a4a94c3093a841e27c425be08fd888a91656812354b7"
+      "size_bytes": 461925,
+      "sha256": "ce4db961402ac61aa1a629779f8549fc9ae3a3507771e9b0941b50d0eb839f9f"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 493459,
-      "sha256": "a9d244bbe69272df41d3ebb05fbd231954e7731f4e64e71b30467ceb62edafc7"
+      "size_bytes": 493531,
+      "sha256": "55a038a0702f1bb83f1c8f76dbdc564e8bd37253e124548105980c5282670e7b"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 502600,
-      "sha256": "74376e7af42a6d520ac198f5b1700fcfe5f6a66604ada5316af7d91ad71d5492"
+      "size_bytes": 503665,
+      "sha256": "1e805d22c40e702092f4ba1b1f98d522498c065dfb7a36c257a20891967ad594"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 492065,
-      "sha256": "4d3530b99d887f765233e4641b8b7f64acc47eed5115f7b0b3c17a9e46518a9e"
+      "size_bytes": 491971,
+      "sha256": "8f998b2a57f94093b1b1e18f4c2cbd7da2be5e02a8eda9247fc516918e6b5cad"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/data_smpl/chunk-000/file-004.parquet",
-      "size_bytes": 493159,
-      "sha256": "9c7f38a99ee174708837b38de6d952a462095faa270da2aad0519e3c8a21286d"
+      "size_bytes": 492879,
+      "sha256": "fa8edd09a321edeb7bbe3e455e9f9baa384e05d7a191c7f44c5b1746d9ced170"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/episodes.parquet",
-      "size_bytes": 36522,
-      "sha256": "e8cca7490e150bd8db8311fde80f0491b2b76c95e2377b335d3b09634eaaf68c"
+      "size_bytes": 37145,
+      "sha256": "4fc34afca3ae630e070fd3e263b40639aecb318eaa2229209acbd1635bec03dc"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/foot_steps.parquet",
@@ -1654,7 +1654,7 @@
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/info.json",
       "size_bytes": 62803,
-      "sha256": "47260cacd5b5d2989d780c77174b6a2138f9e408d79c88816d1c28eed6fb99b5"
+      "sha256": "9020218cdf05a1dad0c50ee3b4b412f9ede2b8a7fddff1e1f5f0a57cd46be221"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/lrdt_auto_labels.parquet",
@@ -1668,13 +1668,13 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/qc_report.json",
-      "size_bytes": 43632,
-      "sha256": "e88906c7744a66aaf847ae3a1a25d87767a2918842e2ed18e7f5a8082f93f7a2"
+      "size_bytes": 44103,
+      "sha256": "a0fab5586133aefe012221badaf9b8a0c141363ccee138eeb5c4d129a1d65c6d"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/stats.json",
-      "size_bytes": 9977,
-      "sha256": "ad977e8332cb2caaa90986a2218934bc05d54d919a35e8b6d1b529cbc9b9e42f"
+      "size_bytes": 9970,
+      "sha256": "e3042e011ea29d99b81f38e620ac180eb493ff6b6c2f2cd62b632394f5d8ee38"
     },
     {
       "path": "C4_terrain/P001_M_Walk-normal/meta/subtasks.parquet",
@@ -1713,23 +1713,23 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/QC_REPORT-zh.md",
-      "size_bytes": 18744,
-      "sha256": "ac97c61fd342d97828dbb3e7bc50f2c2b419d9435d728303f37ce201412dccc4"
+      "size_bytes": 18897,
+      "sha256": "677c391d2e0fba3cec2ce8e34b71812444ff58ab97f18aa8f42ee5fa1433a35d"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/QC_REPORT.md",
-      "size_bytes": 18834,
-      "sha256": "f01250f33bbf4c57ec5b004518649d0b1f810475d851b6434c109bb094095ccd"
+      "size_bytes": 19001,
+      "sha256": "bff1d3668ebeab7c2010a027027765b3485235092798894e0e872dfd42b93254"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 10839190,
-      "sha256": "ce0f792d8327a8ab0a565ba21c1228f127ba4cac79b10c535b5b5f4086705fb2"
+      "size_bytes": 10734665,
+      "sha256": "2ea8c55af64a9340308b2249e52e75de4954cfb4e80ed4f7c36579b63cee746a"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/assets/verification_keyframes.png",
-      "size_bytes": 477427,
-      "sha256": "fa2f4a8fdf09e82b77580444dd958f479f37a444f3dfe1513e02b5c12ce426f3"
+      "size_bytes": 505164,
+      "sha256": "5b9e602d8af4ab96e3db6c0478db59a455330de1e1321703f65c88c8d75d411f"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_c3d/P001_C4_M_Walk-slow_EXP007_RUN002_0kg_20261230.c3d",
@@ -1783,58 +1783,58 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN002_0kg_20261230.npz",
-      "size_bytes": 165571,
-      "sha256": "680b7c9b3e9dae6d8a5ba9379550a3a38d591d80fb16baf17258c8697c2dd8ed"
+      "size_bytes": 165445,
+      "sha256": "7e84ef4df3a82174e1b99d0008514a5d7f36fca07f6e5e32deaacb6c73cea61b"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN003_0kg_20261230.npz",
-      "size_bytes": 161100,
-      "sha256": "f249708b61ae05f206103fc188ac0456eb77fdaa75c65f53480313675c78b3cb"
+      "size_bytes": 161158,
+      "sha256": "259f841ec1cf31fe7d5cf3e199af3266b7bb0c4734ecaf984f6c07e1362f7d4b"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN006_0kg_20261230.npz",
-      "size_bytes": 154932,
-      "sha256": "98b5f40d91f76ff948c922ded4780b361cee0b7600878da420a792d069d706aa"
+      "size_bytes": 154878,
+      "sha256": "f5d62387dac4aa818837308f3120db701f44be5ba779e9a0c2f7515aeb77858c"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN007_0kg_20261230.npz",
-      "size_bytes": 151113,
-      "sha256": "0eb2b113565ba9ef4f63b86f20d0187a958503a5ff54b0a166cfc9318753f4e6"
+      "size_bytes": 151032,
+      "sha256": "617c135381586b98fa8ea1ef68654ec453ad91e0243861af21aaa83965329613"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/amass_npz/P001_C4_M_Walk-slow_EXP007_RUN008_0kg_20261230.npz",
-      "size_bytes": 158163,
-      "sha256": "5a0d6f288ee97b29de76b0e38fb62557795e152101772eb519688d860c703576"
+      "size_bytes": 158154,
+      "sha256": "b05828c4fb8afe8fc058a37e71527bb325fdaba56550d12f7138b23f2f30f871"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 675565,
-      "sha256": "36592d13f110d962951a3625d679d4eb19969dbd5ca4c2ee3e30062be026f766"
+      "size_bytes": 675151,
+      "sha256": "e1b8236f494f07535c01c680d4ca221905603c8a72db2620bd14c3f06fabf198"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 657224,
-      "sha256": "f2a8bf8a019f838be16ec25d43918d88c62cad22d6cb9c84b350019a12a5c654"
+      "size_bytes": 657203,
+      "sha256": "bf2735b6828f02f2b26192992bd2821804575f779646677693bd3b2dc29ab4a9"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 628304,
-      "sha256": "e733aeb11a00ec66973f33bf1960dfefd8a02b2473929470c31758c507806d45"
+      "size_bytes": 628190,
+      "sha256": "292821d181e28aed8181a14f3e4bb023fc27216287c4e79c00b6010945889b8c"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 611849,
-      "sha256": "f36f3fe0236b430cc6701b9d9e110301965151a0623182e681bdb5ed915c1e9b"
+      "size_bytes": 611506,
+      "sha256": "e65bc1d00185463ecc418b0b68b9aee962ca69cd63f5cad4ede31993ab9ab300"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/data_smpl/chunk-000/file-004.parquet",
-      "size_bytes": 645159,
-      "sha256": "03d5d07ab33de655e0cc3184bb9cf00cc59c8bc962fac59248a7c087a0b14da0"
+      "size_bytes": 645149,
+      "sha256": "a152c52c692290991d894288610e6f89ceeb0dd050303ee3b3dc7ec9f4c50f85"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/episodes.parquet",
-      "size_bytes": 35669,
-      "sha256": "12f0821cd952a4b494eee65a80b564fe28baadf124a253fc3b1c40a5ea76ce2b"
+      "size_bytes": 35763,
+      "sha256": "8e56bb5b7239f39de671f1e6ba7889f04ba2ed723a8bb3025b5c6dba826d8b55"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/foot_steps.parquet",
@@ -1844,7 +1844,7 @@
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/info.json",
       "size_bytes": 62821,
-      "sha256": "ab10f3128f18124afba2559a51a30f21a5c3d8478633dc04fe5d5623ab4f0062"
+      "sha256": "04b99207a67c8f889a044a639659c55175563007350097254127cdba77fb9c19"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/lrdt_auto_labels.parquet",
@@ -1858,13 +1858,13 @@
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/qc_report.json",
-      "size_bytes": 42814,
-      "sha256": "a05ba249277e97bc29b9452495a59d2f93e7ad2c3eceefe2f6d3ff1f1b4e4861"
+      "size_bytes": 42951,
+      "sha256": "65b661785bb3ef72735e133082b337ec3ff5bd09de60f64cbc673ae57986f26e"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/stats.json",
-      "size_bytes": 9982,
-      "sha256": "bf0abf5bcf2be60272cc1a09b2767f87de466c933e3dd510d339224228819906"
+      "size_bytes": 9980,
+      "sha256": "9dd0b222b9589f84a1f7184a97827ec7f41cacb209597278a4caf221f86a762d"
     },
     {
       "path": "C4_terrain/P001_M_Walk-slow/meta/subtasks.parquet",
@@ -1904,22 +1904,22 @@
     {
       "path": "C4_terrain/P001_V_Walk-fast/QC_REPORT-zh.md",
       "size_bytes": 18047,
-      "sha256": "52402b79bb60283e786896b04662afa98b21cb80e7ac1d07a408dcffb2d74302"
+      "sha256": "4a369c345fedb503ddd94faf02d9a07d07977a1f791a7a74d2c9128e0a49c98e"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/QC_REPORT.md",
       "size_bytes": 18116,
-      "sha256": "1a329e716911a4dfcaa3a7c5e200a41dd79242597203c3b1ece8faa0a143a80a"
+      "sha256": "af1aa77ca4294eff588ca6846605e8352fd02011b0566000e94e6722cac36f3f"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 9435906,
-      "sha256": "60553c76909f4f393b978359d85caab4d77c07aa4866c6e705feb65ecb598c7d"
+      "size_bytes": 9426439,
+      "sha256": "6ca97f1323ee49c1a8f2a559e02e26c7e4ced7ff7626cf6a313986045851c3d2"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/assets/verification_keyframes.png",
-      "size_bytes": 481077,
-      "sha256": "57ed2d3d02d433ddac9f2608610fb44b36b063975b2f061a324352b960369eb3"
+      "size_bytes": 502225,
+      "sha256": "a29d944675e71887e4ba976ebb8e555ede219c523986e1875f97f80b3c98ca06"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_c3d/P001_C4_V_Walk-fast_EXP013_RUN002_0kg_20261230.c3d",
@@ -1963,48 +1963,48 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN002_0kg_20261230.npz",
-      "size_bytes": 92071,
-      "sha256": "1eea23dc61648ee1cb18d1d619313fba94c4d7b4ba707abe29fbf1902d31db4d"
+      "size_bytes": 92070,
+      "sha256": "e69a0c4b73b514d92a2ef1f43f8ca51087dd8d6cd56ed82c89aee16633a45b0c"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN005_0kg_20261230.npz",
-      "size_bytes": 91217,
-      "sha256": "12ec0a56afcccbef00c77c2d0abf9ad2e1de197c86b48ee20423b7e61a153afd"
+      "size_bytes": 91242,
+      "sha256": "d66f7629414fa99cdafb7f38ec76c6aca8d9bf4dcac62fe444dd88454c7c57f3"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN006_0kg_20261230.npz",
-      "size_bytes": 91444,
-      "sha256": "da988186412bb11f823ca070e7524d79fe90fda6033eea2332b9c633bfbe98f3"
+      "size_bytes": 91503,
+      "sha256": "ff0e3626b27dc0b68481932e46fdc168866bdf1e83e3dcff1560d47fc32b3b41"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/amass_npz/P001_C4_V_Walk-fast_EXP013_RUN007_0kg_20261230.npz",
-      "size_bytes": 90857,
-      "sha256": "e3f181b43593da35e120e47743cfaec8e7e26dd6d1704fe5662d90d7b26abd5a"
+      "size_bytes": 90900,
+      "sha256": "557260bc9f223616e6af276cde256a4e8df702a1154fee3b8c822ad581ec8455"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 366803,
-      "sha256": "424f84cd2471c5706519cc2710bacbb90ba13514d09725d5f68309821be2853a"
+      "size_bytes": 366778,
+      "sha256": "848f1cd6f88af4623e752fc136942de423c1a928225bfeede18653acbbe9cf01"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 362552,
-      "sha256": "e43862f2046cf4bc123b1ca529d41c06954d3f5c115141e455010d3b982570c0"
+      "size_bytes": 362653,
+      "sha256": "9a1b3132ab9ab41d91ee86652e73b36e08ded738e12dc12e6f84d96cad37dbe2"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 363306,
-      "sha256": "bc6b4139832b8ec45144f1f58466b224b17e2c3cea1accd1a8b6fe0c3c2cad11"
+      "size_bytes": 363316,
+      "sha256": "eb7f6dda786379e270cdc9246f87bbea2db5261e081d034e2857e50a87b81c4b"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 360953,
-      "sha256": "2c357ee6e91476a5abd1dd0dd2ac476d3ffa7f334b307d9c3db1e1d96c3a8344"
+      "size_bytes": 360964,
+      "sha256": "a1ec265d955cf6977c46042c4ec5f4e796e590401e8471bbc1f1ab7844813bf7"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/episodes.parquet",
-      "size_bytes": 36590,
-      "sha256": "ee66c97a2716576e6f475700d75ecb9e2cb8cf3cbd6524d5a7e25d41f5a5f157"
+      "size_bytes": 36612,
+      "sha256": "43a542472f6eb4d8f2eb377bf3fe025fa3f24acf217e6727bac5a1eda72b6755"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/foot_steps.parquet",
@@ -2014,7 +2014,7 @@
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/info.json",
       "size_bytes": 67486,
-      "sha256": "818b3751a450e1212ce522908752c42d1ebb48b5f8935062085eac581f45f81c"
+      "sha256": "d0906fc078f0a2f223bf91a2c6752992be1a88205f5276510129250d5a26b6a4"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/lrdt_auto_labels.parquet",
@@ -2028,13 +2028,13 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/qc_report.json",
-      "size_bytes": 37257,
-      "sha256": "e3afa3e6250033c6b28250dc2fce1959154b6ac7e10587c347cb45c3cdfc63d8"
+      "size_bytes": 37263,
+      "sha256": "cd79edf633e29918fe883e9b4f1bcd70cbfe347aac790ac1287983c3c64ae008"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/stats.json",
-      "size_bytes": 9985,
-      "sha256": "826f1a7ff050a4ed5f47391827555172ddf9e769b85756dd1789371229a9b2d3"
+      "size_bytes": 9977,
+      "sha256": "a2701328f2dc89822e2abdcc060b42919ebbb5271970ec8a0923507ca188a466"
     },
     {
       "path": "C4_terrain/P001_V_Walk-fast/meta/subtasks.parquet",
@@ -2068,23 +2068,23 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/QC_REPORT-zh.md",
-      "size_bytes": 22678,
-      "sha256": "47d656a324bcd27e381bd428cb7f76e740878e5bef869596f8fe837f202dbce3"
+      "size_bytes": 22676,
+      "sha256": "e3ec2e0cd7cda9c2f978449aa042bc5fae9abd6b246ba04452f66c87e25b9e57"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/QC_REPORT.md",
-      "size_bytes": 22829,
-      "sha256": "e6506614596cec4d70ce84d4adfa9ccd48af63ceba4d057028f0bc5cbed4a8f7"
+      "size_bytes": 22827,
+      "sha256": "cefd740eddfd75e1a6e6d8f0b5a6a8d4a2f2b6992e282c0ca926bdbe9b076c2a"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 10528867,
-      "sha256": "3a0a76d19fb1de820acfca7a437cd34495a6bc27d5e52f6176967e1dcaf7a9ff"
+      "size_bytes": 10457453,
+      "sha256": "7a6bf866cd2555e692397c24e65b0f686e2d3ab0696f0c9130d9c2a5335052df"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/assets/verification_keyframes.png",
-      "size_bytes": 478545,
-      "sha256": "f90f20a1f06c13022f50541e4ddb0ab51d1a4214fe6b5029f0a1f8343d7e2596"
+      "size_bytes": 501432,
+      "sha256": "eb5524589aef4110002edc3a5542524ba3c1333b50f9b1751198208f7b0b4392"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_c3d/P001_C4_V_Walk-normal_EXP011_RUN004_0kg_20261230.c3d",
@@ -2148,68 +2148,68 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN004_0kg_20261230.npz",
-      "size_bytes": 110840,
-      "sha256": "6b061cf169d34fe28765b5a2b90bae757496439d82e4fd2b40985548ccf0e973"
+      "size_bytes": 110893,
+      "sha256": "7ef983d42bb6597673651c3e4eb3d3b8b795b19161f014e005617a0e07fe01b1"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN005_0kg_20261230.npz",
-      "size_bytes": 109902,
-      "sha256": "35262b2404848feafa2257dc5f8c2d2e58679d7e6be6ff2d1828448884dc2ab5"
+      "size_bytes": 109964,
+      "sha256": "30b7f6a1709d3849bf0de4aa0b521866c2c63e6035f1e24b75a74bc1c2e68f85"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN007_0kg_20261230.npz",
       "size_bytes": 111705,
-      "sha256": "ddff97669df68e9b7952ac3ac286c67167b579dcac419ed21371dfee816c984d"
+      "sha256": "a878fd87ee095b73247bac8a6228ee89247a65130c715b6675c7ac3245e2a8a9"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN009_0kg_20261230.npz",
-      "size_bytes": 114757,
-      "sha256": "93786830f6d50b6dc297ef0e1a53b305428a80f9489877e7c32c23066317b3ac"
+      "size_bytes": 114754,
+      "sha256": "4264bc7a69d407f55b0448d347c89b9663b18ea1e40265c98cdb2bfa69ae174d"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN010_0kg_20261230.npz",
-      "size_bytes": 113262,
-      "sha256": "ce26c02058a84dfbcab6efb61d27fd4a01a99569f32e8ec6dba8e8fc145613ac"
+      "size_bytes": 113265,
+      "sha256": "3e7d597631e953877a55d9af4978a3f2624ad0cbcaeed21682e23c4c3d2addd1"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/amass_npz/P001_C4_V_Walk-normal_EXP011_RUN011_0kg_20261230.npz",
-      "size_bytes": 112291,
-      "sha256": "ba29295c05ef096c650dc0c2af00860593120c2b986c2db2dfe7b943ef833567"
+      "size_bytes": 112241,
+      "sha256": "67e7cb9ed9fc575d7bbe438e6b51e2f0b7f76eeafb08d87b166ae6b976440343"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 441987,
-      "sha256": "c1d4a6bc4ecc9f8f04b3858a7a6340f603fe8b3b4ebd0119a739a205546eba09"
+      "size_bytes": 441184,
+      "sha256": "1ca36519bd0e940117e9dfe1dcde39d2c5aafda5ccdf8046385612d40f1308c3"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 438625,
-      "sha256": "811a7399b04abbbdd2d193673933ceb6a0831e2b4685e937c97af009a8526948"
+      "size_bytes": 437934,
+      "sha256": "9a535e519858fb544015f948925e062d58477667ad28710a04392b7f7c645ac8"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 445386,
-      "sha256": "5723bb4ba8fd16d4b2624d1dcdfdb4c4d1893f95d0ca2924beaa1f8b96acc059"
+      "size_bytes": 444508,
+      "sha256": "0e1b707410f6e131ccafcac00a4631bb9c81a1ffeeb82e177d2b02b3d5a290f5"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 457338,
-      "sha256": "bb3a9f0231bf5bd0b35c22b8631439948ff1262d3dc49ad01cec48e0ce797f92"
+      "size_bytes": 457312,
+      "sha256": "2f46cedd014b3730fbcdc6335dff7cf6e2a569e530489280a82b7b58387c8aef"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-004.parquet",
-      "size_bytes": 451328,
-      "sha256": "d7fccf61cdcfad7378e3ea40c1ae78d60cb9da7c3a23f4ff85e1dc2620516299"
+      "size_bytes": 450512,
+      "sha256": "fe485a625f4dd817896ea6b3a559233b7d38eca4bc600e4bd5dbf3efb1387570"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/data_smpl/chunk-000/file-005.parquet",
-      "size_bytes": 447674,
-      "sha256": "9c3175758a7c105674dce09f4cbbba55314d737132404cc2d2f7f935e828b046"
+      "size_bytes": 446837,
+      "sha256": "92ea464b02864df0342df4de917cab3424eb40784a95f6e711a15c244420b48c"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/episodes.parquet",
-      "size_bytes": 37506,
-      "sha256": "a6745057c2614a7a1bf129b98a202ab37576eec21185fcde870d7ed9d646be82"
+      "size_bytes": 37543,
+      "sha256": "8455604c45d875b2cd63552928c88753da6290ff28db936fe403a76acb73e452"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/foot_steps.parquet",
@@ -2219,7 +2219,7 @@
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/info.json",
       "size_bytes": 69213,
-      "sha256": "2429d829b6a52d416de8ca49162620b22ecc5466976978a56ecf2a5225d4cd79"
+      "sha256": "d4f45add96fb2df35afc26783445df17aebc3ef21f1abf4e8a372b3bf943457e"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/lrdt_auto_labels.parquet",
@@ -2233,13 +2233,13 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/qc_report.json",
-      "size_bytes": 51545,
-      "sha256": "5f16489af8e06b46708172ecbf75aea0dd84dcbbcab4f09430ade1610d4e1f05"
+      "size_bytes": 51550,
+      "sha256": "43d93932b0265c6c813bfd0c30c88cd32375e68b327c5378dae9e345059868d8"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/stats.json",
-      "size_bytes": 9976,
-      "sha256": "c7ca7a3141a7f2513a16497d16b9d226f77819ea7d64e7b3e83c109f77861f0b"
+      "size_bytes": 9972,
+      "sha256": "9527553fd84a194155d8100bd219df1838a1fbf9c41c6d0e4138f22318ecc751"
     },
     {
       "path": "C4_terrain/P001_V_Walk-normal/meta/subtasks.parquet",
@@ -2283,23 +2283,23 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/QC_REPORT-zh.md",
-      "size_bytes": 17414,
-      "sha256": "2b67e18ec65f18f4b68ec60dab2c3b81cbc9f80dce22d2291aff358daaa530a1"
+      "size_bytes": 17415,
+      "sha256": "77e1c4fc38446c77578fc763788fc49bb361be36c6653ff8d02d6f344aa6dead"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/QC_REPORT.md",
-      "size_bytes": 17515,
-      "sha256": "c6b6237c9a3a95779c3cd5fee1014076bc50afba0be867c6b7161f203d730933"
+      "size_bytes": 17516,
+      "sha256": "9710ed09449b85b5cf79fb436940cbd5c3d3997d5c8e8b32f399ff56995bd336"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/assets/smpl_50pt_grf_preview.gif",
-      "size_bytes": 10694819,
-      "sha256": "e690ea981835254199fe79bed836f7b073055a4be8819450f1e9319e0a187634"
+      "size_bytes": 10499200,
+      "sha256": "2ed064e3a7045a8b21bef4bc99e91abdbf36ed637a240bcd5cd7ecc53d56157e"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/assets/verification_keyframes.png",
-      "size_bytes": 467677,
-      "sha256": "00f226dcad5ade373ae93e0cd7ea788e45814f84c32c6ce14aa1086caa372514"
+      "size_bytes": 492266,
+      "sha256": "09a9761a0005680f5140603df60acad12e9e31064baccd4356cbde5fffdc4ba4"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_c3d/P001_C4_V_Walk-slow_EXP010_RUN020_0kg_20261230.c3d",
@@ -2343,48 +2343,48 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN020_0kg_20261230.npz",
-      "size_bytes": 148537,
-      "sha256": "4908311025c6a1fc0c69908324d436f9e4fd828f0e4323077739ba773d06d53d"
+      "size_bytes": 148516,
+      "sha256": "cfb14fb86dd8559565bae6724ba2edfbafda88c54463b9377b9a4263d14e0665"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN022_0kg_20261230.npz",
-      "size_bytes": 141663,
-      "sha256": "b6219ad25b6b7af35ae20540d616e7a6036886459553889eaf8fe94d750242f1"
+      "size_bytes": 141719,
+      "sha256": "36a9d4cae5ccb89d179e7ddfe8432918fe91b9b9ecb34512befbaf107c926589"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP010_RUN024_0kg_20261230.npz",
-      "size_bytes": 144436,
-      "sha256": "67c52d80d7f908c1f45066f6c143db79a73e50873f8a3acb758647a12441a289"
+      "size_bytes": 144493,
+      "sha256": "581aadb0667dcc7255ecdfda029fff040c264f046e36942da408428af0e4497f"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/amass_npz/P001_C4_V_Walk-slow_EXP012_RUN002_0kg_20261230.npz",
-      "size_bytes": 139024,
-      "sha256": "e9ab3c223a61eac9a3c726f8d4ce9551583035a85c4604735fec0c6b519b98f9"
+      "size_bytes": 139068,
+      "sha256": "bdfce1d6e649d7dbce044bbb570eb2bf805328996594c6834f15d73ba0b44769"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-000.parquet",
-      "size_bytes": 600900,
-      "sha256": "1ee4223d8ce0cf860058a54461c90f36a450e7b873e8ed16f88e5ed9e7259394"
+      "size_bytes": 600888,
+      "sha256": "85802645ec1825e42affe70213caa11297ca313cf6c2cc6f950607806dde3cb2"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-001.parquet",
-      "size_bytes": 565473,
-      "sha256": "e1e04996a68d376515b9a6502c347ac967821b6e0358a5b016249c7bb12a21bd"
+      "size_bytes": 565522,
+      "sha256": "cea76e9d28e2aaf05bbd34a851a0570d31ac12f530a25b36bb803d6308e3e353"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-002.parquet",
-      "size_bytes": 576601,
-      "sha256": "969ee3642952b82744798012057cfb952e357feab4eb6830567ea530b34c9025"
+      "size_bytes": 576760,
+      "sha256": "442b432536541c23f6ecec444a6be5175f24fb57fbd37b339362fa2826679617"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/data_smpl/chunk-000/file-003.parquet",
-      "size_bytes": 554905,
-      "sha256": "ba27955c53cd01c4d8bea1e40860d266f2e692ca891658932237477c19360633"
+      "size_bytes": 554977,
+      "sha256": "8b6060ae44d3a050f870f266b12e0ffbce1347226217785f15f7dceebda1e0a3"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/episodes.parquet",
-      "size_bytes": 35814,
-      "sha256": "634152ef4716e918461c4d0eff439f4a52dca83682a13ce7f678dfde626e1f70"
+      "size_bytes": 35872,
+      "sha256": "a650520633ffe0047950ce13faff1390a64d3f630a83ad418b2d69608f0ef04b"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/foot_steps.parquet",
@@ -2394,7 +2394,7 @@
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/info.json",
       "size_bytes": 67489,
-      "sha256": "384efeb40eb74ddba8b856d90712e9642dc2b4ef0a36f16f0112d78139318675"
+      "sha256": "e7a29c3ffb9edb4b0ebf5aa81d492fccd35108f563e187bca22a5d7c61a098be"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/lrdt_auto_labels.parquet",
@@ -2408,13 +2408,13 @@
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/qc_report.json",
-      "size_bytes": 36636,
-      "sha256": "8961ea3a9c6b075fd21522a2ec53262ebc960741dbfd7fe116a4ca49ae445101"
+      "size_bytes": 36645,
+      "sha256": "7f6f60790c88ccb0c7ccd318506f3f58cda0cbd6d4046f0f991877965b64f1c9"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/stats.json",
-      "size_bytes": 9965,
-      "sha256": "236310d2a69b6c217b7ca87ed404f72996e7e141a2761567daf2f179fe9dfea7"
+      "size_bytes": 9969,
+      "sha256": "3ccb07d2e67406b8fd12ecf9538dd855fa14e893bdbd5a0deca36f0392cd5d27"
     },
     {
       "path": "C4_terrain/P001_V_Walk-slow/meta/subtasks.parquet",
@@ -2453,18 +2453,18 @@
     },
     {
       "path": "README-zh.md",
-      "size_bytes": 22301,
-      "sha256": "622b5ea69d26a0ca809649b3e525bdd4e075cdd6fb064e69645736be70d4f03b"
+      "size_bytes": 22534,
+      "sha256": "d297f2b97e550a600d198dda2d32fb9232e290dbb43cfb3133b64141e93059fd"
     },
     {
       "path": "README.md",
-      "size_bytes": 23519,
-      "sha256": "52e08b3acc9cc5a7f388e0cbb2181b40182050fd8414d6b1198e9b369d068089"
+      "size_bytes": 23745,
+      "sha256": "1ed4cb0a9a374a5eb18fa2cd97a813c30840294000ee8b2df0efac90c9d92ff9"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "size_bytes": 17847,
-      "sha256": "b8888207ca85a9000650bbeb979b650707c39a37c95c2df5e4e09412c44efed2"
+      "size_bytes": 18881,
+      "sha256": "cec232ebee6ce8e156a5bc988242719e8f53c442682ea42064ed6301132a843a"
     },
     {
       "path": "assets/C1_walk_normal_verification_keyframes.png",
@@ -2478,23 +2478,23 @@
     },
     {
       "path": "assets/multi_terrain_perspective_grf_preview.gif",
-      "size_bytes": 13331358,
-      "sha256": "f4aded5a5e454dc3598f6b269c946845182c0e27d22a55df9e10b50e44da7e10"
+      "size_bytes": 13356817,
+      "sha256": "fef21ee943d1eb5ba9540f61a37e943a63c8ed34c8a2f0c19e58e937e23c46de"
     },
     {
       "path": "meta/kineforce_metadata.parquet",
-      "size_bytes": 35285,
-      "sha256": "cee1a1bd3773325843134a3de6d848f78d719e1fb5fdf2190c82578e80467464"
+      "size_bytes": 35496,
+      "sha256": "62abd7d41b508e1024501657b42d5902508342ff7c3b51cf1a645229261a1360"
     },
     {
       "path": "meta/lrdt_provenance.json",
-      "size_bytes": 62964,
-      "sha256": "b8562a93219852d1c0a749599ade86875d85cba2ef6f746f6c3a4bd2d628dc8e"
+      "size_bytes": 62963,
+      "sha256": "ed078c8c79e9e4df73e8299f104d705fc5b119f8440bc7d7c6a5aae390f9bbfe"
     },
     {
       "path": "meta/lrdt_semantic_audit.json",
       "size_bytes": 237256,
-      "sha256": "5b6f3004289bf14911016ab4f895779bb5e4a4af280103121b61ba3a30ec6f71"
+      "sha256": "9aca963466f1f5259fd7c8b710758d1c69edb36b0a3a5b421e3819cd83b85fb0"
     }
   ]
 }

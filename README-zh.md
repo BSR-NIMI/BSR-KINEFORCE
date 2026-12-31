@@ -20,7 +20,7 @@
 
 ## 概览
 
-- **模态与范围**：LeRobot v3.0 风格、AMASS 与 C3D 多模态联合数据集，当前包含受试者 **P001** 的 **15 个动作组 / 58 条同步试次**，覆盖平地全向移动（**`C1_locomotion/`**，6 组 / 19 条）与三维倾斜复杂地形通行（**`C4_terrain/`**，9 组 / 39 条，包含 **M 型**、**V 型** 与 **A 型** 地形阵列）——合计 **218,748 个 100 Hz 数据帧**（**36.46 分钟**，**109,374 帧 50 Hz SMPL**，**2,710 个完整步 / 2,526 个受力有效步**，受试者 75 kg / 183 cm）。全部 58 条上线试次均达到 **B 级及以上**（**S=5、A=27、B=26、C=0、Reject=0**）。
+- **模态与范围**：LeRobot v3.0 风格、AMASS 与 C3D 多模态联合数据集，当前包含受试者 **P001** 的 **15 个动作组 / 58 条同步试次**，覆盖平地全向移动（**`C1_locomotion/`**，6 组 / 19 条）与三维倾斜复杂地形通行（**`C4_terrain/`**，9 组 / 39 条，包含 **M 型**、**V 型** 与 **A 型** 地形阵列）——合计 **218,748 个 100 Hz 数据帧**（**36.46 分钟**，**109,374 帧 50 Hz SMPL**，**2,710 个完整步 / 2,526 个受力有效步**，受试者 75 kg / 183 cm）。全部 58 条上线试次均达到 **B 级及以上**（**S=5、A=25、B=28、C=0、Reject=0**）。
 - **坐标系与采样率**：采用右手 **FLU** 世界坐标系（+X 向前、+Y 向左、+Z 向上，LRDT v1.4 原生场地坐标系），国际单位制（m、N、N·m）。光学动捕与 60 根骨架为 **100 Hz**，地形自适应贴地 SMPL 为 **50 Hz**（严格 2:1 帧对齐），净合力、逐脚六维力/力矩与多板 Type-2 C3D 为 **1000 Hz**（平地 40/39 板、M 地形 18 板、V/A 地形 17 块在位活跃力板），头部脱敏参考 RGB 视频为 **30 fps**。
 - **缺失与质量保障**：动捕遮挡、未知接触状态与极少量 1000 Hz 硬件缺测样本均通过掩码或可空字段如实保留（不补 0、不插值）；多脚共板受力不做人工分摊。每个动作包内随附中英文质量报告（`QC_REPORT.md` / `QC_REPORT-zh.md`）及机读报告（`meta/qc_report.json`），覆盖 10 项定量门禁，含面向非插值数据的 **6-DOF 刚体可观测性（G4）** 与三维倾斜板面真实防穿地检测（G8）。
 
@@ -122,18 +122,18 @@ BSR-KINEFORCE/
 | [P001_F_Walk-backward](C1_locomotion/P001_F_Walk-backward/) | F | 1 | 30,488 | 458 / 452 (98.7%) | [1S](C1_locomotion/P001_F_Walk-backward/QC_REPORT-zh.md) | 3.27% / **2.86%** | 9.79 mm | 0.0116 m/s | 100.0% |
 | [P001_F_Walk-sideways](C1_locomotion/P001_F_Walk-sideways/) | F | 1 | 30,008 | 475 / 475 (100.0%) | [1S](C1_locomotion/P001_F_Walk-sideways/QC_REPORT-zh.md) | 2.75% / **2.73%** | 9.38 mm | 0.0040 m/s | 100.0% |
 | [P001_F_Turn-in-place](C1_locomotion/P001_F_Turn-in-place/) | F | 1 | 30,068 | 240 / 114 (47.5%) | [1S](C1_locomotion/P001_F_Turn-in-place/QC_REPORT-zh.md) | 2.06% / **1.95%** | 9.63 mm | 0.0012 m/s | 100.0% |
-| [P001_M_Walk-slow](C4_terrain/P001_M_Walk-slow/) | M | 5 | 5,308 | 30 / 30 (100.0%) | [5A](C4_terrain/P001_M_Walk-slow/QC_REPORT-zh.md) | 2.79% / **2.76%** | 8.73 mm | 0.0050 m/s | 100.0% |
-| [P001_M_Walk-normal](C4_terrain/P001_M_Walk-normal/) | M | 5 | 4,094 | 30 / 30 (100.0%) | [5A](C4_terrain/P001_M_Walk-normal/QC_REPORT-zh.md) | 4.80% / **4.13%** | 9.19 mm | 0.0060 m/s | 100.0% |
-| [P001_M_Walk-fast](C4_terrain/P001_M_Walk-fast/) | M | 4 | 2,534 | 24 / 24 (100.0%) | [4B](C4_terrain/P001_M_Walk-fast/QC_REPORT-zh.md) | 7.44% / **5.74%** | 9.57 mm | 0.0223 m/s | 100.0% |
-| [P001_V_Walk-slow](C4_terrain/P001_V_Walk-slow/) | V | 4 | 3,852 | 24 / 24 (100.0%) | [4A](C4_terrain/P001_V_Walk-slow/QC_REPORT-zh.md) | 4.71% / **4.43%** | 11.34 mm | 0.0055 m/s | 100.0% |
-| [P001_V_Walk-normal](C4_terrain/P001_V_Walk-normal/) | V | 6 | 4,506 | 30 / 30 (100.0%) | [5A 1B](C4_terrain/P001_V_Walk-normal/QC_REPORT-zh.md) | 3.99% / **3.69%** | 10.64 mm | 0.0128 m/s | 99.59% |
-| [P001_V_Walk-fast](C4_terrain/P001_V_Walk-fast/) | V | 4 | 2,438 | 16 / 16 (100.0%) | [4B](C4_terrain/P001_V_Walk-fast/QC_REPORT-zh.md) | 6.89% / **6.79%** | 11.76 mm | 0.0221 m/s | 97.53% |
-| [P001_A_Walk-slow](C4_terrain/P001_A_Walk-slow/) | A | 1 | 600 | 6 / 6 (100.0%) | [1B](C4_terrain/P001_A_Walk-slow/QC_REPORT-zh.md) | 4.32% / **4.19%** | 11.39 mm | 0.0085 m/s | 100.0% |
-| [P001_A_Walk-normal](C4_terrain/P001_A_Walk-normal/) | A | 5 | 1,782 | 25 / 25 (100.0%) | [5B](C4_terrain/P001_A_Walk-normal/QC_REPORT-zh.md) | 4.68% / **4.14%** | 12.13 mm | 0.0112 m/s | 100.0% |
-| [P001_A_Walk-fast](C4_terrain/P001_A_Walk-fast/) | A | 5 | 974 | 16 / 16 (100.0%) | [5B](C4_terrain/P001_A_Walk-fast/QC_REPORT-zh.md) | 3.49% / **4.64%** | 13.49 mm | 0.0248 m/s | 100.0% |
+| [P001_M_Walk-slow](C4_terrain/P001_M_Walk-slow/) | M | 5 | 5,308 | 30 / 30 (100.0%) | [5A](C4_terrain/P001_M_Walk-slow/QC_REPORT-zh.md) | 2.79% / **2.76%** | 9.62 mm | 0.0050 m/s | 100.0% |
+| [P001_M_Walk-normal](C4_terrain/P001_M_Walk-normal/) | M | 5 | 4,094 | 30 / 30 (100.0%) | [5A](C4_terrain/P001_M_Walk-normal/QC_REPORT-zh.md) | 4.80% / **4.13%** | 10.12 mm | 0.0060 m/s | 100.0% |
+| [P001_M_Walk-fast](C4_terrain/P001_M_Walk-fast/) | M | 4 | 2,534 | 24 / 24 (100.0%) | [4B](C4_terrain/P001_M_Walk-fast/QC_REPORT-zh.md) | 7.44% / **5.74%** | 10.31 mm | 0.0223 m/s | 100.0% |
+| [P001_V_Walk-slow](C4_terrain/P001_V_Walk-slow/) | V | 4 | 3,852 | 24 / 24 (100.0%) | [2A 2B](C4_terrain/P001_V_Walk-slow/QC_REPORT-zh.md) | 4.71% / **4.43%** | 12.02 mm | 0.0055 m/s | 100.0% |
+| [P001_V_Walk-normal](C4_terrain/P001_V_Walk-normal/) | V | 6 | 4,506 | 30 / 30 (100.0%) | [5A 1B](C4_terrain/P001_V_Walk-normal/QC_REPORT-zh.md) | 3.99% / **3.69%** | 11.30 mm | 0.0128 m/s | 99.59% |
+| [P001_V_Walk-fast](C4_terrain/P001_V_Walk-fast/) | V | 4 | 2,438 | 16 / 16 (100.0%) | [4B](C4_terrain/P001_V_Walk-fast/QC_REPORT-zh.md) | 6.89% / **6.79%** | 12.17 mm | 0.0221 m/s | 97.53% |
+| [P001_A_Walk-slow](C4_terrain/P001_A_Walk-slow/) | A | 1 | 600 | 6 / 6 (100.0%) | [1B](C4_terrain/P001_A_Walk-slow/QC_REPORT-zh.md) | 4.32% / **4.19%** | 12.38 mm | 0.0085 m/s | 100.0% |
+| [P001_A_Walk-normal](C4_terrain/P001_A_Walk-normal/) | A | 5 | 1,782 | 25 / 25 (100.0%) | [5B](C4_terrain/P001_A_Walk-normal/QC_REPORT-zh.md) | 4.68% / **4.14%** | 12.63 mm | 0.0112 m/s | 100.0% |
+| [P001_A_Walk-fast](C4_terrain/P001_A_Walk-fast/) | A | 5 | 974 | 16 / 16 (100.0%) | [5B](C4_terrain/P001_A_Walk-fast/QC_REPORT-zh.md) | 3.49% / **4.64%** | 14.00 mm | 0.0248 m/s | 100.0% |
 
 - **全库合计**：**58 条试次**，**218,748 帧 @100 Hz**（**36.46 分钟**），**109,374 帧 50 Hz SMPL**，**2,710 个完整步 / 2,526 个受力有效步**，受试者 P001（75 kg，183 cm）。
-- **质检分布**：**S=5、A=27、B=26、C=0、Reject=0**（**100% B 级及以上**；**32/58 条 S/A 完整入训资格**）。全部 15 个动作组通过 `verify_dataset.py`、`audit_lrdt_dataset.py` 与 `same_subject_betas_frozen = true` 校验。
+- **质检分布**：**S=5、A=25、B=28、C=0、Reject=0**（**100% B 级及以上**；**30/58 条 S/A 完整入训资格**）。全部 15 个动作组通过 `verify_dataset.py`、`audit_lrdt_dataset.py` 与 `same_subject_betas_frozen = true` 校验；全部 39 条 `C4_terrain` SMPL 已按实测 `19.0 mm` 鞋底厚（`180.0 - 178.1 cm`）执行三维斜板贴地对齐，支撑期光脚脚底距斜板表面中位 **`0.64–0.97 mm`**（G8 防穿地 **58/58 全部 S 级**）。
 - **A 型地形纯板上裁剪**：由于 A 型拱台外侧预备区存在光学相机遮挡，`C4_terrain/P001_A_*` 严格按有效受力板上段（`Fz >= 20 N`，`pad = 0.0 s`）裁剪，全部 11 条上线试次 6-DOF 刚体可观测率均达 `100.0%`（核心节段失锁 `0.00 s`）。
 - **训练筛选建议**：可通过根目录 `meta/kineforce_metadata.parquet` 或各组 `meta/episodes.parquet` 中的 `l4_qc_grade_episode`、`l4_train_eligible_full`、`l4_clean_window5s_ratio_pct` 筛选严格 S/A 整段或清洁滑窗。
 

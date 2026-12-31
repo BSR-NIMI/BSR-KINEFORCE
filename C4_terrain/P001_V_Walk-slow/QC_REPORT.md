@@ -4,26 +4,26 @@
 
 - **Dataset Directory**: `BSR-KINEFORCE/C4_terrain/P001_V_Walk-slow`
 - **QC Profile**: `lrts_cross40_50pt_v1`
-- **Generated At (UTC)**: `2026-12-31T10:38:27.916996+00:00` (elapsed `1.28 s`)
+- **Generated At (UTC)**: `2026-12-31T11:44:00.383179+00:00` (elapsed `1.54 s`)
 - **Total Scale**: `4` episode(s) / `0.64` min
-- **Episode Grade Distribution**: `S=0` · `A=4` · `B=0` · `C=0` · `Reject=0`
-- **Full-Episode Train-Eligible (S/A)**: `4/4` | **Mean 5 s Window S/A Ratio**: `86.87%`
+- **Episode Grade Distribution**: `S=0` · `A=2` · `B=2` · `C=0` · `Reject=0`
+- **Full-Episode Train-Eligible (S/A)**: `2/4` | **Mean 5 s Window S/A Ratio**: `86.87%`
 
 ## 1. Episode-Level Summary (Worst-Gate Rule)
 
 | Ep | Run | Action | Duration | **Final Grade** | 5s Window S/A | Sync Lag (10 ms step) | Force Noise (med / max) | Dropout % / Core Underdet. | STA (Rigid/Pelvis/Limb mm) | Steady Closure (Root / CoM) | Non-Pivot Slip (m/s) | Shared Plate % | SMPL (mm) | SPARC (Swing / CoM5s) | Downgrade Drivers |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `EXP-010_RUN-020` | `walk_slow` | `9.96s` | **`A`** | `100.0%` | `-10.0ms` | `0.0986/0.1068 N` | `0.1627%` / `0.0s` | `1.325/2.341/5.952` | `4.45%` / `4.221%` | `0.00673` | `0.0%` | `11.602` | `-1.66/-2.361` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.221% all=4.113% (n=531); root_proxy steady=4.45% all=4.17%; G9 SMPL Conversion Accuracy [A]: mpmpe=11.60mm, flex_diff=1.19mm, betas_frozen=True |
-| `1` | `EXP-010_RUN-022` | `walk_slow` | `9.52s` | **`A`** | `47.48%` | `-10.0ms` | `0.099/0.1084 N` | `0.2143%` / `0.0s` | `1.141/2.171/5.139` | `4.806%` / `4.645%` | `0.00557` | `0.0%` | `11.44` | `-1.662/-2.261` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G4 Optical, Rigid Obs. & STA [A]: drop=0.2143%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.141mm, sta_pelvis=2.171mm, sta_limb=5.139mm; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.645% all=4.445% (n=495); root_proxy steady=4.81% all=4.48%; G9 SMPL Conversion Accuracy [A]: mpmpe=11.44mm, flex_diff=1.22mm, betas_frozen=True |
-| `2` | `EXP-010_RUN-024` | `walk_slow` | `9.7s` | **`A`** | `100.0%` | `-10.0ms` | `0.0978/0.1105 N` | `0.0577%` / `0.0s` | `1.115/2.214/5.472` | `4.712%` / `4.472%` | `0.00394` | `0.0%` | `11.237` | `-1.661/-2.143` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.472% all=4.415% (n=528); root_proxy steady=4.71% all=4.50%; G9 SMPL Conversion Accuracy [A]: mpmpe=11.24mm, flex_diff=1.29mm, betas_frozen=True |
-| `3` | `EXP-012_RUN-002` | `walk_slow` | `9.34s` | **`A`** | `100.0%` | `-10.0ms` | `0.0985/0.1111 N` | `0.3276%` / `0.0s` | `1.142/2.804/4.902` | `4.698%` / `4.391%` | `0.00543` | `0.0%` | `10.64` | `-1.658/-2.08` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G4 Optical, Rigid Obs. & STA [A]: drop=0.3276%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.142mm, sta_pelvis=2.804mm, sta_limb=4.902mm; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.391% all=4.168% (n=493); root_proxy steady=4.70% all=4.28%; G9 SMPL Conversion Accuracy [A]: mpmpe=10.64mm, flex_diff=0.94mm, betas_frozen=True |
+| `0` | `EXP-010_RUN-020` | `walk_slow` | `9.96s` | **`B`** | `100.0%` | `-10.0ms` | `0.0986/0.1068 N` | `0.1627%` / `0.0s` | `1.325/2.341/5.952` | `4.45%` / `4.221%` | `0.00673` | `0.0%` | `12.272` | `-1.66/-2.361` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.221% all=4.113% (n=531); root_proxy steady=4.45% all=4.17%; G9 SMPL Conversion Accuracy [B]: mpmpe=12.27mm, flex_diff=1.43mm, betas_frozen=True |
+| `1` | `EXP-010_RUN-022` | `walk_slow` | `9.52s` | **`B`** | `47.48%` | `-10.0ms` | `0.099/0.1084 N` | `0.2143%` / `0.0s` | `1.141/2.171/5.139` | `4.806%` / `4.645%` | `0.00557` | `0.0%` | `12.16` | `-1.662/-2.261` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G4 Optical, Rigid Obs. & STA [A]: drop=0.2143%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.141mm, sta_pelvis=2.171mm, sta_limb=5.139mm; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.645% all=4.445% (n=495); root_proxy steady=4.81% all=4.48%; G9 SMPL Conversion Accuracy [B]: mpmpe=12.16mm, flex_diff=1.64mm, betas_frozen=True |
+| `2` | `EXP-010_RUN-024` | `walk_slow` | `9.7s` | **`A`** | `100.0%` | `-10.0ms` | `0.0978/0.1105 N` | `0.0577%` / `0.0s` | `1.115/2.214/5.472` | `4.712%` / `4.472%` | `0.00394` | `0.0%` | `11.887` | `-1.661/-2.143` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.472% all=4.415% (n=528); root_proxy steady=4.71% all=4.50%; G9 SMPL Conversion Accuracy [A]: mpmpe=11.89mm, flex_diff=1.74mm, betas_frozen=True |
+| `3` | `EXP-012_RUN-002` | `walk_slow` | `9.34s` | **`A`** | `100.0%` | `-10.0ms` | `0.0985/0.1111 N` | `0.3276%` / `0.0s` | `1.142/2.804/4.902` | `4.698%` / `4.391%` | `0.00543` | `0.0%` | `11.298` | `-1.658/-2.08` | G2 Hardware Sync [A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True; G4 Optical, Rigid Obs. & STA [A]: drop=0.3276%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.142mm, sta_pelvis=2.804mm, sta_limb=4.902mm; G6 Vertical Dynamics Closure [A]: com_field_m [primary] steady=4.391% all=4.168% (n=493); root_proxy steady=4.70% all=4.28%; G9 SMPL Conversion Accuracy [A]: mpmpe=11.30mm, flex_diff=1.42mm, betas_frozen=True |
 
 ## 2. 10-Gate Grade Matrix
 
 | Run | Action | G1 Redlines | G2 Sync | G3 Force | G4 Optical | G5 Quat | G6 Closure | G7 Slip | G8 Penetr. | G9 SMPL | G10 Limits/SPARC | **Final** |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `EXP-010_RUN-020` | `walk_slow` | S | A | S | S | S | A | S | S | A | S | **`A`** |
-| `EXP-010_RUN-022` | `walk_slow` | S | A | S | A | S | A | S | S | A | S | **`A`** |
+| `EXP-010_RUN-020` | `walk_slow` | S | A | S | S | S | A | S | S | B | S | **`B`** |
+| `EXP-010_RUN-022` | `walk_slow` | S | A | S | A | S | A | S | S | B | S | **`B`** |
 | `EXP-010_RUN-024` | `walk_slow` | S | A | S | S | S | A | S | S | A | S | **`A`** |
 | `EXP-012_RUN-002` | `walk_slow` | S | A | S | A | S | A | S | S | A | S | **`A`** |
 
@@ -77,8 +77,8 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `EXP-010_RUN-020` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-010_RUN-020` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`A`** | com_field_m [primary] steady=4.221% all=4.113% (n=531); root_proxy steady=4.45% all=4.17% |
 | `EXP-010_RUN-020` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00673m/s |
-| `EXP-010_RUN-020` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=0.000mm (vs 3D plate surfaces + prep floor) |
-| `EXP-010_RUN-020` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=11.60mm, flex_diff=1.19mm, betas_frozen=True |
+| `EXP-010_RUN-020` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.770mm (vs 3D plate surfaces + prep floor) |
+| `EXP-010_RUN-020` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`B`** | mpmpe=12.27mm, flex_diff=1.43mm, betas_frozen=True |
 | `EXP-010_RUN-020` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.66 (n=4), sparc_com_5s=-2.361 |
 | `EXP-010_RUN-022` | G1 Engineering Redlines | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-010_RUN-022` | G2 Hardware Sync | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -87,8 +87,8 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `EXP-010_RUN-022` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=1.19e-07, flips=0 |
 | `EXP-010_RUN-022` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`A`** | com_field_m [primary] steady=4.645% all=4.445% (n=495); root_proxy steady=4.81% all=4.48% |
 | `EXP-010_RUN-022` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00557m/s |
-| `EXP-010_RUN-022` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=0.000mm (vs 3D plate surfaces + prep floor) |
-| `EXP-010_RUN-022` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=11.44mm, flex_diff=1.22mm, betas_frozen=True |
+| `EXP-010_RUN-022` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.589mm (vs 3D plate surfaces + prep floor) |
+| `EXP-010_RUN-022` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`B`** | mpmpe=12.16mm, flex_diff=1.64mm, betas_frozen=True |
 | `EXP-010_RUN-022` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.662 (n=4), sparc_com_5s=-2.261 |
 | `EXP-010_RUN-024` | G1 Engineering Redlines | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-010_RUN-024` | G2 Hardware Sync | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -97,8 +97,8 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `EXP-010_RUN-024` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-010_RUN-024` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`A`** | com_field_m [primary] steady=4.472% all=4.415% (n=528); root_proxy steady=4.71% all=4.50% |
 | `EXP-010_RUN-024` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00394m/s |
-| `EXP-010_RUN-024` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=0.000mm (vs 3D plate surfaces + prep floor) |
-| `EXP-010_RUN-024` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=11.24mm, flex_diff=1.29mm, betas_frozen=True |
+| `EXP-010_RUN-024` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.864mm (vs 3D plate surfaces + prep floor) |
+| `EXP-010_RUN-024` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=11.89mm, flex_diff=1.74mm, betas_frozen=True |
 | `EXP-010_RUN-024` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.661 (n=4), sparc_com_5s=-2.143 |
 | `EXP-012_RUN-002` | G1 Engineering Redlines | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-012_RUN-002` | G2 Hardware Sync | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -107,8 +107,8 @@ Each episode receives the **worst grade** among all executed gates (wooden-bucke
 | `EXP-012_RUN-002` | G5 Quaternion Norm & Sign | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-012_RUN-002` | G6 Vertical Dynamics Closure | `episode_stance_fz_gt_350n` | `True` | **`A`** | com_field_m [primary] steady=4.391% all=4.168% (n=493); root_proxy steady=4.70% all=4.28% |
 | `EXP-012_RUN-002` | G7 Non-Pivot Foot Slip | `episode_non_pivot_mid_stance` | `True` | **`S`** | mean_slip=0.00543m/s |
-| `EXP-012_RUN-002` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=0.000mm (vs 3D plate surfaces + prep floor) |
-| `EXP-012_RUN-002` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=10.64mm, flex_diff=0.94mm, betas_frozen=True |
+| `EXP-012_RUN-002` | G8 Ground Penetration | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.128mm (vs 3D plate surfaces + prep floor) |
+| `EXP-012_RUN-002` | G9 SMPL Conversion Accuracy | `required_modality:smpl` | `True` | **`A`** | mpmpe=11.30mm, flex_diff=1.42mm, betas_frozen=True |
 | `EXP-012_RUN-002` | G10 Joint Limits & SPARC Smoothness | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.658 (n=4), sparc_com_5s=-2.08 |
 
 ## 5. Marker Despike / Label-Swap Cleanup Record (`marker-despike-v1`)

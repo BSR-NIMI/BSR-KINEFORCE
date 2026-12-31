@@ -4,7 +4,7 @@
 
 - **检测目录**：`BSR-KINEFORCE/C4_terrain/P001_M_Walk-fast`
 - **配置文件**：`lrts_cross40_50pt_v1`
-- **生成时间 (UTC)**：`2026-12-31T10:38:00.799302+00:00`（耗时 `1.04 s`）
+- **生成时间 (UTC)**：`2026-12-31T11:38:10.242698+00:00`（耗时 `1.16 s`）
 - **总体规模**：`4` 条试次 / `0.42` 分钟
 - **整段评级分布**：`S=0` · `A=0` · `B=4` · `C=0` · `Reject=0`
 - **整段默认入训率（S/A）**：`0/4` | **5s 切片级平均 S/A 占比**：`21.07%`
@@ -13,18 +13,18 @@
 
 | Ep | Run | 动作 | 时长 | **整段评级** | 5s切片 S/A | 滞后(10ms步长) | 力台底噪(中/极) | 丢点% / 核心失锁 | STA(硬/骨盆/肢 mm) | 稳态闭合(根/CoM) | 非枢轴滑步(m/s) | 共板% | SMPL(mm) | SPARC(摆动/CoM5s) | 触发降级短板 |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| `0` | `EXP-009_RUN-003` | `walk_fast` | `6.34s` | **`B`** | `21.14%` | `-10.0ms` | `0.0989/0.1063 N` | `0.0694%` / `0.0s` | `1.029/3.231/4.303` | `8.078%` / `5.804%` | `0.01974` | `0.0%` | `9.97` | `-1.728/-1.687` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[B]: com_field_m [primary] steady=5.804% all=6.165% (n=208); root_proxy steady=8.08% all=9.05%；G7 非枢轴中支撑滑步[A]: mean_slip=0.01974m/s；G9 SMPL 转换精度[A]: mpmpe=9.97mm, flex_diff=3.54mm, betas_frozen=True |
-| `1` | `EXP-009_RUN-004` | `walk_fast` | `6.28s` | **`B`** | `20.38%` | `-10.0ms` | `0.0989/0.1035 N` | `0.0955%` / `0.0s` | `1.198/2.821/4.035` | `6.964%` / `3.661%` | `0.03429` | `0.0%` | `9.3` | `-1.749/-1.673` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[A]: com_field_m [primary] steady=3.661% all=5.679% (n=207); root_proxy steady=6.96% all=8.23%；G7 非枢轴中支撑滑步[B]: mean_slip=0.03429m/s；G9 SMPL 转换精度[A]: mpmpe=9.30mm, flex_diff=3.91mm, betas_frozen=True |
-| `2` | `EXP-009_RUN-005` | `walk_fast` | `6.32s` | **`B`** | `20.89%` | `-10.0ms` | `0.0963/0.1042 N` | `0.5506%` / `0.0s` | `1.262/2.94/4.672` | `7.86%` / `5.68%` | `0.02281` | `0.0%` | `9.455` | `-1.776/-1.745` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G4 光学/刚体可观测性与STA[A]: drop=0.5506%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.262mm, sta_pelvis=2.94mm, sta_limb=4.672mm；G6 垂直动力学闭合[B]: com_field_m [primary] steady=5.68% all=6.66% (n=212); root_proxy steady=7.86% all=8.72%；G7 非枢轴中支撑滑步[A]: mean_slip=0.02281m/s；G9 SMPL 转换精度[A]: mpmpe=9.46mm, flex_diff=3.86mm, betas_frozen=True |
-| `3` | `EXP-009_RUN-008` | `walk_fast` | `6.4s` | **`B`** | `21.88%` | `-10.0ms` | `0.1002/0.1034 N` | `0.1313%` / `0.0s` | `1.147/2.666/4.717` | `7.026%` / `6.914%` | `0.02174` | `0.0%` | `9.678` | `-1.817/-1.815` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[B]: com_field_m [primary] steady=6.914% all=5.836% (n=228); root_proxy steady=7.03% all=7.85%；G7 非枢轴中支撑滑步[A]: mean_slip=0.02174m/s；G9 SMPL 转换精度[B]: mpmpe=9.68mm, flex_diff=4.13mm, betas_frozen=True |
+| `0` | `EXP-009_RUN-003` | `walk_fast` | `6.34s` | **`B`** | `21.14%` | `-10.0ms` | `0.0989/0.1063 N` | `0.0694%` / `0.0s` | `1.029/3.231/4.303` | `8.078%` / `5.804%` | `0.01974` | `0.0%` | `10.667` | `-1.728/-1.687` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[B]: com_field_m [primary] steady=5.804% all=6.165% (n=208); root_proxy steady=8.08% all=9.05%；G7 非枢轴中支撑滑步[A]: mean_slip=0.01974m/s；G9 SMPL 转换精度[B]: mpmpe=10.67mm, flex_diff=4.43mm, betas_frozen=True |
+| `1` | `EXP-009_RUN-004` | `walk_fast` | `6.28s` | **`B`** | `20.38%` | `-10.0ms` | `0.0989/0.1035 N` | `0.0955%` / `0.0s` | `1.198/2.821/4.035` | `6.964%` / `3.661%` | `0.03429` | `0.0%` | `10.07` | `-1.749/-1.673` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[A]: com_field_m [primary] steady=3.661% all=5.679% (n=207); root_proxy steady=6.96% all=8.23%；G7 非枢轴中支撑滑步[B]: mean_slip=0.03429m/s；G9 SMPL 转换精度[B]: mpmpe=10.07mm, flex_diff=4.78mm, betas_frozen=True |
+| `2` | `EXP-009_RUN-005` | `walk_fast` | `6.32s` | **`B`** | `20.89%` | `-10.0ms` | `0.0963/0.1042 N` | `0.5506%` / `0.0s` | `1.262/2.94/4.672` | `7.86%` / `5.68%` | `0.02281` | `0.0%` | `10.118` | `-1.776/-1.745` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G4 光学/刚体可观测性与STA[A]: drop=0.5506%, rigid_obs=100.00%, rigid_core_underdet=0.00s (none), rigid_aux_underdet=0.00s (none), spikes=0, sta_rigid=1.262mm, sta_pelvis=2.94mm, sta_limb=4.672mm；G6 垂直动力学闭合[B]: com_field_m [primary] steady=5.68% all=6.66% (n=212); root_proxy steady=7.86% all=8.72%；G7 非枢轴中支撑滑步[A]: mean_slip=0.02281m/s；G9 SMPL 转换精度[B]: mpmpe=10.12mm, flex_diff=4.37mm, betas_frozen=True |
+| `3` | `EXP-009_RUN-008` | `walk_fast` | `6.4s` | **`B`** | `21.88%` | `-10.0ms` | `0.1002/0.1034 N` | `0.1313%` / `0.0s` | `1.147/2.666/4.717` | `7.026%` / `6.914%` | `0.02174` | `0.0%` | `10.502` | `-1.817/-1.815` | G2 硬件同步[A]: lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True；G6 垂直动力学闭合[B]: com_field_m [primary] steady=6.914% all=5.836% (n=228); root_proxy steady=7.03% all=7.85%；G7 非枢轴中支撑滑步[A]: mean_slip=0.02174m/s；G9 SMPL 转换精度[B]: mpmpe=10.50mm, flex_diff=4.74mm, betas_frozen=True |
 
 ## 2. 10 项门禁逐项等级矩阵
 
 | Run | 动作 | G1 红线 | G2 同步 | G3 力台 | G4 光学 | G5 四元数 | G6 闭合 | G7 滑步 | G8 穿地 | G9 SMPL | G10 限位与SPARC | **最终** |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `EXP-009_RUN-003` | `walk_fast` | S | A | S | S | S | B | A | S | A | S | **`B`** |
-| `EXP-009_RUN-004` | `walk_fast` | S | A | S | S | S | A | B | S | A | S | **`B`** |
-| `EXP-009_RUN-005` | `walk_fast` | S | A | S | A | S | B | A | S | A | S | **`B`** |
+| `EXP-009_RUN-003` | `walk_fast` | S | A | S | S | S | B | A | S | B | S | **`B`** |
+| `EXP-009_RUN-004` | `walk_fast` | S | A | S | S | S | A | B | S | B | S | **`B`** |
+| `EXP-009_RUN-005` | `walk_fast` | S | A | S | A | S | B | A | S | B | S | **`B`** |
 | `EXP-009_RUN-008` | `walk_fast` | S | A | S | S | S | B | A | S | B | S | **`B`** |
 
 ## 3. 评级矩阵与门限标准
@@ -77,8 +77,8 @@
 | `EXP-009_RUN-003` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-009_RUN-003` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`B`** | com_field_m [primary] steady=5.804% all=6.165% (n=208); root_proxy steady=8.08% all=9.05% |
 | `EXP-009_RUN-003` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`A`** | mean_slip=0.01974m/s |
-| `EXP-009_RUN-003` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=1.610mm (vs 3D plate surfaces + prep floor) |
-| `EXP-009_RUN-003` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`A`** | mpmpe=9.97mm, flex_diff=3.54mm, betas_frozen=True |
+| `EXP-009_RUN-003` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.933mm (vs 3D plate surfaces + prep floor) |
+| `EXP-009_RUN-003` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`B`** | mpmpe=10.67mm, flex_diff=4.43mm, betas_frozen=True |
 | `EXP-009_RUN-003` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.728 (n=4), sparc_com_5s=-1.687 |
 | `EXP-009_RUN-004` | G1 工程红线 | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-009_RUN-004` | G2 硬件同步 | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -87,8 +87,8 @@
 | `EXP-009_RUN-004` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-009_RUN-004` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`A`** | com_field_m [primary] steady=3.661% all=5.679% (n=207); root_proxy steady=6.96% all=8.23% |
 | `EXP-009_RUN-004` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`B`** | mean_slip=0.03429m/s |
-| `EXP-009_RUN-004` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=1.446mm (vs 3D plate surfaces + prep floor) |
-| `EXP-009_RUN-004` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`A`** | mpmpe=9.30mm, flex_diff=3.91mm, betas_frozen=True |
+| `EXP-009_RUN-004` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.893mm (vs 3D plate surfaces + prep floor) |
+| `EXP-009_RUN-004` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`B`** | mpmpe=10.07mm, flex_diff=4.78mm, betas_frozen=True |
 | `EXP-009_RUN-004` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.749 (n=4), sparc_com_5s=-1.673 |
 | `EXP-009_RUN-005` | G1 工程红线 | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-009_RUN-005` | G2 硬件同步 | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -97,8 +97,8 @@
 | `EXP-009_RUN-005` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-009_RUN-005` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`B`** | com_field_m [primary] steady=5.68% all=6.66% (n=212); root_proxy steady=7.86% all=8.72% |
 | `EXP-009_RUN-005` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`A`** | mean_slip=0.02281m/s |
-| `EXP-009_RUN-005` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.536mm (vs 3D plate surfaces + prep floor) |
-| `EXP-009_RUN-005` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`A`** | mpmpe=9.46mm, flex_diff=3.86mm, betas_frozen=True |
+| `EXP-009_RUN-005` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.645mm (vs 3D plate surfaces + prep floor) |
+| `EXP-009_RUN-005` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`B`** | mpmpe=10.12mm, flex_diff=4.37mm, betas_frozen=True |
 | `EXP-009_RUN-005` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.776 (n=4), sparc_com_5s=-1.745 |
 | `EXP-009_RUN-008` | G1 工程红线 | `episode_required_modalities` | `True` | **`S`** | passed |
 | `EXP-009_RUN-008` | G2 硬件同步 | `episode` | `True` | **`A`** | lag=-10.0ms (integer-frame step 10.0ms), ratio_ok=True |
@@ -107,8 +107,8 @@
 | `EXP-009_RUN-008` | G5 四元数规范性 | `episode_skeleton` | `True` | **`S`** | max_norm_err=5.96e-08, flips=0 |
 | `EXP-009_RUN-008` | G6 垂直动力学闭合 | `episode_stance_fz_gt_350n` | `True` | **`B`** | com_field_m [primary] steady=6.914% all=5.836% (n=228); root_proxy steady=7.03% all=7.85% |
 | `EXP-009_RUN-008` | G7 非枢轴中支撑滑步 | `episode_non_pivot_mid_stance` | `True` | **`A`** | mean_slip=0.02174m/s |
-| `EXP-009_RUN-008` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=1.761mm (vs 3D plate surfaces + prep floor) |
-| `EXP-009_RUN-008` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`B`** | mpmpe=9.68mm, flex_diff=4.13mm, betas_frozen=True |
+| `EXP-009_RUN-008` | G8 足底防穿地 | `episode_feet_3d_plate_surfaces` | `True` | **`S`** | mean=0.000mm, p99=2.265mm (vs 3D plate surfaces + prep floor) |
+| `EXP-009_RUN-008` | G9 SMPL 转换精度 | `required_modality:smpl` | `True` | **`B`** | mpmpe=10.50mm, flex_diff=4.74mm, betas_frozen=True |
 | `EXP-009_RUN-008` | G10 关节限位与SPARC平滑度 | `episode_sparc_and_smpl_joints22` | `True` | **`S`** | knee_limit_viol=0.000%, sparc_swing=-1.817 (n=4), sparc_com_5s=-1.815 |
 
 ## 5. 动捕鬼点/跳变清理记录（`marker-despike-v1`）

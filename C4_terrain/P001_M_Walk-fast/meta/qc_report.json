@@ -2,8 +2,8 @@
   "spec_version": "SPEC-HMB-DQ-v1.0",
   "profile_name": "lrts_cross40_50pt_v1",
   "dataset_dir": "BSR-KINEFORCE/C4_terrain/P001_M_Walk-fast",
-  "generated_at_utc": "2026-12-31T10:38:00.799302+00:00",
-  "elapsed_s": 1.04,
+  "generated_at_utc": "2026-12-31T11:38:10.242698+00:00",
+  "elapsed_s": 1.16,
   "summary": {
     "total_episodes": 4,
     "total_duration_min": 0.42,
@@ -34,7 +34,7 @@
       "frames_100hz": 634,
       "l4_qc_grade_episode": "B",
       "l4_train_eligible_full": false,
-      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[B](lrdt.com_pos): com_steady=5.804%, com_all=6.165%, root_steady=8.08%, rz=0.973 | 非枢轴滑步[A]: 0.0197m/s | SMPL转换[A]: mpmpe=9.97mm, flex_diff=3.54mm, betas_frozen=True",
+      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[B](lrdt.com_pos): com_steady=5.804%, com_all=6.165%, root_steady=8.08%, rz=0.973 | 非枢轴滑步[A]: 0.0197m/s | SMPL转换[B]: mpmpe=10.67mm, flex_diff=4.43mm, betas_frozen=True",
       "l4_clean_subtask_ratio_pct": null,
       "l4_clean_window5s_ratio_pct": 21.14,
       "gate_grades": {
@@ -46,7 +46,7 @@
         "6_dynamics_closure": "B",
         "7_foot_slip_non_pivot": "A",
         "8_ground_penetration": "S",
-        "9_smpl_conversion": "A",
+        "9_smpl_conversion": "B",
         "10_joint_limits_smooth": "S"
       },
       "gate_details": {
@@ -96,13 +96,13 @@
           "scope": "episode_feet_3d_plate_surfaces",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=1.610mm (vs 3D plate surfaces + prep floor)"
+          "reason": "mean=0.000mm, p99=2.933mm (vs 3D plate surfaces + prep floor)"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
-          "result": "A",
-          "reason": "mpmpe=9.97mm, flex_diff=3.54mm, betas_frozen=True"
+          "result": "B",
+          "reason": "mpmpe=10.67mm, flex_diff=4.43mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -172,12 +172,12 @@
         "l4_friction_util_p99": 0.541,
         "l4_slip_non_pivot_mps": 0.01974,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 1.61,
-        "l4_model_mpmpe_mm": 9.97,
-        "l4_model_flex_ext_diff_mm": 3.542,
+        "l4_penetration_p99_mm": 2.933,
+        "l4_model_mpmpe_mm": 10.667,
+        "l4_model_flex_ext_diff_mm": 4.426,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 0.0,
-        "l4_smpl_stance_sole_z_med_mm": 7.61,
+        "l4_smpl_shoe_sole_offset_mm": 19.0,
+        "l4_smpl_stance_sole_z_med_mm": 0.85,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -1.687,
         "l4_sparc_com_5s_p5": -1.687,
@@ -206,7 +206,7 @@
       "frames_100hz": 628,
       "l4_qc_grade_episode": "B",
       "l4_train_eligible_full": false,
-      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[A](lrdt.com_pos): com_steady=3.661%, com_all=5.679%, root_steady=6.96%, rz=0.932 | 非枢轴滑步[B]: 0.0343m/s | SMPL转换[A]: mpmpe=9.30mm, flex_diff=3.91mm, betas_frozen=True",
+      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[A](lrdt.com_pos): com_steady=3.661%, com_all=5.679%, root_steady=6.96%, rz=0.932 | 非枢轴滑步[B]: 0.0343m/s | SMPL转换[B]: mpmpe=10.07mm, flex_diff=4.78mm, betas_frozen=True",
       "l4_clean_subtask_ratio_pct": null,
       "l4_clean_window5s_ratio_pct": 20.38,
       "gate_grades": {
@@ -218,7 +218,7 @@
         "6_dynamics_closure": "A",
         "7_foot_slip_non_pivot": "B",
         "8_ground_penetration": "S",
-        "9_smpl_conversion": "A",
+        "9_smpl_conversion": "B",
         "10_joint_limits_smooth": "S"
       },
       "gate_details": {
@@ -268,13 +268,13 @@
           "scope": "episode_feet_3d_plate_surfaces",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=1.446mm (vs 3D plate surfaces + prep floor)"
+          "reason": "mean=0.000mm, p99=2.893mm (vs 3D plate surfaces + prep floor)"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
-          "result": "A",
-          "reason": "mpmpe=9.30mm, flex_diff=3.91mm, betas_frozen=True"
+          "result": "B",
+          "reason": "mpmpe=10.07mm, flex_diff=4.78mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -346,12 +346,12 @@
         "l4_friction_util_p99": 0.592,
         "l4_slip_non_pivot_mps": 0.03429,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 1.446,
-        "l4_model_mpmpe_mm": 9.3,
-        "l4_model_flex_ext_diff_mm": 3.912,
+        "l4_penetration_p99_mm": 2.893,
+        "l4_model_mpmpe_mm": 10.07,
+        "l4_model_flex_ext_diff_mm": 4.777,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 0.0,
-        "l4_smpl_stance_sole_z_med_mm": 12.45,
+        "l4_smpl_shoe_sole_offset_mm": 19.0,
+        "l4_smpl_stance_sole_z_med_mm": 0.82,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -1.673,
         "l4_sparc_com_5s_p5": -1.694,
@@ -380,7 +380,7 @@
       "frames_100hz": 632,
       "l4_qc_grade_episode": "B",
       "l4_train_eligible_full": false,
-      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 光学刚体可观测性与STA[A]: drop=0.551%, rigid_obs=100.00%, rigid_core=0.00s(none), rigid_aux=0.00s, spikes=0, sta_rigid=1.262mm, sta_pelvis=2.94mm, sta_limb=4.672mm | 动力学闭合[B](lrdt.com_pos): com_steady=5.68%, com_all=6.66%, root_steady=7.86%, rz=0.953 | 非枢轴滑步[A]: 0.0228m/s | SMPL转换[A]: mpmpe=9.46mm, flex_diff=3.86mm, betas_frozen=True",
+      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 光学刚体可观测性与STA[A]: drop=0.551%, rigid_obs=100.00%, rigid_core=0.00s(none), rigid_aux=0.00s, spikes=0, sta_rigid=1.262mm, sta_pelvis=2.94mm, sta_limb=4.672mm | 动力学闭合[B](lrdt.com_pos): com_steady=5.68%, com_all=6.66%, root_steady=7.86%, rz=0.953 | 非枢轴滑步[A]: 0.0228m/s | SMPL转换[B]: mpmpe=10.12mm, flex_diff=4.37mm, betas_frozen=True",
       "l4_clean_subtask_ratio_pct": null,
       "l4_clean_window5s_ratio_pct": 20.89,
       "gate_grades": {
@@ -392,7 +392,7 @@
         "6_dynamics_closure": "B",
         "7_foot_slip_non_pivot": "A",
         "8_ground_penetration": "S",
-        "9_smpl_conversion": "A",
+        "9_smpl_conversion": "B",
         "10_joint_limits_smooth": "S"
       },
       "gate_details": {
@@ -442,13 +442,13 @@
           "scope": "episode_feet_3d_plate_surfaces",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=2.536mm (vs 3D plate surfaces + prep floor)"
+          "reason": "mean=0.000mm, p99=2.645mm (vs 3D plate surfaces + prep floor)"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
-          "result": "A",
-          "reason": "mpmpe=9.46mm, flex_diff=3.86mm, betas_frozen=True"
+          "result": "B",
+          "reason": "mpmpe=10.12mm, flex_diff=4.37mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -518,12 +518,12 @@
         "l4_friction_util_p99": 0.61,
         "l4_slip_non_pivot_mps": 0.02281,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 2.536,
-        "l4_model_mpmpe_mm": 9.455,
-        "l4_model_flex_ext_diff_mm": 3.864,
+        "l4_penetration_p99_mm": 2.645,
+        "l4_model_mpmpe_mm": 10.118,
+        "l4_model_flex_ext_diff_mm": 4.37,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 0.0,
-        "l4_smpl_stance_sole_z_med_mm": 9.76,
+        "l4_smpl_shoe_sole_offset_mm": 19.0,
+        "l4_smpl_stance_sole_z_med_mm": 0.93,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -1.745,
         "l4_sparc_com_5s_p5": -1.854,
@@ -552,7 +552,7 @@
       "frames_100hz": 640,
       "l4_qc_grade_episode": "B",
       "l4_train_eligible_full": false,
-      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[B](lrdt.com_pos): com_steady=6.914%, com_all=5.836%, root_steady=7.03%, rz=0.948 | 非枢轴滑步[A]: 0.0217m/s | SMPL转换[B]: mpmpe=9.68mm, flex_diff=4.13mm, betas_frozen=True",
+      "l4_qc_reasons": "硬件同步[A]: lag=-10.0ms, ratio_ok=True | 动力学闭合[B](lrdt.com_pos): com_steady=6.914%, com_all=5.836%, root_steady=7.03%, rz=0.948 | 非枢轴滑步[A]: 0.0217m/s | SMPL转换[B]: mpmpe=10.50mm, flex_diff=4.74mm, betas_frozen=True",
       "l4_clean_subtask_ratio_pct": null,
       "l4_clean_window5s_ratio_pct": 21.88,
       "gate_grades": {
@@ -614,13 +614,13 @@
           "scope": "episode_feet_3d_plate_surfaces",
           "executed": true,
           "result": "S",
-          "reason": "mean=0.000mm, p99=1.761mm (vs 3D plate surfaces + prep floor)"
+          "reason": "mean=0.000mm, p99=2.265mm (vs 3D plate surfaces + prep floor)"
         },
         "9_smpl_conversion": {
           "scope": "required_modality:smpl",
           "executed": true,
           "result": "B",
-          "reason": "mpmpe=9.68mm, flex_diff=4.13mm, betas_frozen=True"
+          "reason": "mpmpe=10.50mm, flex_diff=4.74mm, betas_frozen=True"
         },
         "10_joint_limits_smooth": {
           "scope": "episode_sparc_and_smpl_joints22",
@@ -690,12 +690,12 @@
         "l4_friction_util_p99": 0.445,
         "l4_slip_non_pivot_mps": 0.02174,
         "l4_penetration_mean_mm": 0.0,
-        "l4_penetration_p99_mm": 1.761,
-        "l4_model_mpmpe_mm": 9.678,
-        "l4_model_flex_ext_diff_mm": 4.126,
+        "l4_penetration_p99_mm": 2.265,
+        "l4_model_mpmpe_mm": 10.502,
+        "l4_model_flex_ext_diff_mm": 4.743,
         "l4_model_betas_frozen": true,
-        "l4_smpl_shoe_sole_offset_mm": 0.0,
-        "l4_smpl_stance_sole_z_med_mm": 3.61,
+        "l4_smpl_shoe_sole_offset_mm": 19.0,
+        "l4_smpl_stance_sole_z_med_mm": 0.81,
         "l4_joint_limit_violation_pct": 0.0,
         "l4_sparc_com_5s_med": -1.815,
         "l4_sparc_com_5s_p5": -1.815,

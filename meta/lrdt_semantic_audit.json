@@ -2,7 +2,7 @@
   "schema": "humanoid-lrdt-semantic-audit-v2",
   "dataset_name": "BSR-KINEFORCE",
   "coordinate_system": "FLU",
-  "generated_at_utc": "2026-12-31T10:38:29Z",
+  "generated_at_utc": "2026-12-31T11:44:02Z",
   "all_groups_passed": true,
   "total_groups": 15,
   "groups": [

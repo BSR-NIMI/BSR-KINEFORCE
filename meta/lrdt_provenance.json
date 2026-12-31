@@ -25,10 +25,10 @@
     "enabled": true,
     "terrain_surface_aware": true,
     "shoe_sole_offset_mm_range": [
-      24.79,
+      19.0,
       26.15
     ],
-    "penetration_p99_max_mm": 2.54
+    "penetration_p99_max_mm": 3.27
   },
   "c3d_policy": "Option A: lossless LRTSFP2 1000 Hz waveforms in FLU (40/39 plates flat, 18 plates M, 17 plates V/A); LRDT missing/invalid samples encoded as explicit NaN (counted in LRDT:MISSING_ANALOG_CHANNELS); confirmed refined foot_step events embedded in EVENT groups.",
   "total_groups": 15,
@@ -1389,7 +1389,7 @@
       "source_processed_dir": "EXP-010/RUN-020/processed",
       "num_active_force_plates": 17,
       "crop_mode": "force_20N_pad_2.0s",
-      "qc_grade": "A",
+      "qc_grade": "B",
       "subject": {
         "subject_id": "P001",
         "mass_kg": 75.0,
@@ -1414,7 +1414,7 @@
       "source_processed_dir": "EXP-010/RUN-022/processed",
       "num_active_force_plates": 17,
       "crop_mode": "force_20N_pad_2.0s",
-      "qc_grade": "A",
+      "qc_grade": "B",
       "subject": {
         "subject_id": "P001",
         "mass_kg": 75.0,
@@ -1473,5 +1473,5 @@
       }
     }
   ],
-  "updated_at_utc": "2026-12-31T10:38:57Z"
+  "updated_at_utc": "2026-12-31T11:45:43Z"
 }
